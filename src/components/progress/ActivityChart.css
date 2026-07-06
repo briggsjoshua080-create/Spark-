@@ -1,0 +1,13 @@
+.achart {
+  width: 100%;
+  height: 6rem;
+  display: block;
+}
+
+.achart__bar {
+  fill: var(--ember);
+}
+
+.achart__bar.is-empty {
+  fill: var(--surface-3);
+}

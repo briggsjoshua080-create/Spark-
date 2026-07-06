@@ -1,0 +1,93 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: var(--sp-2) var(--sp-5) var(--sp-4);
+}
+
+.stack__cards {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.stack__card {
+  position: absolute;
+  /* headroom so the cards behind can peek above the top card */
+  inset: 26px 0 0 0;
+  touch-action: pan-y;
+  will-change: transform;
+}
+
+.stack__verdict {
+  position: absolute;
+  top: var(--sp-5);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-sm);
+  pointer-events: none;
+}
+
+.stack__verdict--accept {
+  right: var(--sp-5);
+  background: var(--ember);
+  color: var(--on-ember);
+  transform: rotate(3deg);
+  box-shadow: 0 0 24px var(--ember-glow);
+}
+
+.stack__verdict--pass {
+  left: var(--sp-5);
+  background: var(--surface-3);
+  color: var(--ink-mute);
+  transform: rotate(-3deg);
+}
+
+.stack__hint {
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--ink-faint);
+  margin: var(--sp-4) auto var(--sp-3);
+  transition: opacity var(--dur-med) var(--ease-out);
+}
+
+.stack__hint.is-hidden {
+  opacity: 0;
+}
+
+.stack__actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-8);
+}
+
+.stack__action {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--r-pill);
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    background var(--dur-fast) var(--ease-out);
+}
+
+.stack__action:active {
+  transform: scale(0.92);
+}
+
+.stack__action--pass {
+  background: var(--surface-2);
+  color: var(--ink-mute);
+}
+
+.stack__action--accept {
+  background: var(--ember);
+  color: var(--on-ember);
+  box-shadow: 0 4px 24px var(--ember-glow);
+}

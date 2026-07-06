@@ -1,0 +1,95 @@
+.csheet {
+  display: flex;
+  flex-direction: column;
+}
+
+.csheet__head {
+  text-align: center;
+  margin-bottom: var(--sp-4);
+}
+
+.csheet__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 550;
+  letter-spacing: -0.015em;
+}
+
+.csheet__sub {
+  margin: var(--sp-2) auto 0;
+  font-size: var(--text-sm);
+  color: var(--ink-mute);
+  max-width: 32ch;
+}
+
+.csheet__xp {
+  display: inline-block;
+  margin: var(--sp-4) auto 0;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--ember);
+}
+
+.csheet__badges {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-4);
+}
+
+.csheet__badge {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-3);
+  background: var(--ember-tint);
+  border: 1px solid var(--ember-dim);
+  border-radius: var(--r-md);
+  padding: var(--sp-3) var(--sp-4);
+}
+
+.csheet__badge-kicker {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--ember);
+  white-space: nowrap;
+}
+
+.csheet__badge-name {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 550;
+}
+
+.csheet__note-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ink-mute);
+  margin-bottom: var(--sp-2);
+}
+
+.csheet__note {
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+  padding: var(--sp-3) var(--sp-4);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  resize: none;
+  color: var(--ink);
+}
+
+.csheet__note::placeholder {
+  color: var(--ink-faint);
+}
+
+.csheet__note:focus {
+  outline: 2px solid var(--ember);
+  outline-offset: 0;
+  border-color: transparent;
+}
+
+.csheet__continue {
+  margin-top: var(--sp-5);
+  width: 100%;
+}

@@ -1,0 +1,133 @@
+.you {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.you__head {
+  padding: calc(var(--sp-4) + var(--safe-top)) var(--sp-6) var(--sp-3);
+}
+
+.you__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 550;
+  letter-spacing: -0.015em;
+}
+
+.you__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: var(--sp-2) var(--sp-6) var(--sp-8);
+}
+
+.you__section {
+  padding: var(--sp-5) 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.you__section:first-child {
+  padding-top: var(--sp-3);
+}
+
+.you__label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink-mute);
+  margin-bottom: var(--sp-3);
+}
+
+.you__body {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--ink-mute);
+  margin-bottom: var(--sp-3);
+}
+
+.you__langs {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.you__lang {
+  flex: 1;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition:
+    background var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.you__lang.is-active {
+  background: var(--ember);
+  color: var(--on-ember);
+}
+
+.you__toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.you__toggle-label {
+  font-size: var(--text-base);
+  font-weight: 500;
+}
+
+.you__switch {
+  display: inline-flex;
+  align-items: center;
+  width: 3.1rem;
+  height: 1.8rem;
+  padding: 0.2rem;
+  border-radius: var(--r-pill);
+  background: var(--surface-3);
+  transition: background var(--dur-med) var(--ease-out);
+}
+
+.you__switch.is-on {
+  background: var(--ember);
+}
+
+.you__switch-thumb {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.you__switch.is-on .you__switch-thumb {
+  transform: translateX(1.3rem);
+  background: var(--on-ember);
+}
+
+.you__about {
+  padding-top: var(--sp-6);
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--ink-faint);
+}
+
+.you__confirm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  align-items: stretch;
+  text-align: center;
+}
+
+.you__confirm-text {
+  font-size: var(--text-base);
+  color: var(--ink);
+  margin: var(--sp-2) auto var(--sp-3);
+  max-width: 30ch;
+}

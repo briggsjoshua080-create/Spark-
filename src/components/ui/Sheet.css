@@ -1,0 +1,28 @@
+.sheet-backdrop {
+  position: absolute;
+  inset: 0;
+  background: oklch(0.08 0.005 55 / 0.66);
+  z-index: var(--z-sheet-backdrop);
+}
+
+.sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-sheet);
+  background: var(--surface-2);
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  padding: var(--sp-3) var(--sp-6) calc(var(--sp-6) + var(--safe-bottom));
+  max-height: 85%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sheet__handle {
+  width: 2.25rem;
+  height: 0.25rem;
+  border-radius: var(--r-pill);
+  background: var(--line);
+  margin: 0 auto var(--sp-4);
+}

@@ -1,0 +1,182 @@
+.prog {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.prog__head {
+  padding: calc(var(--sp-4) + var(--safe-top)) var(--sp-6) var(--sp-3);
+}
+
+.prog__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 550;
+  letter-spacing: -0.015em;
+}
+
+.prog__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 var(--sp-6) var(--sp-8);
+}
+
+.prog__stats {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-4) 0 var(--sp-6);
+}
+
+.prog__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.125rem;
+  flex: 1;
+}
+
+.prog__stat-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.prog__stat-value--ember {
+  color: var(--ember);
+}
+
+.prog__stat-label {
+  font-size: var(--text-xs);
+  color: var(--ink-faint);
+  font-weight: 600;
+}
+
+.prog__empty {
+  text-align: center;
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+  padding: var(--sp-6) var(--sp-4) var(--sp-8);
+  max-width: 30ch;
+  margin-inline: auto;
+}
+
+.prog__section {
+  margin-bottom: var(--sp-8);
+}
+
+.prog__section-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink-mute);
+  margin-bottom: var(--sp-3);
+}
+
+/* Tier track */
+.prog__tiers {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.prog__tier {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-3) var(--sp-2);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.prog__tier:last-child {
+  border-bottom: none;
+}
+
+.prog__tier-num {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 600;
+  width: 1.75rem;
+  text-align: center;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.prog__tier-name {
+  flex: 1;
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--ink-mute);
+}
+
+.prog__tier-meta {
+  font-size: var(--text-xs);
+  color: var(--ink-faint);
+  display: inline-flex;
+  align-items: center;
+}
+
+.prog__tier.is-unlocked .prog__tier-name,
+.prog__tier.is-current .prog__tier-name {
+  color: var(--ink);
+}
+
+.prog__tier.is-current .prog__tier-num {
+  color: var(--ember);
+}
+
+.prog__tier.is-current .prog__tier-name {
+  font-weight: 650;
+}
+
+.prog__tier.is-locked {
+  opacity: 0.55;
+}
+
+/* Badges */
+.prog__badges {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+}
+
+.prog__badge {
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+  padding: var(--sp-3) var(--sp-4);
+  opacity: 0.45;
+  transition: opacity var(--dur-med) var(--ease-out);
+}
+
+.prog__badge.is-earned {
+  opacity: 1;
+  background: var(--ember-tint);
+  border-color: var(--ember-dim);
+}
+
+.prog__badge-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 550;
+  margin-bottom: 0.125rem;
+}
+
+.prog__badge.is-earned .prog__badge-name {
+  color: var(--ember-bright);
+}
+
+.prog__badge-desc {
+  font-size: var(--text-xs);
+  color: var(--ink-mute);
+  line-height: 1.4;
+}
