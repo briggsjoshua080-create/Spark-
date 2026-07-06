@@ -123,7 +123,7 @@
   align-items: center;
 }
 
-.prog__tier.is-unlocked .prog__tier-name,
+.prog__tier.is-reached .prog__tier-name,
 .prog__tier.is-current .prog__tier-name {
   color: var(--ink);
 }
@@ -136,7 +136,7 @@
   font-weight: 650;
 }
 
-.prog__tier.is-locked {
+.prog__tier:not(.is-reached):not(.is-current) {
   opacity: 0.55;
 }
 

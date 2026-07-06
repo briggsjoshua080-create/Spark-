@@ -65,6 +65,10 @@
   transition: width var(--dur-slow) var(--ease-out);
 }
 
+.deck__filter {
+  padding: 0 var(--sp-6);
+}
+
 .deck__empty {
   flex: 1;
   display: flex;

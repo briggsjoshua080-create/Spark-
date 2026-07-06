@@ -5,6 +5,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-01',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Compliment a stranger on something they chose — a bag, a jacket, shoes. Anyone, not someone you’re drawn to.',
       de: 'Mach einer fremden Person ein Kompliment für etwas, das sie gewählt hat – Tasche, Jacke, Schuhe. Irgendwem, nicht jemandem, der dich reizt.',
@@ -19,6 +20,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-02',
     tier: 4,
+    category: 'service',
     text: {
       en: 'Tell a staff member they’re doing a great job — and name the specific thing they did well.',
       de: 'Sag einer Mitarbeiterin, dass sie ihren Job großartig macht – und benenne konkret, was gut war.',
@@ -33,6 +35,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-03',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Compliment someone’s dog, bike, or laptop stickers — and stay for a moment of chat.',
       de: 'Mach jemandem ein Kompliment zu Hund, Fahrrad oder Laptop-Stickern – und bleib für einen kurzen Plausch.',
@@ -47,6 +50,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-04',
     tier: 4,
+    category: 'social',
     text: {
       en: 'Tell a friend or colleague, face to face, one thing you genuinely appreciate about them.',
       de: 'Sag einem Freund oder einer Kollegin von Angesicht zu Angesicht eine Sache, die du ehrlich an ihr schätzt.',
@@ -61,6 +65,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-05',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Drop a compliment in passing — “great jacket” — and keep walking. No stopping, no expecting anything.',
       de: 'Wirf im Vorbeigehen ein Kompliment ab – „Coole Jacke“ – und geh weiter. Nicht stehen bleiben, nichts erwarten.',
@@ -75,6 +80,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-06',
     tier: 4,
+    category: 'service',
     text: {
       en: 'Before leaving a café or restaurant, tell whoever made it that the coffee or food was genuinely good.',
       de: 'Sag vor dem Gehen im Café oder Restaurant der Person, die es gemacht hat, dass Kaffee oder Essen wirklich gut waren.',
@@ -89,6 +95,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-07',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'When something in public makes you smile, let it show — and share the look with whoever noticed too.',
       de: 'Wenn dich etwas in der Öffentlichkeit zum Lächeln bringt: Zeig es – und teile den Blick mit dem, der es auch bemerkt hat.',
@@ -103,6 +110,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-08',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Offer help to someone who could use it — a heavy bag, a high shelf, a lost look.',
       de: 'Biete jemandem Hilfe an, der sie brauchen könnte – schwere Tasche, hohes Regal, suchender Blick.',
@@ -117,6 +125,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-09',
     tier: 4,
+    category: 'social',
     text: {
       en: 'Next time someone compliments you, accept it with only “thank you — that makes me happy.” No deflecting.',
       de: 'Wenn dir das nächste Mal jemand ein Kompliment macht: Nimm es nur mit „Danke – das freut mich“ an. Nicht abwiegeln.',
@@ -131,6 +140,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-10',
     tier: 4,
+    category: 'social',
     text: {
       en: 'Praise a coworker’s or classmate’s idea out loud, in front of others.',
       de: 'Lobe die Idee eines Kollegen oder einer Kommilitonin laut – vor anderen.',
@@ -145,6 +155,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-11',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Give a compliment plus one question: “Nice jacket — where did you find it?”',
       de: 'Verbinde ein Kompliment mit einer Frage: „Schöne Jacke – wo hast du die her?“',

@@ -16,6 +16,14 @@ export const en = {
     progress: 'Progress',
     you: 'You',
   },
+  categories: {
+    ariaLabel: 'Choose who to practice with',
+    all: 'All',
+    stranger: 'Strangers',
+    attractive: 'Attractive',
+    service: 'Service staff',
+    social: 'Friends & groups',
+  },
   deck: {
     challengesLeft: (n: number) =>
       n === 1 ? '1 card in this round' : `${n} cards in this round`,
@@ -84,7 +92,7 @@ export const en = {
         'Spark helps you get comfortable approaching people you find attractive — one tiny real-world challenge at a time. No lines, no tricks. Just practice.',
       howTitle: 'Swipe. Act. Grow.',
       howBody:
-        'Pick a card, take five minutes, and do one small brave thing. Completing challenges earns XP and unlocks harder tiers — from holding eye contact to asking someone out.',
+        'Every difficulty is unlocked from day one — from holding eye contact to asking someone out. Filter by who you want to practice with, or let it all mix. Harder challenges earn more XP.',
       privacyTitle: 'Yours alone.',
       privacyBody:
         'No account. No tracking. Everything you do here stays on this device — your progress, your notes, your journey. Private by design.',

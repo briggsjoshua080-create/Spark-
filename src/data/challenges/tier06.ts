@@ -5,6 +5,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-01',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Make eye contact with someone you find attractive and hold it for three seconds — with a soft smile.',
       de: 'Halte Blickkontakt mit jemandem, den du attraktiv findest – drei Sekunden, mit einem weichen Lächeln.',
@@ -19,6 +20,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-02',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Say “hi” in passing to someone you find attractive. Nothing more — just the greeting.',
       de: 'Sag im Vorbeigehen „Hi“ zu jemandem, den du attraktiv findest. Mehr nicht – nur der Gruß.',
@@ -33,6 +35,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-03',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Sit or stand near someone you find attractive — instead of at the maximum possible distance.',
       de: 'Setz oder stell dich in die Nähe von jemandem, den du attraktiv findest – statt so weit weg wie möglich.',
@@ -47,6 +50,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-04',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive a small practical question — the time, the wifi, whether the seat is free.',
       de: 'Stell jemandem, den du attraktiv findest, eine kleine praktische Frage – Uhrzeit, WLAN, ob der Platz frei ist.',
@@ -61,6 +65,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-05',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Make a light comment about the shared situation to someone attractive — the queue, the music, the menu.',
       de: 'Mach jemandem Attraktiven gegenüber eine leichte Bemerkung über die gemeinsame Situation – die Schlange, die Musik, die Karte.',
@@ -75,6 +80,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-06',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Smile first at someone you find attractive — before you know whether they’ll smile back.',
       de: 'Lächle zuerst – jemanden, den du attraktiv findest, bevor du weißt, ob zurückgelächelt wird.',
@@ -89,6 +95,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-07',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for a recommendation — what’s good here, what should I not miss?',
       de: 'Bitte jemanden, den du attraktiv findest, um eine Empfehlung – was ist hier gut, was darf ich nicht verpassen?',
@@ -103,6 +110,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-08',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'After a first shared glance, find their eyes again a minute later. The second look says what the first couldn’t.',
       de: 'Such nach dem ersten Blickwechsel eine Minute später noch einmal die Augen der Person. Der zweite Blick sagt, was der erste nicht konnte.',
@@ -117,6 +125,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-09',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'At a social event, introduce yourself to the person you’d normally avoid because they’re too attractive.',
       de: 'Stell dich auf einer Veranstaltung genau der Person vor, der du sonst ausweichst, weil sie dir zu attraktiv ist.',
@@ -131,6 +140,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-10',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for a tiny favour — “could you watch my things for a minute?”',
       de: 'Bitte jemanden, den du attraktiv findest, um einen kleinen Gefallen – „Könntest du kurz auf meine Sachen aufpassen?“',
@@ -145,6 +155,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-11',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'When you feel the urge to walk away from someone attractive, stay ten more seconds before deciding anything.',
       de: 'Wenn du den Drang spürst, vor jemandem Attraktivem zu flüchten: Bleib erst noch zehn Sekunden, bevor du irgendetwas entscheidest.',

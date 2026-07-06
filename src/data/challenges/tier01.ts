@@ -5,6 +5,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-01',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Make eye contact with a stranger and hold it gently for three seconds before looking away.',
       de: 'Halte mit einer fremden Person sanften Blickkontakt – drei Sekunden lang, bevor du wegschaust.',
@@ -19,6 +20,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-02',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Walk down a busy street with your head up and shoulders relaxed. Notice how many people actually look at you.',
       de: 'Geh eine belebte Straße entlang – Kopf oben, Schultern locker. Achte darauf, wie viele Menschen dich wirklich ansehen.',
@@ -33,6 +35,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-03',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Smile softly at three strangers as you pass them today.',
       de: 'Lächle heute drei fremde Menschen im Vorbeigehen sanft an.',
@@ -47,6 +50,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-04',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Stand in a queue without touching your phone. Just be there, and quietly notice the people around you.',
       de: 'Steh in einer Schlange, ohne dein Handy anzufassen. Sei einfach da und nimm die Menschen um dich herum wahr.',
@@ -61,6 +65,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-05',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Give someone a small silent nod of hello — in a lift, a hallway, or as you pass on the street.',
       de: 'Nicke jemandem stumm zur Begrüßung zu – im Aufzug, im Flur oder im Vorbeigehen auf der Straße.',
@@ -75,6 +80,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-06',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Sit alone in a café for ten minutes with no phone and no book. Just watch the room.',
       de: 'Sitz zehn Minuten allein in einem Café – ohne Handy, ohne Buch. Beobachte einfach den Raum.',
@@ -89,6 +95,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-07',
     tier: 1,
+    category: 'service',
     text: {
       en: 'Keep eye contact with the person serving you — barista, cashier, waiter — for the entire greeting.',
       de: 'Halte Blickkontakt mit der Person, die dich bedient – Barista, Kassierer, Kellnerin – während der gesamten Begrüßung.',
@@ -103,6 +110,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-08',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Hold the door for someone and meet their eyes when they thank you.',
       de: 'Halte jemandem die Tür auf und schau der Person in die Augen, wenn sie sich bedankt.',
@@ -117,6 +125,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-09',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Pick any person nearby and silently notice three things about them that nobody else would notice.',
       de: 'Such dir eine beliebige Person in deiner Nähe und bemerke still drei Dinge an ihr, die sonst niemandem auffallen würden.',
@@ -131,6 +140,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-10',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'When you accidentally catch someone’s eye, don’t snap away. Soften your face and let the glance end naturally.',
       de: 'Wenn sich eure Blicke zufällig treffen: Nicht wegzucken. Lass dein Gesicht weich werden und den Blick natürlich enden.',
@@ -145,6 +155,7 @@ export const tier01: Challenge[] = [
   {
     id: 't1-11',
     tier: 1,
+    category: 'stranger',
     text: {
       en: 'Sit or stand somewhere central — not in the corner, not by the wall. Take up your space for ten minutes.',
       de: 'Setz oder stell dich irgendwo mittig hin – nicht in die Ecke, nicht an die Wand. Nimm dir deinen Platz, zehn Minuten lang.',

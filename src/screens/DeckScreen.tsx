@@ -4,8 +4,10 @@ import { challengeById } from '../data/challenges'
 import { tierDef, tierForXp, tierProgress, MAX_TIER } from '../data/tiers'
 import { useL, useStrings } from '../i18n'
 import { useProgress } from '../store/progress'
+import { useSettings } from '../store/settings'
 import { buildDeck } from '../lib/deck'
 import { CardStack } from '../components/deck/CardStack'
+import { CategoryPicker } from '../components/deck/CategoryPicker'
 import { ActiveChallenge } from '../components/deck/ActiveChallenge'
 import { CompletionSheet } from '../components/deck/CompletionSheet'
 import { LevelUpOverlay } from '../components/deck/LevelUpOverlay'
@@ -35,6 +37,8 @@ export function DeckScreen() {
   const resolveActive = useProgress((st) => st.resolveActive)
   const attachNoteToLatest = useProgress((st) => st.attachNoteToLatest)
   const clearPassed = useProgress((st) => st.clearPassed)
+  const categoryFilter = useSettings((st) => st.categoryFilter)
+  const setCategoryFilter = useSettings((st) => st.setCategoryFilter)
 
   const [result, setResult] = useState<Result | null>(null)
   const [levelUpTier, setLevelUpTier] = useState<number | null>(null)
@@ -42,8 +46,8 @@ export function DeckScreen() {
 
   const currentTier = tierForXp(xp)
   const deck = useMemo(
-    () => buildDeck(log, currentTier, passedIds),
-    [log, currentTier, passedIds],
+    () => buildDeck(log, categoryFilter, passedIds),
+    [log, categoryFilter, passedIds],
   )
 
   const activeChallenge = active ? challengeById(active.challengeId) : null
@@ -103,6 +107,12 @@ export function DeckScreen() {
           />
         </div>
       </header>
+
+      {!active && (
+        <div className="deck__filter">
+          <CategoryPicker value={categoryFilter} onChange={setCategoryFilter} />
+        </div>
+      )}
 
       {active && activeChallenge ? (
         <ActiveChallenge

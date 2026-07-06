@@ -1,6 +1,8 @@
-import type { Challenge, LogEntry } from '../data/types'
+import type { Category, Challenge, LogEntry } from '../data/types'
 import { CHALLENGES } from '../data/challenges'
 import { dayKey } from './streak'
+
+export type CategoryFilter = Category | 'all'
 
 /** Deterministic seeded shuffle (mulberry32) so the deck order is stable per day. */
 function seededShuffle<T>(arr: T[], seed: number): T[] {
@@ -28,39 +30,41 @@ function daySeed(now = Date.now()): number {
 }
 
 /**
- * Build today's deck:
- * 1. Uncompleted challenges from the current tier first,
- * 2. then uncompleted from lower tiers (spaced practice),
- * 3. then completed ones from unlocked tiers (repeatable).
+ * Build today's deck. All ten difficulty tiers are available from the
+ * start — XP still scales with difficulty (harder challenge, more XP),
+ * but nothing is gated behind it.
+ *
+ * 1. Uncompleted challenges in the chosen category first (any tier,
+ *    shuffled together — hard and easy mixed),
+ * 2. then completed ones from that category (repeatable).
  * Cards the user swiped "not now" this session go to the back of their group.
  */
 export function buildDeck(
   log: LogEntry[],
-  currentTier: number,
+  category: CategoryFilter,
   passedIds: string[],
   now = Date.now(),
 ): Challenge[] {
   const doneIds = new Set(
     log.filter((e) => e.action === 'done').map((e) => e.challengeId),
   )
-  const unlocked = CHALLENGES.filter((c) => c.tier <= currentTier)
+  const inCategory =
+    category === 'all'
+      ? CHALLENGES
+      : CHALLENGES.filter((c) => c.category === category)
   const seed = daySeed(now)
 
-  const freshCurrent = seededShuffle(
-    unlocked.filter((c) => c.tier === currentTier && !doneIds.has(c.id)),
+  const fresh = seededShuffle(
+    inCategory.filter((c) => !doneIds.has(c.id)),
     seed,
   )
-  const freshLower = seededShuffle(
-    unlocked.filter((c) => c.tier < currentTier && !doneIds.has(c.id)),
-    seed ^ 0x9e3779b9,
-  )
   const replayable = seededShuffle(
-    unlocked.filter((c) => doneIds.has(c.id)),
+    inCategory.filter((c) => doneIds.has(c.id)),
     seed ^ 0x85ebca6b,
   )
 
   const passed = new Set(passedIds)
-  const order = [...freshCurrent, ...freshLower, ...replayable]
+  const order = [...fresh, ...replayable]
   const active = order.filter((c) => !passed.has(c.id))
   const deferred = order.filter((c) => passed.has(c.id))
   return [...active, ...deferred]

@@ -18,6 +18,14 @@ export const de: Dict = {
     progress: 'Fortschritt',
     you: 'Du',
   },
+  categories: {
+    ariaLabel: 'Wähle, mit wem du üben möchtest',
+    all: 'Alle',
+    stranger: 'Fremde',
+    attractive: 'Attraktive Menschen',
+    service: 'Servicepersonal',
+    social: 'Freunde & Gruppen',
+  },
   deck: {
     challengesLeft: (n: number) =>
       n === 1 ? '1 Karte in dieser Runde' : `${n} Karten in dieser Runde`,
@@ -87,7 +95,7 @@ export const de: Dict = {
         'Spark hilft dir, Menschen anzusprechen, die du attraktiv findest – mit einer kleinen realen Challenge nach der anderen. Keine Sprüche, keine Tricks. Nur Übung.',
       howTitle: 'Wischen. Handeln. Wachsen.',
       howBody:
-        'Wähl eine Karte, nimm dir fünf Minuten und tu eine kleine mutige Sache. Geschaffte Challenges bringen XP und schalten härtere Stufen frei – vom Blickkontakt bis zur Verabredung.',
+        'Jede Schwierigkeit ist von Anfang an freigeschaltet – vom Blickkontakt bis zur Verabredung. Filtere nach der Person, mit der du üben willst, oder lass alles zufällig mischen. Schwerere Challenges bringen mehr XP.',
       privacyTitle: 'Gehört nur dir.',
       privacyBody:
         'Kein Konto. Kein Tracking. Alles bleibt auf diesem Gerät – dein Fortschritt, deine Notizen, dein Weg. Privat von Grund auf.',

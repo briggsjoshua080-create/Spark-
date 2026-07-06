@@ -18,6 +18,14 @@ export const fr: Dict = {
     progress: 'Progrès',
     you: 'Toi',
   },
+  categories: {
+    ariaLabel: 'Choisis avec qui t’entraîner',
+    all: 'Tous',
+    stranger: 'Inconnus',
+    attractive: 'Personnes attirantes',
+    service: 'Personnel de service',
+    social: 'Amis & groupes',
+  },
   deck: {
     challengesLeft: (n: number) =>
       n === 1 ? '1 carte dans cette manche' : `${n} cartes dans cette manche`,
@@ -87,7 +95,7 @@ export const fr: Dict = {
         'Spark t’aide à oser aborder les personnes qui t’attirent — un petit défi réel à la fois. Pas de phrases toutes faites, pas de trucs. Juste de la pratique.',
       howTitle: 'Glisse. Agis. Grandis.',
       howBody:
-        'Choisis une carte, prends cinq minutes et fais une petite chose courageuse. Chaque défi réussi rapporte des XP et débloque des niveaux plus exigeants — du contact visuel jusqu’à l’invitation.',
+        'Tous les niveaux de difficulté sont débloqués dès le premier jour — du contact visuel jusqu’à l’invitation. Filtre selon qui tu veux aborder, ou laisse tout se mélanger. Les défis plus difficiles rapportent plus d’XP.',
       privacyTitle: 'Rien qu’à toi.',
       privacyBody:
         'Pas de compte. Pas de pistage. Tout reste sur cet appareil — tes progrès, tes notes, ton parcours. Privé par conception.',

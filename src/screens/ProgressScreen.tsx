@@ -64,23 +64,19 @@ export function ProgressScreen() {
           <h2 className="prog__section-title">{s.progress.tiers}</h2>
           <ol className="prog__tiers">
             {TIERS.map((t) => {
-              const unlocked = t.tier <= currentTier
+              const reached = t.tier <= currentTier
               const isCurrent = t.tier === currentTier
               return (
                 <li
                   key={t.tier}
                   className={`prog__tier ${
-                    isCurrent ? 'is-current' : unlocked ? 'is-unlocked' : 'is-locked'
+                    isCurrent ? 'is-current' : reached ? 'is-reached' : ''
                   }`}
                 >
                   <span className="prog__tier-num">{t.tier}</span>
                   <span className="prog__tier-name">{l(t.name)}</span>
                   <span className="prog__tier-meta">
-                    {unlocked ? (
-                      `${t.threshold} ${s.common.xp}`
-                    ) : (
-                      <LockGlyph />
-                    )}
+                    {t.threshold} {s.common.xp}
                   </span>
                 </li>
               )
@@ -122,29 +118,6 @@ function FlameGlyph({ active }: { active: boolean }) {
       <path
         d="M12 3.5c.6 3-1.8 4.6-3.2 6.4C7.3 11.8 6.5 13.4 6.5 15a5.5 5.5 0 0 0 11 0c0-2.3-1.2-3.8-2.2-5.2-.8-1.1-1.5-2.3-1.3-4.1-1 .5-1.8 1.4-2 2.6-.9-1-1.2-2.9 0-4.8Z"
         fill="currentColor"
-      />
-    </svg>
-  )
-}
-
-function LockGlyph() {
-  return (
-    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-      <rect
-        x="5.5"
-        y="10.5"
-        width="13"
-        height="9"
-        rx="2"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-      />
-      <path
-        d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
       />
     </svg>
   )

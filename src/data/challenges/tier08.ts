@@ -5,6 +5,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-01',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Have a five-minute conversation with someone you find attractive.',
       de: 'Führe ein fünfminütiges Gespräch mit jemandem, den du attraktiv findest.',
@@ -19,6 +20,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-02',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Before leaving a conversation, tell them: “I enjoyed talking to you.” Plainly, and mean it.',
       de: 'Sag vor dem Ende eines Gesprächs: „Es hat mir Spaß gemacht, mit dir zu reden.“ Schlicht und ehrlich.',
@@ -33,6 +35,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-03',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Tease someone gently about the shared situation — kind, playful, never about their body or insecurities.',
       de: 'Zieh jemanden sanft mit der gemeinsamen Situation auf – freundlich, verspielt, nie über Körper oder Unsicherheiten.',
@@ -47,6 +50,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-04',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'When someone shares a passion, tell them it’s interesting — and ask for one more layer.',
       de: 'Wenn jemand von einer Leidenschaft erzählt: Sag, dass du das spannend findest – und frag eine Ebene tiefer.',
@@ -61,6 +65,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-05',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Tell someone honestly: “I noticed you when I walked in.”',
       de: 'Sag jemandem ehrlich: „Ich habe dich bemerkt, als ich reinkam.“',
@@ -75,6 +80,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-06',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Invite someone to join you in something already happening: “I’m getting a coffee — want one?”',
       de: 'Lade jemanden zu etwas ein, das sowieso passiert: „Ich hole mir einen Kaffee – auch einen?“',
@@ -89,6 +95,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-07',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'When a good conversation reaches its natural end, extend it once: “Before you go — one more thing…”',
       de: 'Wenn ein gutes Gespräch sein natürliches Ende erreicht: Verlängere es einmal. „Bevor du gehst – eine Sache noch …“',
@@ -103,6 +110,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-08',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Tell someone what actually made you come over — “you looked like the most interesting person here.”',
       de: 'Sag jemandem, was dich wirklich herübergebracht hat – „Du sahst aus wie die interessanteste Person hier.“',
@@ -117,6 +125,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-09',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Share something slightly vulnerable about yourself in a conversation — a real hope, a real stumble.',
       de: 'Teile im Gespräch etwas leicht Verletzliches über dich – eine echte Hoffnung, einen echten Stolperer.',
@@ -131,6 +140,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-10',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'Ask someone what the rest of their day looks like — with genuine curiosity about their life.',
       de: 'Frag jemanden, wie der Rest des Tages aussieht – mit echter Neugier auf das Leben dieser Person.',
@@ -145,6 +155,7 @@ export const tier08: Challenge[] = [
   {
     id: 't8-11',
     tier: 8,
+    category: 'attractive',
     text: {
       en: 'During goodbyes, hold warm eye contact and leave slowly — like someone glad it happened, not someone escaping.',
       de: 'Halte beim Verabschieden warmen Blickkontakt und geh langsam – wie jemand, der sich über die Begegnung freut, nicht wie jemand auf der Flucht.',

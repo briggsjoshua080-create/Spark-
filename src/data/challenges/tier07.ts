@@ -5,6 +5,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-01',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Compliment someone you find attractive on a choice they made — their style, their book, their order — then walk on.',
       de: 'Mach jemandem, den du attraktiv findest, ein Kompliment für eine Entscheidung – Stil, Buch, Bestellung – und geh dann weiter.',
@@ -19,6 +20,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-02',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Give a compliment plus a question to someone attractive — and stay for the answer this time.',
       de: 'Kompliment plus Frage an jemanden, den du attraktiv findest – und diesmal bleibst du für die Antwort.',
@@ -33,6 +35,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-03',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Tell someone their laugh or their energy is contagious — right when you notice it.',
       de: 'Sag jemandem, dass sein Lachen oder seine Energie ansteckend ist – genau in dem Moment, in dem es dir auffällt.',
@@ -47,6 +50,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-04',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Compliment something non-obvious: their focus while working, their patience, their taste in what they’re listening to.',
       de: 'Lobe etwas, das nicht offensichtlich ist: die Konzentration beim Arbeiten, die Geduld, den Musikgeschmack.',
@@ -61,6 +65,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-05',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'In a conversation, hold eye contact a beat longer than comfortable — twice.',
       de: 'Halte im Gespräch den Blickkontakt einen Moment länger als angenehm – zweimal.',
@@ -75,6 +80,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-06',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Give one compliment without softening it. No “sorry, but”, no “this is weird, but”. Just the sentence.',
       de: 'Mach ein Kompliment, ohne es abzuschwächen. Kein „Sorry, aber“, kein „Ist vielleicht komisch, aber“. Nur der Satz.',
@@ -89,6 +95,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-07',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Tell someone attractive “you have great taste” — about something specific — and mean it.',
       de: 'Sag jemandem Attraktiven „Du hast richtig guten Geschmack“ – zu etwas Konkretem – und mein es ernst.',
@@ -103,6 +110,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-08',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Ask someone attractive a genuinely curious question about them — not logistics — and follow up on the answer.',
       de: 'Stell jemandem Attraktiven eine ehrlich neugierige Frage über ihn oder sie – keine Logistik – und hak bei der Antwort nach.',
@@ -117,6 +125,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-09',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Compliment someone in front of others — low-key and kind, so it lifts them rather than spotlights them.',
       de: 'Mach jemandem vor anderen ein Kompliment – dezent und freundlich, sodass es die Person hebt statt bloßstellt.',
@@ -131,6 +140,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-10',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'In a conversation with someone you like, let a silence happen — and don’t rush to fill it.',
       de: 'Lass in einem Gespräch mit jemandem, den du magst, eine Stille entstehen – und füll sie nicht sofort.',
@@ -145,6 +155,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-11',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Use their name once in conversation after learning it — and watch how the moment changes.',
       de: 'Verwende im Gespräch einmal den Namen der Person, nachdem du ihn erfahren hast – und beobachte, wie sich der Moment verändert.',

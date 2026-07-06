@@ -5,6 +5,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-01',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for their number.',
       de: 'Frag jemanden, den du attraktiv findest, nach seiner Nummer.',
@@ -19,6 +20,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-02',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Ask someone out on a real date — with a concrete day and place already in mind.',
       de: 'Frag jemanden nach einem echten Date – mit konkretem Tag und Ort im Kopf.',
@@ -33,6 +35,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-03',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Walk up to the most intimidating person in the room and introduce yourself.',
       de: 'Geh zur einschüchterndsten Person im Raum und stell dich vor.',
@@ -47,6 +50,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-04',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Ask for a number in broad daylight — a café, a bookshop, the street. No party, no drinks, just courage.',
       de: 'Frag am helllichten Tag nach einer Nummer – im Café, im Buchladen, auf der Straße. Keine Party, keine Drinks, nur Mut.',
@@ -61,6 +65,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-05',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Tell someone you’d love to see them again — and set it up before you part ways.',
       de: 'Sag jemandem, dass du ihn oder sie gern wiedersehen würdest – und macht es fest, bevor ihr auseinandergeht.',
@@ -75,6 +80,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-06',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Go out alone — a bar, an event, an opening — and come home with one new contact in your phone.',
       de: 'Geh allein aus – Bar, Event, Vernissage – und komm mit einem neuen Kontakt im Handy nach Hause.',
@@ -89,6 +95,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-07',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Ask out someone you’ve seen around repeatedly — the gym regular, the café face, the classmate.',
       de: 'Frag jemanden nach einem Date, den du immer wieder siehst – die Stammkundin im Gym, das Gesicht im Café, den Kommilitonen.',
@@ -103,6 +110,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-08',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'After a good conversation, say the words: “I’d love to take you out sometime — what do you think?”',
       de: 'Sag nach einem guten Gespräch die Worte: „Ich würde gern mal mit dir ausgehen – was meinst du?“',
@@ -117,6 +125,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-09',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Make your ask even though their friends are right there — politely, with a smile for the whole group.',
       de: 'Frag, obwohl die Freunde danebenstehen – höflich, mit einem Lächeln für die ganze Runde.',
@@ -131,6 +140,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-10',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Collect a no — make a real ask, receive a real no, and stay warm anyway. Treat it as a full win.',
       de: 'Sammle ein Nein – stelle eine echte Frage, bekomme ein echtes Nein und bleib trotzdem warm. Zähl es als vollen Sieg.',
@@ -145,6 +155,7 @@ export const tier10: Challenge[] = [
   {
     id: 't10-11',
     tier: 10,
+    category: 'attractive',
     text: {
       en: 'Ask for the number of someone who made your heart race the moment you saw them.',
       de: 'Frag die Person nach ihrer Nummer, bei deren Anblick dein Herz sofort schneller schlug.',

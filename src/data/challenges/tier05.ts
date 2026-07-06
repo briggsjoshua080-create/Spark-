@@ -5,6 +5,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-01',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Have a conversation with a stranger that lasts at least two minutes.',
       de: 'Führe ein Gespräch mit einer fremden Person, das mindestens zwei Minuten dauert.',
@@ -19,6 +20,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-02',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask a stranger’s opinion to settle a real choice: “Which of these two would you pick?”',
       de: 'Bitte eine fremde Person um ihre Meinung bei einer echten Entscheidung: „Welches von beiden würden Sie nehmen?“',
@@ -33,6 +35,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-03',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'In a café, ask a neighbouring table what they ordered, because it honestly looks good.',
       de: 'Frag im Café am Nachbartisch, was dort bestellt wurde – weil es ehrlich gut aussieht.',
@@ -47,6 +50,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-04',
     tier: 5,
+    category: 'social',
     text: {
       en: 'Introduce yourself by name to someone new, and make a point of remembering theirs.',
       de: 'Stell dich jemandem Neuen mit Namen vor – und merk dir den anderen Namen ganz bewusst.',
@@ -61,6 +65,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-05',
     tier: 5,
+    category: 'social',
     text: {
       en: 'Ask someone what they love doing outside of work — passions, not job titles.',
       de: 'Frag jemanden, was er außerhalb der Arbeit liebt – Leidenschaften, keine Jobtitel.',
@@ -75,6 +80,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-06',
     tier: 5,
+    category: 'social',
     text: {
       en: 'In a group conversation, share a genuine opinion instead of just nodding along.',
       de: 'Teile in einer Gruppenunterhaltung eine ehrliche Meinung, statt nur mitzunicken.',
@@ -89,6 +95,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-07',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask a stranger for their favourite coffee or food spot nearby — then actually go there.',
       de: 'Frag eine fremde Person nach ihrem liebsten Café oder Essensladen in der Nähe – und geh dann wirklich hin.',
@@ -103,6 +110,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-08',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Have a real conversation with someone clearly older or younger than you.',
       de: 'Führe ein echtes Gespräch mit jemandem, der deutlich älter oder jünger ist als du.',
@@ -117,6 +125,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-09',
     tier: 5,
+    category: 'social',
     text: {
       en: 'At an event or party, join a group conversation with a simple “mind if I join you?”',
       de: 'Schließ dich auf einer Veranstaltung oder Party einem Gruppengespräch an – mit einem einfachen „Darf ich mich dazustellen?“',
@@ -131,6 +140,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-10',
     tier: 5,
+    category: 'social',
     text: {
       en: 'Tell someone a short personal story instead of only asking questions.',
       de: 'Erzähl jemandem eine kurze persönliche Geschichte, statt nur Fragen zu stellen.',
@@ -145,6 +155,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-11',
     tier: 5,
+    category: 'social',
     text: {
       en: 'At any class, event, or meetup, ask someone: “So what brought you here?”',
       de: 'Frag bei einem Kurs, Event oder Meetup jemanden: „Und was hat dich hierher verschlagen?“',

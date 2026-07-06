@@ -5,6 +5,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-01',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Say a clear, warm “good morning” or “hi” to a stranger you pass today.',
       de: 'Sag heute einer fremden Person im Vorbeigehen ein klares, warmes „Guten Morgen“ oder „Hallo“.',
@@ -19,6 +20,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-02',
     tier: 2,
+    category: 'service',
     text: {
       en: 'Thank a bus driver, cashier, or cleaner — with eye contact and a “have a good day”.',
       de: 'Bedank dich bei einem Busfahrer, einer Kassiererin oder einer Reinigungskraft – mit Blickkontakt und einem „Schönen Tag noch“.',
@@ -33,6 +35,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-03',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Ask a passer-by for the time — yes, even though your phone knows it.',
       de: 'Frag eine vorbeigehende Person nach der Uhrzeit – ja, obwohl dein Handy sie kennt.',
@@ -47,6 +50,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-04',
     tier: 2,
+    category: 'service',
     text: {
       en: 'In a shop, ask a staff member where to find something — even if you already know.',
       de: 'Frag in einem Geschäft eine Mitarbeiterin, wo etwas steht – auch wenn du es längst weißt.',
@@ -61,6 +65,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-05',
     tier: 2,
+    category: 'service',
     text: {
       en: 'Before ordering, ask the barista or server how their day is going — and listen to the answer.',
       de: 'Frag die Barista oder den Kellner vor deiner Bestellung, wie ihr Tag läuft – und hör auf die Antwort.',
@@ -75,6 +80,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-06',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Make one light comment to someone waiting with you — about the weather, the wait, the music.',
       de: 'Mach jemandem, der mit dir wartet, eine leichte Bemerkung – über das Wetter, die Wartezeit, die Musik.',
@@ -89,6 +95,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-07',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Ask someone for directions to a place nearby, and thank them warmly.',
       de: 'Frag jemanden nach dem Weg zu einem Ort in der Nähe und bedank dich herzlich.',
@@ -103,6 +110,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-08',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Greet a neighbour you usually just pass in silence.',
       de: 'Grüße einen Nachbarn, an dem du sonst wortlos vorbeigehst.',
@@ -117,6 +125,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-09',
     tier: 2,
+    category: 'stranger',
     text: {
       en: 'Say one small thing to someone in a lift or elevator — “busy day?” is plenty.',
       de: 'Sag im Aufzug einen kleinen Satz zu jemandem – „Viel los heute?“ reicht völlig.',
@@ -131,6 +140,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-10',
     tier: 2,
+    category: 'service',
     text: {
       en: 'When ordering, ask the staff what they would recommend — and take their suggestion.',
       de: 'Frag beim Bestellen, was das Personal empfehlen würde – und nimm den Vorschlag an.',
@@ -145,6 +155,7 @@ export const tier02: Challenge[] = [
   {
     id: 't2-11',
     tier: 2,
+    category: 'service',
     text: {
       en: 'When you leave a shop or café, say goodbye and thank the staff — warmly, with their eyes on yours.',
       de: 'Wenn du ein Geschäft oder Café verlässt: Verabschiede dich und bedank dich – warm und mit Blickkontakt.',
