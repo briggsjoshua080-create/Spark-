@@ -1,0 +1,87 @@
+/* ————————————————————————————————————————————————
+   Spark design tokens
+   Scene: dusk, out in the world, phone half-hidden,
+   about to do something brave. Dark, warm, discreet.
+   ———————————————————————————————————————————————— */
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces — warm charcoal, tinted toward the ember hue (~55) */
+  --bg: oklch(0.15 0.009 55);
+  --bg-deep: oklch(0.12 0.007 55);
+  --surface: oklch(0.19 0.011 55);
+  --surface-2: oklch(0.235 0.013 55);
+  --surface-3: oklch(0.28 0.015 55);
+  --line: oklch(0.32 0.015 55);
+  --line-soft: oklch(0.26 0.012 55);
+
+  /* Ink — warm off-whites, contrast-checked against --surface */
+  --ink: oklch(0.955 0.008 75);
+  --ink-mute: oklch(0.76 0.014 65);
+  --ink-faint: oklch(0.58 0.016 60);
+
+  /* Ember accent — the spark itself */
+  --ember: oklch(0.74 0.16 55);
+  --ember-bright: oklch(0.8 0.15 62);
+  --ember-deep: oklch(0.6 0.15 48);
+  --ember-dim: oklch(0.42 0.09 52);
+  --on-ember: oklch(0.17 0.03 55);
+  --ember-glow: oklch(0.74 0.16 55 / 0.28);
+  --ember-tint: oklch(0.74 0.16 55 / 0.1);
+
+  /* Semantic */
+  --danger: oklch(0.66 0.17 27);
+  --danger-tint: oklch(0.66 0.17 27 / 0.12);
+
+  /* Typography */
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-ui: 'Outfit Variable', system-ui, -apple-system, sans-serif;
+
+  /* Fixed rem scale, ratio ≈1.2 (product register) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.1875rem;
+  --text-lg: 1.4375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.125rem;
+  --text-3xl: 2.5rem;
+  --text-giant: 4.5rem; /* tier numerals only */
+
+  /* Spacing — 4px base */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+
+  /* Radius — cards cap at 16px */
+  --r-sm: 0.5rem;
+  --r-md: 0.75rem;
+  --r-lg: 1rem;
+  --r-pill: 999px;
+
+  /* Semantic z-scale */
+  --z-raised: 10;
+  --z-sticky: 20;
+  --z-sheet-backdrop: 40;
+  --z-sheet: 50;
+  --z-celebration: 60;
+  --z-toast: 70;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-med: 220ms;
+  --dur-slow: 360ms;
+
+  /* Safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
