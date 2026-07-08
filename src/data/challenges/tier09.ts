@@ -5,6 +5,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-01',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Tell someone, explicitly, that you find them interesting or charming.',
       de: 'Sag jemandem ausdrücklich, dass du ihn oder sie interessant oder bezaubernd findest.',
@@ -19,6 +20,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-02',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Ask someone if they’d like to continue the conversation over a coffee sometime.',
       de: 'Frag jemanden, ob ihr das Gespräch irgendwann bei einem Kaffee fortsetzen wollt.',
@@ -33,6 +35,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-03',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Approach someone you find very attractive within ten seconds of noticing them — before overthinking begins.',
       de: 'Sprich jemanden, den du sehr attraktiv findest, innerhalb von zehn Sekunden an – bevor das Grübeln beginnt.',
@@ -47,6 +50,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-04',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Re-approach: go talk to someone a second time after your first exchange went well.',
       de: 'Der zweite Anlauf: Sprich jemanden noch einmal an, nachdem euer erster Austausch gut gelaufen ist.',
@@ -61,6 +65,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-05',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Use the honest opener: “I’d have regretted not saying hi to you.”',
       de: 'Nutz den ehrlichen Einstieg: „Ich hätte es bereut, dich nicht anzusprechen.“',
@@ -75,6 +80,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-06',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'At a party or bar, ask someone to dance — or to join you for a drink at the bar.',
       de: 'Bitte auf einer Party oder in einer Bar jemanden um einen Tanz – oder an die Bar auf einen Drink.',
@@ -89,6 +95,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-07',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Give someone your number: “No pressure at all — text me if you’d like to.”',
       de: 'Gib jemandem deine Nummer: „Ganz ohne Druck – schreib mir, wenn du magst.“',
@@ -103,6 +110,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-08',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Ask someone, kindly and directly, whether they’re seeing anyone.',
       de: 'Frag jemanden freundlich und direkt, ob er oder sie gerade in einer Beziehung ist.',
@@ -117,6 +125,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-09',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Practice the graceful no: make an ask, and if it’s a no, thank them warmly and wish them a lovely day. The exit IS the exercise.',
       de: 'Übe das würdevolle Nein: Frag – und wenn es ein Nein wird, bedank dich herzlich und wünsch einen schönen Tag. Der Abgang IST die Übung.',
@@ -131,6 +140,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-10',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Tell someone simply: “I think you’re lovely — I just wanted you to know.”',
       de: 'Sag jemandem schlicht: „Ich finde dich wunderbar – das wollte ich dir einfach sagen.“',
@@ -145,6 +155,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-11',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Invite someone to something concrete happening soon — an exhibition, a market, live music this weekend.',
       de: 'Lade jemanden zu etwas Konkretem ein, das bald stattfindet – eine Ausstellung, ein Markt, Livemusik am Wochenende.',
@@ -159,6 +170,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-12',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'End a good conversation with a reason to reconnect: “I’ll send you that article / that song / that place — how do I reach you?”',
       de: 'Beende ein gutes Gespräch mit einem Grund, in Kontakt zu bleiben: ‚Ich schick dir den Artikel / den Song / den Ort – wie erreiche ich dich?‘',
@@ -173,6 +185,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-13',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Tell someone what made you notice them — the specific thing: how they talked to the waiter, the laugh, the book choice.',
       de: 'Sag jemandem, was dich auf ihn oder sie aufmerksam gemacht hat – das konkrete Ding: der Umgangston mit dem Kellner, das Lachen, die Buchwahl.',
@@ -187,6 +200,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-14',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'They’re packing up to leave and you never said a word? Catch them before the door: “Before you go — I didn’t want to let the chance pass completely.”',
       de: 'Die Person packt zusammen und du hast nie ein Wort gesagt? Fang sie vor der Tür ab: ‚Bevor du gehst – ich wollte die Chance nicht komplett verstreichen lassen.‘',
@@ -201,6 +215,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-15',
     tier: 9,
+    category: 'colleague',
     text: {
       en: 'Ask your question out loud in front of everyone — at the Q&A, in class, in the big meeting.',
       de: 'Stell deine Frage laut vor allen – beim Q&A, im Kurs, im großen Meeting.',
@@ -215,6 +230,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-16',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Approach the person who is not conveniently next to you — the one across the room. Let the walk be part of the rep.',
       de: 'Sprich die Person an, die eben nicht bequem neben dir steht – sondern am anderen Ende des Raums. Der Weg dorthin gehört zur Übung.',
@@ -229,6 +245,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-17',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Tell someone that watching them talk about their passion is genuinely attractive — in exactly those words or your own.',
       de: 'Sag jemandem, dass es richtig anziehend ist, ihm oder ihr beim Reden über die eigene Leidenschaft zuzusehen – genau in diesen Worten oder deinen eigenen.',
@@ -243,6 +260,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-18',
     tier: 9,
+    category: 'service',
     text: {
       en: 'Make a request today that could get a no: something off-menu, a discount on the display model, a table that says “reserved”.',
       de: 'Stell heute eine Bitte, die ein Nein kassieren kann: etwas abseits der Karte, Rabatt aufs Ausstellungsstück, der Tisch mit dem ‚Reserviert‘-Schild.',
@@ -257,6 +275,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-19',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'The person you find attractive is with friends? Approach anyway: address the group first, then them.',
       de: 'Die Person, die du attraktiv findest, ist mit Freunden unterwegs? Sprich trotzdem an: erst die Gruppe begrüßen, dann sie.',
@@ -271,6 +290,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-20',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'Ask someone attractive to show you the thing they’re doing right now — the knot, the move, the technique. Be a beginner in front of them.',
       de: 'Bitte jemanden Attraktiven, dir das zu zeigen, was er oder sie gerade macht – den Knoten, den Move, die Technik. Sei Anfänger vor dieser Person.',
@@ -285,6 +305,7 @@ export const tier09: Challenge[] = [
   {
     id: 't9-21',
     tier: 9,
+    category: 'attractive',
     text: {
       en: 'The conversation is great and neither of you wants it to end? Propose right now: “I’ve got twenty minutes — walk with me?”',
       de: 'Das Gespräch ist großartig und keiner will aufhören? Schlag das Jetzt vor: ‚Ich hab zwanzig Minuten – gehst du ein Stück mit?‘',

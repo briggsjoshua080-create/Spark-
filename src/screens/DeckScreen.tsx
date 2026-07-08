@@ -6,6 +6,7 @@ import { useL, useStrings } from '../i18n'
 import { useProgress } from '../store/progress'
 import { buildDeck } from '../lib/deck'
 import { CardStack } from '../components/deck/CardStack'
+import { CategoryBar, type CategoryFilter } from '../components/deck/CategoryBar'
 import { ActiveChallenge } from '../components/deck/ActiveChallenge'
 import { CompletionSheet } from '../components/deck/CompletionSheet'
 import { LevelUpOverlay } from '../components/deck/LevelUpOverlay'
@@ -38,12 +39,18 @@ export function DeckScreen() {
 
   const [result, setResult] = useState<Result | null>(null)
   const [levelUpTier, setLevelUpTier] = useState<number | null>(null)
+  const [category, setCategory] = useState<CategoryFilter>('all')
   const noteRef = useRef('')
 
   const currentTier = tierForXp(xp)
   const deck = useMemo(
     () => buildDeck(log, currentTier, passedIds),
     [log, currentTier, passedIds],
+  )
+  const filteredDeck = useMemo(
+    () =>
+      category === 'all' ? deck : deck.filter((c) => c.category === category),
+    [deck, category],
   )
 
   const activeChallenge = active ? challengeById(active.challengeId) : null
@@ -111,22 +118,35 @@ export function DeckScreen() {
           onDone={() => handleResolve('done')}
           onSkip={() => handleResolve('skip')}
         />
-      ) : deck.length > 0 ? (
-        <CardStack
-          deck={deck}
-          onAccept={(c) => acceptChallenge(c.id)}
-          onPass={(c) => passChallenge(c.id)}
-        />
       ) : (
-        <div className="deck__empty">
-          <h2 className="deck__empty-title">{s.deck.emptyTitle}</h2>
-          <p className="deck__empty-body">{s.deck.emptyBody}</p>
-          {passedIds.length > 0 && (
-            <Button variant="ghost" onClick={clearPassed}>
-              {s.deck.reshuffle}
-            </Button>
+        <>
+          <CategoryBar value={category} onChange={setCategory} />
+          {filteredDeck.length > 0 ? (
+            <CardStack
+              deck={filteredDeck}
+              onAccept={(c) => acceptChallenge(c.id)}
+              onPass={(c) => passChallenge(c.id)}
+            />
+          ) : (
+            <div className="deck__empty">
+              <h2 className="deck__empty-title">
+                {category === 'all' && deck.length === 0
+                  ? s.deck.emptyTitle
+                  : s.deck.emptyFilterTitle}
+              </h2>
+              <p className="deck__empty-body">
+                {category === 'all' && deck.length === 0
+                  ? s.deck.emptyBody
+                  : s.deck.emptyFilterBody}
+              </p>
+              {passedIds.length > 0 && (
+                <Button variant="ghost" onClick={clearPassed}>
+                  {s.deck.reshuffle}
+                </Button>
+              )}
+            </div>
           )}
-        </div>
+        </>
       )}
 
       <CompletionSheet

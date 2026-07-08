@@ -5,6 +5,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-01',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Have a conversation with a stranger that lasts at least two minutes.',
       de: 'Führe ein Gespräch mit einer fremden Person, das mindestens zwei Minuten dauert.',
@@ -19,6 +20,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-02',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask a stranger’s opinion to settle a real choice: “Which of these two would you pick?”',
       de: 'Bitte eine fremde Person um ihre Meinung bei einer echten Entscheidung: „Welches von beiden würden Sie nehmen?“',
@@ -33,6 +35,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-03',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'In a café, ask a neighbouring table what they ordered, because it honestly looks good.',
       de: 'Frag im Café am Nachbartisch, was dort bestellt wurde – weil es ehrlich gut aussieht.',
@@ -47,6 +50,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-04',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Introduce yourself by name to someone new, and make a point of remembering theirs.',
       de: 'Stell dich jemandem Neuen mit Namen vor – und merk dir den anderen Namen ganz bewusst.',
@@ -61,6 +65,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-05',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask someone what they love doing outside of work — passions, not job titles.',
       de: 'Frag jemanden, was er außerhalb der Arbeit liebt – Leidenschaften, keine Jobtitel.',
@@ -75,6 +80,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-06',
     tier: 5,
+    category: 'friends',
     text: {
       en: 'In a group conversation, share a genuine opinion instead of just nodding along.',
       de: 'Teile in einer Gruppenunterhaltung eine ehrliche Meinung, statt nur mitzunicken.',
@@ -89,6 +95,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-07',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask a stranger for their favourite coffee or food spot nearby — then actually go there.',
       de: 'Frag eine fremde Person nach ihrem liebsten Café oder Essensladen in der Nähe – und geh dann wirklich hin.',
@@ -103,6 +110,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-08',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Have a real conversation with someone clearly older or younger than you.',
       de: 'Führe ein echtes Gespräch mit jemandem, der deutlich älter oder jünger ist als du.',
@@ -117,6 +125,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-09',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'At an event or party, join a group conversation with a simple “mind if I join you?”',
       de: 'Schließ dich auf einer Veranstaltung oder Party einem Gruppengespräch an – mit einem einfachen „Darf ich mich dazustellen?“',
@@ -131,6 +140,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-10',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Tell someone a short personal story instead of only asking questions.',
       de: 'Erzähl jemandem eine kurze persönliche Geschichte, statt nur Fragen zu stellen.',
@@ -145,6 +155,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-11',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'At any class, event, or meetup, ask someone: “So what brought you here?”',
       de: 'Frag bei einem Kurs, Event oder Meetup jemanden: „Und was hat dich hierher verschlagen?“',
@@ -159,6 +170,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-12',
     tier: 5,
+    category: 'attractive',
     text: {
       en: 'Offer someone you find attractive an honest guess about them — their job, their hobby, their weekend plan — and let them correct you.',
       de: 'Stell eine ehrliche Vermutung über die Person auf, die du attraktiv findest – Beruf, Hobby, Wochenendplan – und lass sie dich korrigieren.',
@@ -173,6 +185,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-13',
     tier: 5,
+    category: 'attractive',
     text: {
       en: 'In a conversation with someone you find attractive, share a small honest opinion or preference of yours first — then ask the same question back.',
       de: 'Teil im Gespräch mit jemandem, den du attraktiv findest, zuerst eine kleine, ehrliche Meinung oder Vorliebe von dir – bevor du dieselbe Frage zurückstellst.',
@@ -187,6 +200,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-14',
     tier: 5,
+    category: 'friends',
     text: {
       en: 'Ask someone what the best part of their week was — instead of how they are.',
       de: 'Frag jemanden, was das Beste an seiner Woche war – statt wie es geht.',
@@ -201,6 +215,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-15',
     tier: 5,
+    category: 'attractive',
     text: {
       en: 'When someone you find attractive mentions a place, band or dish you don’t know — admit it, and ask them to sell it to you.',
       de: 'Wenn jemand Attraktives einen Ort, eine Band oder ein Gericht erwähnt, das du nicht kennst: Gib es zu – und lass es dir schmackhaft machen.',
@@ -215,6 +230,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-16',
     tier: 5,
+    category: 'service',
     text: {
       en: 'Ask someone whose job puts them with people all day — barber, bartender, taxi driver — the strangest thing that happened this week.',
       de: 'Frag jemanden, der beruflich den ganzen Tag mit Menschen zu tun hat – Friseur, Barkeeperin, Taxifahrer – nach dem Verrücktesten, das diese Woche passiert ist.',
@@ -229,6 +245,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-17',
     tier: 5,
+    category: 'attractive',
     text: {
       en: 'At a party or event, ask the person you find attractive what they’d rather be talking about than what everyone here is talking about.',
       de: 'Frag auf einer Party oder Veranstaltung die Person, die du attraktiv findest, worüber sie lieber reden würde als über das, worüber hier alle reden.',
@@ -243,6 +260,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-18',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'Ask someone who’s clearly a regular what you should know about this place — the order, the seat, the secret.',
       de: 'Frag jemanden, der hier offensichtlich Stammgast ist, was man über diesen Ort wissen sollte – die richtige Bestellung, den besten Platz, das Geheimnis.',
@@ -257,6 +275,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-19',
     tier: 5,
+    category: 'colleague',
     text: {
       en: 'Ask the attractive colleague or coursemate you never really talk to one genuine question about what they’re working on right now.',
       de: 'Stell der attraktiven Kollegin oder dem Kommilitonen, mit dem du nie wirklich sprichst, eine echte Frage zu dem, woran er oder sie gerade arbeitet.',
@@ -271,6 +290,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-20',
     tier: 5,
+    category: 'stranger',
     text: {
       en: 'When someone drops a detail in passing — “my sister”, “back from Lisbon” — catch it and come back to it: “wait, Lisbon?”',
       de: 'Wenn jemand ein Detail nur nebenbei erwähnt – ‚meine Schwester‘, ‚gerade aus Lissabon zurück‘: Fang es auf und komm darauf zurück. ‚Moment – Lissabon?‘',
@@ -285,6 +305,7 @@ export const tier05: Challenge[] = [
   {
     id: 't5-21',
     tier: 5,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for their honest opinion on something you’re genuinely torn about — and let yourself actually be swayed.',
       de: 'Bitte jemanden, den du attraktiv findest, um eine ehrliche Meinung zu etwas, bei dem du wirklich schwankst – und lass dich tatsächlich umstimmen.',

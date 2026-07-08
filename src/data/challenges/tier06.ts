@@ -5,6 +5,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-01',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Make eye contact with someone you find attractive and hold it for three seconds — with a soft smile.',
       de: 'Halte Blickkontakt mit jemandem, den du attraktiv findest – drei Sekunden, mit einem weichen Lächeln.',
@@ -19,6 +20,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-02',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Say “hi” in passing to someone you find attractive. Nothing more — just the greeting.',
       de: 'Sag im Vorbeigehen „Hi“ zu jemandem, den du attraktiv findest. Mehr nicht – nur der Gruß.',
@@ -33,6 +35,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-03',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Sit or stand near someone you find attractive — instead of at the maximum possible distance.',
       de: 'Setz oder stell dich in die Nähe von jemandem, den du attraktiv findest – statt so weit weg wie möglich.',
@@ -47,6 +50,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-04',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive a small practical question — the time, the wifi, whether the seat is free.',
       de: 'Stell jemandem, den du attraktiv findest, eine kleine praktische Frage – Uhrzeit, WLAN, ob der Platz frei ist.',
@@ -61,6 +65,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-05',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Make a light comment about the shared situation to someone attractive — the queue, the music, the menu.',
       de: 'Mach jemandem Attraktiven gegenüber eine leichte Bemerkung über die gemeinsame Situation – die Schlange, die Musik, die Karte.',
@@ -75,6 +80,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-06',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Smile first at someone you find attractive — before you know whether they’ll smile back.',
       de: 'Lächle zuerst – jemanden, den du attraktiv findest, bevor du weißt, ob zurückgelächelt wird.',
@@ -89,6 +95,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-07',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for a recommendation — what’s good here, what should I not miss?',
       de: 'Bitte jemanden, den du attraktiv findest, um eine Empfehlung – was ist hier gut, was darf ich nicht verpassen?',
@@ -103,6 +110,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-08',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'After a first shared glance, find their eyes again a minute later. The second look says what the first couldn’t.',
       de: 'Such nach dem ersten Blickwechsel eine Minute später noch einmal die Augen der Person. Der zweite Blick sagt, was der erste nicht konnte.',
@@ -117,6 +125,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-09',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'At a social event, introduce yourself to the person you’d normally avoid because they’re too attractive.',
       de: 'Stell dich auf einer Veranstaltung genau der Person vor, der du sonst ausweichst, weil sie dir zu attraktiv ist.',
@@ -131,6 +140,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-10',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone you find attractive for a tiny favour — “could you watch my things for a minute?”',
       de: 'Bitte jemanden, den du attraktiv findest, um einen kleinen Gefallen – „Könntest du kurz auf meine Sachen aufpassen?“',
@@ -145,6 +155,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-11',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'When you feel the urge to walk away from someone attractive, stay ten more seconds before deciding anything.',
       de: 'Wenn du den Drang spürst, vor jemandem Attraktivem zu flüchten: Bleib erst noch zehn Sekunden, bevor du irgendetwas entscheidest.',
@@ -159,6 +170,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-12',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Ask someone attractive about the thing in their hands, with your reason attached: “Is that book any good? I keep almost buying it.”',
       de: 'Frag jemanden Attraktiven nach dem Ding in seinen Händen – mit deinem Grund dazu: ‚Ist das Buch gut? Ich war dreimal kurz davor, es zu kaufen.‘',
@@ -173,6 +185,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-13',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'At a bar or counter, take the spot next to the person you find attractive instead of the one furthest away — order, settle in, and let a comment happen if it wants to.',
       de: 'Nimm an der Bar oder Theke den Platz neben der Person, die du attraktiv findest – statt den am weitesten entfernten. Bestell, komm an, und lass eine Bemerkung entstehen, wenn sie will.',
@@ -187,6 +200,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-14',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'After your practical question to someone attractive — the time, the wifi — add one more sentence before you go: a reaction, a thank-you with substance, a tiny observation.',
       de: 'Häng nach deiner praktischen Frage an jemanden Attraktiven – Uhrzeit, WLAN – noch einen Satz dran, bevor du gehst: eine Reaktion, ein Danke mit Substanz, eine kleine Beobachtung.',
@@ -201,6 +215,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-15',
     tier: 6,
+    category: 'stranger',
     text: {
       en: 'At an event, walk up to the person standing alone and open with the honest classic: “I don’t really know anyone here — mind if I stand with you?”',
       de: 'Geh auf einer Veranstaltung zu der Person, die allein herumsteht, und eröffne mit dem ehrlichen Klassiker: ‚Ich kenne hier kaum jemanden – darf ich mich dazustellen?‘',
@@ -215,6 +230,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-16',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'At the gym, ask the person you find attractive to work in with them or whether they’re done with the machine — eyes up, words unhurried.',
       de: 'Frag im Gym die Person, die du attraktiv findest, ob ihr euch beim Gerät abwechseln könnt oder ob sie fertig ist – Blick oben, Worte ohne Hektik.',
@@ -229,6 +245,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-17',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Someone attractive just did something small and real — caught a falling glass, calmed their dog, ordered the wildest thing on the menu? Say one sentence about it, in the moment.',
       de: 'Jemand Attraktives hat gerade etwas Kleines, Echtes getan – ein Glas aufgefangen, den Hund beruhigt, das wildeste Gericht der Karte bestellt? Sag einen Satz dazu – im Moment.',
@@ -243,6 +260,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-18',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'In the supermarket, ask the attractive person with the interesting cart how they cook that thing you’ve never dared to buy.',
       de: 'Frag im Supermarkt die attraktive Person mit dem interessanten Einkaufswagen, wie man das Ding zubereitet, das du dich nie zu kaufen traust.',
@@ -257,6 +275,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-19',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'You and someone attractive reach for the same shelf, look at the same poster, study the same menu board? Say the small true thing: “good taste.”',
       de: 'Ihr greift zum selben Regal, schaut auf dasselbe Plakat, studiert dieselbe Tafel – du und jemand Attraktives? Sag das kleine Wahre: ‚Guter Geschmack.‘',
@@ -271,6 +290,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-20',
     tier: 6,
+    category: 'stranger',
     text: {
       en: 'Ask someone photographing something — a building, a bird, the light — what caught their eye.',
       de: 'Frag jemanden, der etwas fotografiert – ein Gebäude, einen Vogel, das Licht –, was den Blick eingefangen hat.',
@@ -285,6 +305,7 @@ export const tier06: Challenge[] = [
   {
     id: 't6-21',
     tier: 6,
+    category: 'attractive',
     text: {
       en: 'Approach, exchange a few sentences — and then end it yourself while it’s still good: “Nice talking to you. Have a great day.”',
       de: 'Sprich an, wechsle ein paar Sätze – und beende es selbst, solange es noch gut ist: ‚Schön, kurz geredet zu haben. Einen schönen Tag dir.‘',
