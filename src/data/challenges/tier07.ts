@@ -156,4 +156,144 @@ export const tier07: Challenge[] = [
       fr: 'Un prénom prononcé avec chaleur réduit la distance plus vite que n’importe quelle phrase d’accroche.',
     },
   },
+  {
+    id: 't7-12',
+    tier: 7,
+    text: {
+      en: 'Tell someone attractive the specific detail you noticed about their choice — the book, the order, the jacket — and ask why exactly that one.',
+      de: 'Sag ihr oder ihm konkret, was dir an ihrer Wahl auffällt – Buch, Bestellung, Outfit-Detail – und frag, warum genau das.',
+      fr: 'Dis à la personne qui t’attire le détail précis que tu as remarqué dans son choix — le livre, la commande, un détail de tenue — et demande pourquoi celui-là.',
+    },
+    tip: {
+      en: 'A specific detail shows you actually looked instead of reciting a compliment. The why-question opens the door to a real conversation.',
+      de: 'Ein spezifisches Detail zeigt, dass du wirklich hinschaust, nicht nur ein Kompliment abspulst. Die Warum-Frage öffnet die Tür für ein echtes Gespräch.',
+      fr: 'Un détail précis montre que tu regardes vraiment, au lieu de dérouler un compliment. La question du pourquoi ouvre la porte d’une vraie conversation.',
+    },
+  },
+  {
+    id: 't7-13',
+    tier: 7,
+    text: {
+      en: 'Pass along a second opinion: “My friend and I were just saying your dog / your jacket / your order is excellent.”',
+      de: 'Überbring ein Kompliment mit Zeugen: ‚Meine Freundin und ich haben gerade gesagt, dass dein Hund / deine Jacke / deine Bestellung großartig ist.‘',
+      fr: 'Transmets un compliment à deux voix : « Mon amie et moi étions justement en train de dire que ton chien / ta veste / ta commande est top. »',
+    },
+    tip: {
+      en: 'A relayed compliment feels earned — two people agreed before it reached them. And it gives you a co-conspirator instead of a solo mission.',
+      de: 'Ein überbrachtes Kompliment fühlt sich verdient an – zwei Menschen waren sich einig, bevor es ankam. Und du hast eine Mitverschwörerin statt einer Solo-Mission.',
+      fr: 'Un compliment relayé semble mérité — deux personnes étaient d’accord avant qu’il arrive. Et tu as un complice au lieu d’une mission en solo.',
+    },
+  },
+  {
+    id: 't7-14',
+    tier: 7,
+    text: {
+      en: 'Let their choice change yours, and say so: “That looked so good, I’m ordering the same.”',
+      de: 'Lass ihre Wahl deine ändern – und sag es: ‚Das sah so gut aus, ich bestell dasselbe.‘',
+      fr: 'Laisse son choix changer le tien, et dis-le : « Ça avait l’air si bon que je prends la même chose. »',
+    },
+    tip: {
+      en: 'Actions flatter louder than adjectives. You didn’t just say their taste is good — you bet your own order on it.',
+      de: 'Taten schmeicheln lauter als Adjektive. Du hast nicht nur gesagt, dass der Geschmack gut ist – du hast deine eigene Bestellung darauf gewettet.',
+      fr: 'Les actes flattent plus fort que les adjectifs. Tu n’as pas seulement dit que son goût est bon — tu as parié ta propre commande dessus.',
+    },
+  },
+  {
+    id: 't7-15',
+    tier: 7,
+    text: {
+      en: 'Tell the person who just did something skilled — parked in an impossible spot, calmed a screaming toddler, fixed the jammed machine — that it was impressive.',
+      de: 'Sag der Person, die gerade etwas Können gezeigt hat – in eine unmögliche Lücke eingeparkt, ein schreiendes Kind beruhigt, den klemmenden Automaten repariert –, dass das beeindruckend war.',
+      fr: 'Dis à la personne qui vient de faire preuve d’adresse — se garer dans un espace impossible, calmer un bambin hurlant, réparer la machine coincée — que c’était impressionnant.',
+    },
+    tip: {
+      en: 'Competence compliments from strangers are rare enough to be remembered for weeks. Skill is always safe ground to praise.',
+      de: 'Kompetenz-Komplimente von Fremden sind so selten, dass man sich wochenlang an sie erinnert. Können ist immer sicherer Boden für Lob.',
+      fr: 'Les compliments de compétence venant d’inconnus sont assez rares pour qu’on s’en souvienne des semaines. Le savoir-faire est toujours un terrain sûr.',
+    },
+  },
+  {
+    id: 't7-16',
+    tier: 7,
+    text: {
+      en: 'You’ve been sitting on a compliment for someone attractive all evening? Deliver it on your way out — two seconds, then the door.',
+      de: 'Du sitzt den ganzen Abend auf einem Kompliment für jemanden Attraktiven? Gib es beim Rausgehen ab – zwei Sekunden, dann die Tür.',
+      fr: 'Tu couves un compliment pour quelqu’un qui t’attire depuis toute la soirée ? Livre-le en sortant — deux secondes, puis la porte.',
+    },
+    tip: {
+      en: 'Leaving anyway removes every stake: no awkward after, no plan needed. Deadlines are courage’s best friend.',
+      de: 'Dass du sowieso gehst, nimmt jeden Einsatz raus: kein unangenehmes Danach, kein Plan nötig. Deadlines sind der beste Freund des Muts.',
+      fr: 'Partir de toute façon supprime tout enjeu : pas d’après gênant, pas de plan nécessaire. Les deadlines sont les meilleures amies du courage.',
+    },
+  },
+  {
+    id: 't7-17',
+    tier: 7,
+    text: {
+      en: 'Compliment someone attractive on their taste — the playlist, the vinyl under their arm, the film they mentioned — and ask what you should try next.',
+      de: 'Mach jemandem Attraktiven ein Kompliment für seinen Geschmack – die Playlist, die Platte unterm Arm, den erwähnten Film – und frag, was du als Nächstes ausprobieren solltest.',
+      fr: 'Complimente quelqu’un qui t’attire sur son goût — la playlist, le vinyle sous le bras, le film mentionné — et demande ce que tu devrais essayer ensuite.',
+    },
+    tip: {
+      en: 'You’re doing two things at once: telling them their taste matters, and giving them the easy, pleasant job of curating for you.',
+      de: 'Du tust zwei Dinge gleichzeitig: Du sagst, dass ihr Geschmack zählt – und gibst ihr die leichte, angenehme Aufgabe, für dich zu kuratieren.',
+      fr: 'Tu fais deux choses à la fois : dire que son goût compte, et lui confier le rôle facile et agréable de curateur pour toi.',
+    },
+  },
+  {
+    id: 't7-18',
+    tier: 7,
+    text: {
+      en: 'Compliment something they clearly worked for — the marathon finisher shirt, the climber’s hands, the certificate on the wall behind them.',
+      de: 'Mach ein Kompliment für etwas, das erkennbar erarbeitet ist – das Marathon-Finisher-Shirt, die Kletterhände, das Zertifikat an der Wand dahinter.',
+      fr: 'Complimente quelque chose qui a visiblement demandé du travail — le t-shirt de finisher de marathon, les mains de grimpeur, le diplôme au mur derrière.',
+    },
+    tip: {
+      en: 'Praising effort honours the years, not the genes. It’s the compliment people wait whole seasons of their life to hear.',
+      de: 'Lob für Erarbeitetes ehrt die Jahre, nicht die Gene. Es ist das Kompliment, auf das Menschen halbe Lebensabschnitte lang warten.',
+      fr: 'Saluer l’effort honore les années, pas les gènes. C’est le compliment que les gens attendent parfois des saisons entières de leur vie.',
+    },
+  },
+  {
+    id: 't7-19',
+    tier: 7,
+    text: {
+      en: 'When someone compliments anything of yours today, say thank you, tell its one-line story — and hand back a real compliment of your own.',
+      de: 'Wenn dir heute jemand irgendein Kompliment macht: Sag danke, erzähl die Ein-Satz-Geschichte dahinter – und gib ein echtes Kompliment zurück.',
+      fr: 'Quand quelqu’un te complimente aujourd’hui, dis merci, raconte l’histoire en une phrase — et rends un vrai compliment à ton tour.',
+    },
+    tip: {
+      en: 'Receive, reveal, return: the full compliment exchange in three beats. Most people only ever practice the first.',
+      de: 'Annehmen, erzählen, zurückgeben: der volle Komplimente-Austausch in drei Schlägen. Die meisten üben ihr Leben lang nur den ersten.',
+      fr: 'Recevoir, raconter, rendre : l’échange de compliments complet en trois temps. La plupart des gens ne pratiquent que le premier de toute leur vie.',
+    },
+  },
+  {
+    id: 't7-20',
+    tier: 7,
+    text: {
+      en: 'Find the thing someone attractive is clearly proud of but nobody mentions — the immaculately kept bike, the hand-painted phone case, the pin collection — and mention it.',
+      de: 'Finde das, worauf jemand Attraktives sichtlich stolz ist, das aber niemand erwähnt – das makellos gepflegte Rad, die handbemalte Handyhülle, die Pin-Sammlung – und erwähn es.',
+      fr: 'Trouve la chose dont quelqu’un qui t’attire est visiblement fier mais dont personne ne parle — le vélo impeccablement entretenu, la coque peinte à la main, la collection de pin’s — et mentionne-la.',
+    },
+    tip: {
+      en: 'Everyone compliments the obvious. Noticing the tended-to thing tells them: you looked closer than everyone else today.',
+      de: 'Alle loben das Offensichtliche. Das gepflegte Detail zu bemerken sagt: Du hast heute genauer hingeschaut als alle anderen.',
+      fr: 'Tout le monde complimente l’évident. Remarquer la chose soignée lui dit : tu as regardé de plus près que tous les autres aujourd’hui.',
+    },
+  },
+  {
+    id: 't7-21',
+    tier: 7,
+    text: {
+      en: 'Today, give one compliment within five seconds of thinking it — before the editor in your head wakes up.',
+      de: 'Mach heute ein Kompliment innerhalb von fünf Sekunden, nachdem du es gedacht hast – bevor der Lektor in deinem Kopf aufwacht.',
+      fr: 'Aujourd’hui, fais un compliment dans les cinq secondes après l’avoir pensé — avant que l’éditeur dans ta tête ne se réveille.',
+    },
+    tip: {
+      en: 'Hesitation doesn’t improve compliments, it deletes them. The five-second rule ships the warm thought while it’s still warm.',
+      de: 'Zögern verbessert Komplimente nicht – es löscht sie. Die Fünf-Sekunden-Regel liefert den warmen Gedanken aus, solange er noch warm ist.',
+      fr: 'L’hésitation n’améliore pas les compliments, elle les supprime. La règle des cinq secondes livre la pensée chaleureuse tant qu’elle est encore chaude.',
+    },
+  },
 ]

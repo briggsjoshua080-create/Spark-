@@ -156,4 +156,144 @@ export const tier04: Challenge[] = [
       fr: 'La question transforme le compliment en porte d’entrée. L’autre sait tout de suite quoi en faire.',
     },
   },
+  {
+    id: 't4-12',
+    tier: 4,
+    text: {
+      en: 'Tell a parent that their kid is funny, polite or wonderfully curious — whatever is actually true.',
+      de: 'Sag einem Elternteil, dass sein Kind witzig, höflich oder herrlich neugierig ist – was eben wirklich stimmt.',
+      fr: 'Dis à un parent que son enfant est drôle, poli ou merveilleusement curieux — ce qui est vraiment le cas.',
+    },
+    tip: {
+      en: 'Complimenting the child praises the parent’s work without touching anything personal. It’s warmth with a perfect safety record.',
+      de: 'Ein Kompliment fürs Kind lobt die Arbeit der Eltern, ohne irgendetwas Persönliches zu berühren. Wärme mit perfekter Sicherheitsbilanz.',
+      fr: 'Complimenter l’enfant salue le travail du parent sans rien toucher de personnel. De la chaleur avec un bilan de sécurité parfait.',
+    },
+  },
+  {
+    id: 't4-13',
+    tier: 4,
+    text: {
+      en: 'When someone you find attractive smiles at you, return it fully — instead of looking away and regretting it for an hour.',
+      de: 'Wenn dich jemand Attraktives anlächelt: Lächle voll zurück – statt wegzuschauen und dich eine Stunde lang zu ärgern.',
+      fr: 'Quand quelqu’un qui t’attire te sourit, rends-le pleinement — au lieu de détourner les yeux et de le regretter pendant une heure.',
+    },
+    tip: {
+      en: 'Returning a smile isn’t a move, it’s an answer. You’re not starting anything; you’re just no longer refusing what’s offered.',
+      de: 'Ein erwidertes Lächeln ist kein Schachzug, sondern eine Antwort. Du fängst nichts an – du lehnst nur nicht mehr ab, was dir angeboten wird.',
+      fr: 'Rendre un sourire n’est pas une manœuvre, c’est une réponse. Tu ne lances rien ; tu arrêtes juste de refuser ce qu’on t’offre.',
+    },
+  },
+  {
+    id: 't4-14',
+    tier: 4,
+    text: {
+      en: 'Congratulate a stranger on a visibly good moment — the finisher medal, the graduation gown, the moving boxes, the brand-new puppy.',
+      de: 'Gratuliere einer fremden Person zu einem sichtbar guten Moment – Finisher-Medaille, Talar, Umzugskartons, brandneuer Welpe.',
+      fr: 'Félicite un inconnu pour un moment visiblement heureux — la médaille de finisher, la toge de diplômé, les cartons de déménagement, le chiot tout neuf.',
+    },
+    tip: {
+      en: 'On big days people are bursting to share. A stranger’s congratulations is often the one they remember.',
+      de: 'An großen Tagen wollen Menschen ihr Glück loswerden. Der Glückwunsch einer fremden Person ist oft der, der in Erinnerung bleibt.',
+      fr: 'Les grands jours, les gens débordent d’envie de partager. Les félicitations d’un inconnu sont souvent celles qu’on retient.',
+    },
+  },
+  {
+    id: 't4-15',
+    tier: 4,
+    text: {
+      en: 'Compliment the staff member you find attractive on a specific skill — the latte art, the knife work, how they handled the rush.',
+      de: 'Mach der Person hinterm Tresen, die du attraktiv findest, ein Kompliment für eine konkrete Fähigkeit – die Latte-Art, das Messerhandwerk, die Ruhe im Ansturm.',
+      fr: 'Complimente la personne du staff qui t’attire sur une compétence précise — le latte art, le travail au couteau, le calme pendant le rush.',
+    },
+    tip: {
+      en: 'Skill compliments are about what someone does, not how they look — which makes them safe to give and genuinely rare to receive.',
+      de: 'Komplimente für Können handeln davon, was jemand tut – nicht, wie jemand aussieht. Das macht sie sicher zu geben und erstaunlich selten zu bekommen.',
+      fr: 'Les compliments de compétence portent sur ce que fait la personne, pas sur son apparence — faciles à offrir, étonnamment rares à recevoir.',
+    },
+  },
+  {
+    id: 't4-16',
+    tier: 4,
+    text: {
+      en: 'When you see someone being kind to a third person — helping with a pram, giving directions — tell them you noticed: “that was a nice thing you did.”',
+      de: 'Wenn du siehst, wie jemand einem Dritten hilft – Kinderwagen tragen, Weg erklären: Sag, dass du es gesehen hast. ‚Das war nett von Ihnen.‘',
+      fr: 'Quand tu vois quelqu’un être gentil avec un tiers — aider avec une poussette, indiquer le chemin — dis-lui que tu l’as remarqué.',
+    },
+    tip: {
+      en: 'Kindness usually goes unwitnessed. Naming it rewards the person twice: once for the deed, once for being seen.',
+      de: 'Freundlichkeit passiert meist ohne Zeugen. Sie zu benennen belohnt doppelt: einmal für die Tat, einmal fürs Gesehenwerden.',
+      fr: 'La gentillesse passe le plus souvent sans témoin. La nommer récompense deux fois : une fois pour le geste, une fois pour avoir été vu.',
+    },
+  },
+  {
+    id: 't4-17',
+    tier: 4,
+    text: {
+      en: 'Compliment something an attractive person has clearly chosen — the vintage bike, the tote from a tiny bookshop, the enamel pins — and give yourself full permission to walk on afterwards.',
+      de: 'Mach jemandem Attraktiven ein Kompliment für etwas erkennbar Gewähltes – das Vintage-Rad, den Jutebeutel vom kleinen Buchladen, die Pins – und gib dir volle Erlaubnis, danach weiterzugehen.',
+      fr: 'Complimente quelqu’un qui t’attire sur un choix évident — le vélo vintage, le tote bag d’une petite librairie, les pin’s — et donne-toi pleinement le droit de continuer ton chemin ensuite.',
+    },
+    tip: {
+      en: 'For compliments with a racing heart, the exit is the secret ingredient: no wrong answers, no pressure to perform — just a light moment that lands.',
+      de: 'Bei Komplimenten mit Herzklopfen ist der Abgang die Geheimzutat: keine falschen Antworten, kein Druck weiterzumachen – nur ein leichter Moment, der ankommt.',
+      fr: 'Pour les compliments à cœur battant, la sortie est l’ingrédient secret : pas de mauvaise réponse, pas de pression — juste un moment léger qui touche juste.',
+    },
+  },
+  {
+    id: 't4-18',
+    tier: 4,
+    text: {
+      en: 'Tell a street musician or performer exactly what you liked about their set — and drop something in the hat.',
+      de: 'Sag einem Straßenmusiker oder einer Künstlerin genau, was dir an ihrem Auftritt gefallen hat – und wirf etwas in den Hut.',
+      fr: 'Dis à un musicien de rue ou un artiste exactement ce que tu as aimé dans sa performance — et laisse quelque chose dans le chapeau.',
+    },
+    tip: {
+      en: 'Performers hear coins more often than words. Specific praise from a stranger is the part they’ll tell their friends about.',
+      de: 'Künstler hören öfter Münzen als Worte. Das konkrete Lob eines Fremden ist der Teil, von dem sie ihren Freunden erzählen.',
+      fr: 'Les artistes entendent plus souvent des pièces que des mots. Le compliment précis d’un inconnu est la partie qu’ils raconteront à leurs amis.',
+    },
+  },
+  {
+    id: 't4-19',
+    tier: 4,
+    text: {
+      en: 'You overhear someone attractive say something genuinely funny or sharp? Tell them: “that was a good line.” Then back to your business.',
+      de: 'Du hörst zufällig, wie jemand Attraktives etwas wirklich Witziges oder Kluges sagt? Sag: ‚Der Satz war gut.‘ Und dann zurück zu deinen Dingen.',
+      fr: 'Tu entends quelqu’un qui t’attire dire quelque chose de vraiment drôle ou de finement vu ? Dis-lui : « bien envoyé ». Puis retourne à tes affaires.',
+    },
+    tip: {
+      en: 'You’re complimenting their mind in five words, with the exit built in. Wit is the compliment almost nobody thinks to give.',
+      de: 'Du machst in fünf Worten ein Kompliment für den Kopf – mit eingebautem Abgang. Witz ist das Kompliment, an das fast niemand denkt.',
+      fr: 'Tu complimentes son esprit en trois mots, avec la sortie intégrée. L’humour est le compliment auquel presque personne ne pense.',
+    },
+  },
+  {
+    id: 't4-20',
+    tier: 4,
+    text: {
+      en: 'Tell the owner of a small shop or café what you genuinely like about the place — the playlist, the plants, the way it feels.',
+      de: 'Sag der Inhaberin eines kleinen Ladens oder Cafés, was du an dem Ort wirklich magst – die Playlist, die Pflanzen, das Gefühl darin.',
+      fr: 'Dis au propriétaire d’une petite boutique ou d’un café ce que tu aimes vraiment dans ce lieu — la playlist, les plantes, l’atmosphère.',
+    },
+    tip: {
+      en: 'Owners pour themselves into rooms. Noticing the room is noticing them — warmth that lands deeper than you’d guess.',
+      de: 'Inhaber stecken sich selbst in ihre Räume. Den Raum zu bemerken heißt, sie zu bemerken – Wärme, die tiefer ankommt, als du denkst.',
+      fr: 'Les propriétaires se versent eux-mêmes dans leurs murs. Remarquer le lieu, c’est les remarquer eux — une chaleur qui touche plus profond qu’on ne croit.',
+    },
+  },
+  {
+    id: 't4-21',
+    tier: 4,
+    text: {
+      en: 'On your way out, wish the staff member you find attractive a good evening — using their name if it’s on a badge.',
+      de: 'Wünsch beim Rausgehen der Person im Service, die du attraktiv findest, einen schönen Abend – mit Namen, wenn er auf dem Schild steht.',
+      fr: 'En partant, souhaite une bonne soirée à la personne du staff qui t’attire — avec son prénom s’il est sur le badge.',
+    },
+    tip: {
+      en: 'A name plus a wish takes two seconds and zero courage tricks. You’re practicing warm, personal goodbyes where nothing can go wrong.',
+      de: 'Name plus Wunsch dauert zwei Sekunden und braucht keinen Mut-Trick. Du übst warme, persönliche Abschiede an einem Ort, wo nichts schiefgehen kann.',
+      fr: 'Un prénom plus un vœu prend deux secondes et n’exige aucun tour de courage. Tu répètes des au revoir chaleureux là où rien ne peut mal tourner.',
+    },
+  },
 ]

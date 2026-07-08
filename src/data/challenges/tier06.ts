@@ -156,4 +156,144 @@ export const tier06: Challenge[] = [
       fr: 'L’envie de fuir monte et redescend comme une vague. Dix secondes suffisent souvent pour retrouver ta liberté de choix.',
     },
   },
+  {
+    id: 't6-12',
+    tier: 6,
+    text: {
+      en: 'Ask someone attractive about the thing in their hands, with your reason attached: “Is that book any good? I keep almost buying it.”',
+      de: 'Frag jemanden Attraktiven nach dem Ding in seinen Händen – mit deinem Grund dazu: ‚Ist das Buch gut? Ich war dreimal kurz davor, es zu kaufen.‘',
+      fr: 'Interroge quelqu’un qui t’attire sur ce qu’il tient, avec ta raison en prime : « Il est bien, ce livre ? J’ai failli l’acheter trois fois. »',
+    },
+    tip: {
+      en: 'The visible object plus your honest reason equals a complete, natural opener. No line to remember — the situation wrote it for you.',
+      de: 'Sichtbares Objekt plus dein ehrlicher Grund ergibt einen kompletten, natürlichen Einstieg. Kein Spruch zum Merken – die Situation hat ihn für dich geschrieben.',
+      fr: 'L’objet visible plus ta raison honnête font une ouverture complète et naturelle. Aucune phrase à retenir — la situation l’a écrite pour toi.',
+    },
+  },
+  {
+    id: 't6-13',
+    tier: 6,
+    text: {
+      en: 'At a bar or counter, take the spot next to the person you find attractive instead of the one furthest away — order, settle in, and let a comment happen if it wants to.',
+      de: 'Nimm an der Bar oder Theke den Platz neben der Person, die du attraktiv findest – statt den am weitesten entfernten. Bestell, komm an, und lass eine Bemerkung entstehen, wenn sie will.',
+      fr: 'Au bar ou au comptoir, prends la place à côté de la personne qui t’attire plutôt que la plus éloignée — commande, installe-toi, et laisse une remarque naître si elle le veut.',
+    },
+    tip: {
+      en: 'Position does half the work of an approach. From one seat away, a conversation is a turn of the head — not a journey across the room.',
+      de: 'Die Position erledigt die halbe Arbeit des Ansprechens. Einen Platz entfernt ist ein Gespräch nur eine Kopfdrehung – kein Marsch durch den Raum.',
+      fr: 'La position fait la moitié du travail d’une approche. À une place de distance, une conversation n’est qu’un tour de tête — pas une traversée de la salle.',
+    },
+  },
+  {
+    id: 't6-14',
+    tier: 6,
+    text: {
+      en: 'After your practical question to someone attractive — the time, the wifi — add one more sentence before you go: a reaction, a thank-you with substance, a tiny observation.',
+      de: 'Häng nach deiner praktischen Frage an jemanden Attraktiven – Uhrzeit, WLAN – noch einen Satz dran, bevor du gehst: eine Reaktion, ein Danke mit Substanz, eine kleine Beobachtung.',
+      fr: 'Après ta question pratique à quelqu’un qui t’attire — l’heure, le wifi — ajoute une phrase avant de partir : une réaction, un merci avec de la matière, une petite observation.',
+    },
+    tip: {
+      en: 'The first question you’ve already mastered. The second sentence is the bridge between an excuse to speak and an actual exchange.',
+      de: 'Die erste Frage kannst du längst. Der zweite Satz ist die Brücke zwischen einem Vorwand zu sprechen und einem echten Austausch.',
+      fr: 'La première question, tu la maîtrises déjà. La deuxième phrase est le pont entre un prétexte pour parler et un véritable échange.',
+    },
+  },
+  {
+    id: 't6-15',
+    tier: 6,
+    text: {
+      en: 'At an event, walk up to the person standing alone and open with the honest classic: “I don’t really know anyone here — mind if I stand with you?”',
+      de: 'Geh auf einer Veranstaltung zu der Person, die allein herumsteht, und eröffne mit dem ehrlichen Klassiker: ‚Ich kenne hier kaum jemanden – darf ich mich dazustellen?‘',
+      fr: 'À un événement, va vers la personne qui se tient seule et ouvre avec le classique honnête : « Je ne connais presque personne ici — je peux rester avec toi ? »',
+    },
+    tip: {
+      en: 'You’re not intruding, you’re rescuing — most solo-standers are hoping for exactly this. Honesty about not knowing anyone is instant common ground.',
+      de: 'Du drängst dich nicht auf, du rettest – die meisten Allein-Steher hoffen genau darauf. Ehrlichkeit über das Fremdsein ist sofortiger gemeinsamer Boden.',
+      fr: 'Tu ne t’imposes pas, tu secours — la plupart des gens seuls espèrent exactement ça. L’honnêteté sur le fait de ne connaître personne crée un terrain commun immédiat.',
+    },
+  },
+  {
+    id: 't6-16',
+    tier: 6,
+    text: {
+      en: 'At the gym, ask the person you find attractive to work in with them or whether they’re done with the machine — eyes up, words unhurried.',
+      de: 'Frag im Gym die Person, die du attraktiv findest, ob ihr euch beim Gerät abwechseln könnt oder ob sie fertig ist – Blick oben, Worte ohne Hektik.',
+      fr: 'À la salle, demande à la personne qui t’attire si vous pouvez alterner sur la machine ou si elle a terminé — regard levé, mots posés.',
+    },
+    tip: {
+      en: 'It’s a hundred-percent legitimate gym question, which makes it the safest possible first contact — the only new part is who you’re asking.',
+      de: 'Das ist eine hundertprozentig legitime Gym-Frage – und damit der sicherste erste Kontakt überhaupt. Neu ist nur, wen du fragst.',
+      fr: 'C’est une question de salle cent pour cent légitime, donc le premier contact le plus sûr qui soit — la seule nouveauté, c’est à qui tu la poses.',
+    },
+  },
+  {
+    id: 't6-17',
+    tier: 6,
+    text: {
+      en: 'Someone attractive just did something small and real — caught a falling glass, calmed their dog, ordered the wildest thing on the menu? Say one sentence about it, in the moment.',
+      de: 'Jemand Attraktives hat gerade etwas Kleines, Echtes getan – ein Glas aufgefangen, den Hund beruhigt, das wildeste Gericht der Karte bestellt? Sag einen Satz dazu – im Moment.',
+      fr: 'Quelqu’un qui t’attire vient de faire quelque chose de petit et de vrai — rattraper un verre, calmer son chien, commander le plat le plus fou de la carte ? Dis une phrase dessus, dans l’instant.',
+    },
+    tip: {
+      en: 'Commenting on what someone just did is the freshest opener there is: it could only ever be said right now, by someone actually paying attention.',
+      de: 'Zu kommentieren, was jemand gerade getan hat, ist der frischeste Einstieg überhaupt: Er kann nur genau jetzt gesagt werden – von jemandem, der wirklich hinschaut.',
+      fr: 'Commenter ce que quelqu’un vient de faire est l’ouverture la plus fraîche qui soit : elle ne peut être dite que maintenant, par quelqu’un qui regarde vraiment.',
+    },
+  },
+  {
+    id: 't6-18',
+    tier: 6,
+    text: {
+      en: 'In the supermarket, ask the attractive person with the interesting cart how they cook that thing you’ve never dared to buy.',
+      de: 'Frag im Supermarkt die attraktive Person mit dem interessanten Einkaufswagen, wie man das Ding zubereitet, das du dich nie zu kaufen traust.',
+      fr: 'Au supermarché, demande à la personne attirante au caddie intrigant comment on cuisine ce truc que tu n’oses jamais acheter.',
+    },
+    tip: {
+      en: 'Same grocery move you’ve done with strangers — the ingredients are real, your curiosity is real, only the heartbeat is new.',
+      de: 'Derselbe Einkaufs-Zug, den du bei Fremden schon geübt hast – die Zutaten sind echt, deine Neugier ist echt, neu ist nur der Herzschlag.',
+      fr: 'Le même geste de courses que tu as déjà répété avec des inconnus — les ingrédients sont vrais, ta curiosité est vraie, seul le rythme cardiaque est nouveau.',
+    },
+  },
+  {
+    id: 't6-19',
+    tier: 6,
+    text: {
+      en: 'You and someone attractive reach for the same shelf, look at the same poster, study the same menu board? Say the small true thing: “good taste.”',
+      de: 'Ihr greift zum selben Regal, schaut auf dasselbe Plakat, studiert dieselbe Tafel – du und jemand Attraktives? Sag das kleine Wahre: ‚Guter Geschmack.‘',
+      fr: 'Vous tendez la main vers le même rayon, regardez la même affiche, étudiez la même ardoise — toi et quelqu’un qui t’attire ? Dis la petite vérité : « bon goût ».',
+    },
+    tip: {
+      en: 'Collision moments hand you the opener for free. Two people wanting the same thing at the same time is already a story — you just point at it.',
+      de: 'Kollisionsmomente schenken dir den Einstieg. Zwei Menschen, die im selben Moment dasselbe wollen, sind schon eine Geschichte – du zeigst nur darauf.',
+      fr: 'Les moments de collision t’offrent l’ouverture gratuitement. Deux personnes qui veulent la même chose au même moment, c’est déjà une histoire — tu ne fais que la montrer du doigt.',
+    },
+  },
+  {
+    id: 't6-20',
+    tier: 6,
+    text: {
+      en: 'Ask someone photographing something — a building, a bird, the light — what caught their eye.',
+      de: 'Frag jemanden, der etwas fotografiert – ein Gebäude, einen Vogel, das Licht –, was den Blick eingefangen hat.',
+      fr: 'Demande à quelqu’un qui photographie — un bâtiment, un oiseau, la lumière — ce qui a accroché son regard.',
+    },
+    tip: {
+      en: 'Photographers have already decided something is worth attention; you’re asking about a choice in progress. Instant, effortless depth.',
+      de: 'Wer fotografiert, hat schon entschieden, dass etwas Aufmerksamkeit verdient – du fragst nach einer Entscheidung im Entstehen. Sofortige, mühelose Tiefe.',
+      fr: 'Le photographe a déjà décidé que quelque chose mérite l’attention ; tu l’interroges sur un choix en train de se faire. Une profondeur immédiate, sans effort.',
+    },
+  },
+  {
+    id: 't6-21',
+    tier: 6,
+    text: {
+      en: 'Approach, exchange a few sentences — and then end it yourself while it’s still good: “Nice talking to you. Have a great day.”',
+      de: 'Sprich an, wechsle ein paar Sätze – und beende es selbst, solange es noch gut ist: ‚Schön, kurz geredet zu haben. Einen schönen Tag dir.‘',
+      fr: 'Aborde, échange quelques phrases — puis mets-y fin toi-même tant que c’est encore bien : « Content d’avoir discuté. Belle journée à toi. »',
+    },
+    tip: {
+      en: 'Ending first proves the approach needs nothing from them — which is exactly what makes it welcome. Leaving on a high note is a skill, not a loss.',
+      de: 'Wer zuerst geht, beweist: Dieses Ansprechen will nichts von dir – genau das macht es willkommen. Auf dem Höhepunkt zu gehen ist Können, kein Verlust.',
+      fr: 'Partir en premier prouve que ton approche n’exige rien — c’est exactement ce qui la rend bienvenue. Sortir au bon moment est un art, pas une défaite.',
+    },
+  },
 ]

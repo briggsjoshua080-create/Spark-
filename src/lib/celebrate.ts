@@ -4,7 +4,7 @@ const reducedMotion = () =>
   window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /* Ember palette — warm sparks, not rainbow party confetti */
-const EMBERS = ['#f59e4c', '#fbbf74', '#e8863a', '#fde6c8', '#d96f28']
+const EMBERS = ['#f0954b', '#d9823f', '#e8a86e', '#f5ede4', '#b56a30']
 
 /** Rising ember burst from the bottom center — the completion moment. */
 export function burstEmbers() {
