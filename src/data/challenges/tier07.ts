@@ -5,6 +5,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-01',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Compliment someone you find attractive on a choice they made — their style, their book, their order — then walk on.',
       de: 'Mach jemandem, den du attraktiv findest, ein Kompliment für eine Entscheidung – Stil, Buch, Bestellung – und geh dann weiter.',
@@ -19,6 +20,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-02',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Give a compliment plus a question to someone attractive — and stay for the answer this time.',
       de: 'Kompliment plus Frage an jemanden, den du attraktiv findest – und diesmal bleibst du für die Antwort.',
@@ -33,6 +35,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-03',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Tell someone their laugh or their energy is contagious — right when you notice it.',
       de: 'Sag jemandem, dass sein Lachen oder seine Energie ansteckend ist – genau in dem Moment, in dem es dir auffällt.',
@@ -47,6 +50,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-04',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Compliment something non-obvious: their focus while working, their patience, their taste in what they’re listening to.',
       de: 'Lobe etwas, das nicht offensichtlich ist: die Konzentration beim Arbeiten, die Geduld, den Musikgeschmack.',
@@ -61,6 +65,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-05',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'In a conversation, hold eye contact a beat longer than comfortable — twice.',
       de: 'Halte im Gespräch den Blickkontakt einen Moment länger als angenehm – zweimal.',
@@ -75,6 +80,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-06',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Give one compliment without softening it. No “sorry, but”, no “this is weird, but”. Just the sentence.',
       de: 'Mach ein Kompliment, ohne es abzuschwächen. Kein „Sorry, aber“, kein „Ist vielleicht komisch, aber“. Nur der Satz.',
@@ -89,6 +95,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-07',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Tell someone attractive “you have great taste” — about something specific — and mean it.',
       de: 'Sag jemandem Attraktiven „Du hast richtig guten Geschmack“ – zu etwas Konkretem – und mein es ernst.',
@@ -103,6 +110,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-08',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Ask someone attractive a genuinely curious question about them — not logistics — and follow up on the answer.',
       de: 'Stell jemandem Attraktiven eine ehrlich neugierige Frage über ihn oder sie – keine Logistik – und hak bei der Antwort nach.',
@@ -117,6 +125,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-09',
     tier: 7,
+    category: 'friends',
     text: {
       en: 'Compliment someone in front of others — low-key and kind, so it lifts them rather than spotlights them.',
       de: 'Mach jemandem vor anderen ein Kompliment – dezent und freundlich, sodass es die Person hebt statt bloßstellt.',
@@ -131,6 +140,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-10',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'In a conversation with someone you like, let a silence happen — and don’t rush to fill it.',
       de: 'Lass in einem Gespräch mit jemandem, den du magst, eine Stille entstehen – und füll sie nicht sofort.',
@@ -145,6 +155,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-11',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Use their name once in conversation after learning it — and watch how the moment changes.',
       de: 'Verwende im Gespräch einmal den Namen der Person, nachdem du ihn erfahren hast – und beobachte, wie sich der Moment verändert.',
@@ -159,6 +170,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-12',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Tell someone attractive the specific detail you noticed about their choice — the book, the order, the jacket — and ask why exactly that one.',
       de: 'Sag ihr oder ihm konkret, was dir an ihrer Wahl auffällt – Buch, Bestellung, Outfit-Detail – und frag, warum genau das.',
@@ -173,6 +185,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-13',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Pass along a second opinion: “My friend and I were just saying your dog / your jacket / your order is excellent.”',
       de: 'Überbring ein Kompliment mit Zeugen: ‚Meine Freundin und ich haben gerade gesagt, dass dein Hund / deine Jacke / deine Bestellung großartig ist.‘',
@@ -187,6 +200,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-14',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Let their choice change yours, and say so: “That looked so good, I’m ordering the same.”',
       de: 'Lass ihre Wahl deine ändern – und sag es: ‚Das sah so gut aus, ich bestell dasselbe.‘',
@@ -201,6 +215,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-15',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Tell the person who just did something skilled — parked in an impossible spot, calmed a screaming toddler, fixed the jammed machine — that it was impressive.',
       de: 'Sag der Person, die gerade etwas Können gezeigt hat – in eine unmögliche Lücke eingeparkt, ein schreiendes Kind beruhigt, den klemmenden Automaten repariert –, dass das beeindruckend war.',
@@ -215,6 +230,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-16',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'You’ve been sitting on a compliment for someone attractive all evening? Deliver it on your way out — two seconds, then the door.',
       de: 'Du sitzt den ganzen Abend auf einem Kompliment für jemanden Attraktiven? Gib es beim Rausgehen ab – zwei Sekunden, dann die Tür.',
@@ -229,6 +245,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-17',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Compliment someone attractive on their taste — the playlist, the vinyl under their arm, the film they mentioned — and ask what you should try next.',
       de: 'Mach jemandem Attraktiven ein Kompliment für seinen Geschmack – die Playlist, die Platte unterm Arm, den erwähnten Film – und frag, was du als Nächstes ausprobieren solltest.',
@@ -243,6 +260,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-18',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Compliment something they clearly worked for — the marathon finisher shirt, the climber’s hands, the certificate on the wall behind them.',
       de: 'Mach ein Kompliment für etwas, das erkennbar erarbeitet ist – das Marathon-Finisher-Shirt, die Kletterhände, das Zertifikat an der Wand dahinter.',
@@ -257,6 +275,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-19',
     tier: 7,
+    category: 'friends',
     text: {
       en: 'When someone compliments anything of yours today, say thank you, tell its one-line story — and hand back a real compliment of your own.',
       de: 'Wenn dir heute jemand irgendein Kompliment macht: Sag danke, erzähl die Ein-Satz-Geschichte dahinter – und gib ein echtes Kompliment zurück.',
@@ -271,6 +290,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-20',
     tier: 7,
+    category: 'attractive',
     text: {
       en: 'Find the thing someone attractive is clearly proud of but nobody mentions — the immaculately kept bike, the hand-painted phone case, the pin collection — and mention it.',
       de: 'Finde das, worauf jemand Attraktives sichtlich stolz ist, das aber niemand erwähnt – das makellos gepflegte Rad, die handbemalte Handyhülle, die Pin-Sammlung – und erwähn es.',
@@ -285,6 +305,7 @@ export const tier07: Challenge[] = [
   {
     id: 't7-21',
     tier: 7,
+    category: 'stranger',
     text: {
       en: 'Today, give one compliment within five seconds of thinking it — before the editor in your head wakes up.',
       de: 'Mach heute ein Kompliment innerhalb von fünf Sekunden, nachdem du es gedacht hast – bevor der Lektor in deinem Kopf aufwacht.',

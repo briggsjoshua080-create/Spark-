@@ -28,10 +28,12 @@ function daySeed(now = Date.now()): number {
 }
 
 /**
- * Build today's deck:
- * 1. Uncompleted challenges from the current tier first,
- * 2. then uncompleted from lower tiers (spaced practice),
- * 3. then completed ones from unlocked tiers (repeatable).
+ * Build today's deck. Every card from every tier is available — nothing
+ * is gated behind progression:
+ * 1. Uncompleted challenges from the current tier first (they match the
+ *    user's rank, so they surface on top),
+ * 2. then uncompleted ones from all other tiers,
+ * 3. then completed ones (repeatable).
  * Cards the user swiped "not now" this session go to the back of their group.
  */
 export function buildDeck(
@@ -43,24 +45,23 @@ export function buildDeck(
   const doneIds = new Set(
     log.filter((e) => e.action === 'done').map((e) => e.challengeId),
   )
-  const unlocked = CHALLENGES.filter((c) => c.tier <= currentTier)
   const seed = daySeed(now)
 
   const freshCurrent = seededShuffle(
-    unlocked.filter((c) => c.tier === currentTier && !doneIds.has(c.id)),
+    CHALLENGES.filter((c) => c.tier === currentTier && !doneIds.has(c.id)),
     seed,
   )
-  const freshLower = seededShuffle(
-    unlocked.filter((c) => c.tier < currentTier && !doneIds.has(c.id)),
+  const freshOther = seededShuffle(
+    CHALLENGES.filter((c) => c.tier !== currentTier && !doneIds.has(c.id)),
     seed ^ 0x9e3779b9,
   )
   const replayable = seededShuffle(
-    unlocked.filter((c) => doneIds.has(c.id)),
+    CHALLENGES.filter((c) => doneIds.has(c.id)),
     seed ^ 0x85ebca6b,
   )
 
   const passed = new Set(passedIds)
-  const order = [...freshCurrent, ...freshLower, ...replayable]
+  const order = [...freshCurrent, ...freshOther, ...replayable]
   const active = order.filter((c) => !passed.has(c.id))
   const deferred = order.filter((c) => passed.has(c.id))
   return [...active, ...deferred]

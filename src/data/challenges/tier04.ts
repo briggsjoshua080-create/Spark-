@@ -5,6 +5,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-01',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Compliment a stranger on something they chose — a bag, a jacket, shoes. Anyone, not someone you’re drawn to.',
       de: 'Mach einer fremden Person ein Kompliment für etwas, das sie gewählt hat – Tasche, Jacke, Schuhe. Irgendwem, nicht jemandem, der dich reizt.',
@@ -19,6 +20,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-02',
     tier: 4,
+    category: 'service',
     text: {
       en: 'Tell a staff member they’re doing a great job — and name the specific thing they did well.',
       de: 'Sag einer Mitarbeiterin, dass sie ihren Job großartig macht – und benenne konkret, was gut war.',
@@ -33,6 +35,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-03',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Compliment someone’s dog, bike, or laptop stickers — and stay for a moment of chat.',
       de: 'Mach jemandem ein Kompliment zu Hund, Fahrrad oder Laptop-Stickern – und bleib für einen kurzen Plausch.',
@@ -47,6 +50,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-04',
     tier: 4,
+    category: 'friends',
     text: {
       en: 'Tell a friend or colleague, face to face, one thing you genuinely appreciate about them.',
       de: 'Sag einem Freund oder einer Kollegin von Angesicht zu Angesicht eine Sache, die du ehrlich an ihr schätzt.',
@@ -61,6 +65,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-05',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Drop a compliment in passing — “great jacket” — and keep walking. No stopping, no expecting anything.',
       de: 'Wirf im Vorbeigehen ein Kompliment ab – „Coole Jacke“ – und geh weiter. Nicht stehen bleiben, nichts erwarten.',
@@ -75,6 +80,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-06',
     tier: 4,
+    category: 'service',
     text: {
       en: 'Before leaving a café or restaurant, tell whoever made it that the coffee or food was genuinely good.',
       de: 'Sag vor dem Gehen im Café oder Restaurant der Person, die es gemacht hat, dass Kaffee oder Essen wirklich gut waren.',
@@ -89,6 +95,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-07',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'When something in public makes you smile, let it show — and share the look with whoever noticed too.',
       de: 'Wenn dich etwas in der Öffentlichkeit zum Lächeln bringt: Zeig es – und teile den Blick mit dem, der es auch bemerkt hat.',
@@ -103,6 +110,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-08',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Offer help to someone who could use it — a heavy bag, a high shelf, a lost look.',
       de: 'Biete jemandem Hilfe an, der sie brauchen könnte – schwere Tasche, hohes Regal, suchender Blick.',
@@ -117,6 +125,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-09',
     tier: 4,
+    category: 'friends',
     text: {
       en: 'Next time someone compliments you, accept it with only “thank you — that makes me happy.” No deflecting.',
       de: 'Wenn dir das nächste Mal jemand ein Kompliment macht: Nimm es nur mit „Danke – das freut mich“ an. Nicht abwiegeln.',
@@ -131,6 +140,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-10',
     tier: 4,
+    category: 'colleague',
     text: {
       en: 'Praise a coworker’s or classmate’s idea out loud, in front of others.',
       de: 'Lobe die Idee eines Kollegen oder einer Kommilitonin laut – vor anderen.',
@@ -145,6 +155,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-11',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Give a compliment plus one question: “Nice jacket — where did you find it?”',
       de: 'Verbinde ein Kompliment mit einer Frage: „Schöne Jacke – wo hast du die her?“',
@@ -159,6 +170,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-12',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Tell a parent that their kid is funny, polite or wonderfully curious — whatever is actually true.',
       de: 'Sag einem Elternteil, dass sein Kind witzig, höflich oder herrlich neugierig ist – was eben wirklich stimmt.',
@@ -173,6 +185,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-13',
     tier: 4,
+    category: 'attractive',
     text: {
       en: 'When someone you find attractive smiles at you, return it fully — instead of looking away and regretting it for an hour.',
       de: 'Wenn dich jemand Attraktives anlächelt: Lächle voll zurück – statt wegzuschauen und dich eine Stunde lang zu ärgern.',
@@ -187,6 +200,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-14',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Congratulate a stranger on a visibly good moment — the finisher medal, the graduation gown, the moving boxes, the brand-new puppy.',
       de: 'Gratuliere einer fremden Person zu einem sichtbar guten Moment – Finisher-Medaille, Talar, Umzugskartons, brandneuer Welpe.',
@@ -201,6 +215,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-15',
     tier: 4,
+    category: 'attractive',
     text: {
       en: 'Compliment the staff member you find attractive on a specific skill — the latte art, the knife work, how they handled the rush.',
       de: 'Mach der Person hinterm Tresen, die du attraktiv findest, ein Kompliment für eine konkrete Fähigkeit – die Latte-Art, das Messerhandwerk, die Ruhe im Ansturm.',
@@ -215,6 +230,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-16',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'When you see someone being kind to a third person — helping with a pram, giving directions — tell them you noticed: “that was a nice thing you did.”',
       de: 'Wenn du siehst, wie jemand einem Dritten hilft – Kinderwagen tragen, Weg erklären: Sag, dass du es gesehen hast. ‚Das war nett von Ihnen.‘',
@@ -229,6 +245,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-17',
     tier: 4,
+    category: 'attractive',
     text: {
       en: 'Compliment something an attractive person has clearly chosen — the vintage bike, the tote from a tiny bookshop, the enamel pins — and give yourself full permission to walk on afterwards.',
       de: 'Mach jemandem Attraktiven ein Kompliment für etwas erkennbar Gewähltes – das Vintage-Rad, den Jutebeutel vom kleinen Buchladen, die Pins – und gib dir volle Erlaubnis, danach weiterzugehen.',
@@ -243,6 +260,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-18',
     tier: 4,
+    category: 'stranger',
     text: {
       en: 'Tell a street musician or performer exactly what you liked about their set — and drop something in the hat.',
       de: 'Sag einem Straßenmusiker oder einer Künstlerin genau, was dir an ihrem Auftritt gefallen hat – und wirf etwas in den Hut.',
@@ -257,6 +275,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-19',
     tier: 4,
+    category: 'attractive',
     text: {
       en: 'You overhear someone attractive say something genuinely funny or sharp? Tell them: “that was a good line.” Then back to your business.',
       de: 'Du hörst zufällig, wie jemand Attraktives etwas wirklich Witziges oder Kluges sagt? Sag: ‚Der Satz war gut.‘ Und dann zurück zu deinen Dingen.',
@@ -271,6 +290,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-20',
     tier: 4,
+    category: 'service',
     text: {
       en: 'Tell the owner of a small shop or café what you genuinely like about the place — the playlist, the plants, the way it feels.',
       de: 'Sag der Inhaberin eines kleinen Ladens oder Cafés, was du an dem Ort wirklich magst – die Playlist, die Pflanzen, das Gefühl darin.',
@@ -285,6 +305,7 @@ export const tier04: Challenge[] = [
   {
     id: 't4-21',
     tier: 4,
+    category: 'attractive',
     text: {
       en: 'On your way out, wish the staff member you find attractive a good evening — using their name if it’s on a badge.',
       de: 'Wünsch beim Rausgehen der Person im Service, die du attraktiv findest, einen schönen Abend – mit Namen, wenn er auf dem Schild steht.',

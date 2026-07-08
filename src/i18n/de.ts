@@ -28,6 +28,17 @@ export const de: Dict = {
     emptyBody:
       'Du bist durch alle Karten, die du gerade erreichen kannst. Komm morgen wieder – oder wiederhole einen Favoriten.',
     reshuffle: 'Deck neu mischen',
+    emptyFilterTitle: 'Keine Karten hier',
+    emptyFilterBody:
+      'Du bist vorerst durch alle Karten dieser Kategorie. Probier eine andere – oder komm morgen wieder.',
+    categories: {
+      all: 'Alle',
+      attractive: 'Attraktive Person',
+      stranger: 'Fremde',
+      friends: 'Freunde & Familie',
+      service: 'Kellner / Service',
+      colleague: 'Kollegen',
+    },
     tipLabel: 'Warum das wirkt',
     xpLabel: (xp: number) => `+${xp} XP`,
     nextTierAt: (xp: number) => `Nächste Stufe bei ${xp} XP`,

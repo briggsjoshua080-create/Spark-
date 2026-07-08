@@ -5,6 +5,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-01',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask someone for a recommendation, then ask one follow-up question about their answer.',
       de: 'Frag jemanden nach einer Empfehlung – und stell danach eine Nachfrage zu der Antwort.',
@@ -19,6 +20,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-02',
     tier: 3,
+    category: 'service',
     text: {
       en: 'At the checkout, ask the cashier how their shift is going — and respond to what they actually say.',
       de: 'Frag an der Kasse, wie die Schicht so läuft – und geh auf das ein, was wirklich geantwortet wird.',
@@ -33,6 +35,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-03',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask someone walking a dog about the dog — its name, its age, its favourite crime.',
       de: 'Sprich jemanden mit Hund auf den Hund an – Name, Alter, Lieblingsunfug.',
@@ -47,6 +50,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-04',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask someone reading a book what they’re reading, and whether it’s any good.',
       de: 'Frag jemanden mit Buch, was er oder sie gerade liest – und ob es sich lohnt.',
@@ -61,6 +65,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-05',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'In a queue, make one light comment and let a small conversation happen if it wants to.',
       de: 'Mach in einer Schlange eine leichte Bemerkung – und lass ein kleines Gespräch entstehen, wenn es das will.',
@@ -75,6 +80,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-06',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask a stranger to take a photo of you, and chat for a moment while you hand over your phone.',
       de: 'Bitte eine fremde Person, ein Foto von dir zu machen – und plaudere kurz, während du dein Handy übergibst.',
@@ -89,6 +95,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-07',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask someone how their day is going, and share one real thing about yours.',
       de: 'Frag jemanden, wie sein Tag läuft – und erzähl eine echte Kleinigkeit aus deinem.',
@@ -103,6 +110,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-08',
     tier: 3,
+    category: 'service',
     text: {
       en: 'At a market or bakery, ask the vendor what’s freshest or what they’re proud of today.',
       de: 'Frag auf dem Markt oder in der Bäckerei, was heute besonders frisch ist – oder worauf man dort stolz ist.',
@@ -117,6 +125,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-09',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'At a bus stop or platform, ask someone whether this bus or train usually runs on time.',
       de: 'Frag an der Haltestelle oder am Gleis, ob dieser Bus oder Zug normalerweise pünktlich ist.',
@@ -131,6 +140,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-10',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Notice something someone is carrying — an instrument, sports gear, flowers — and ask about it.',
       de: 'Achte darauf, was jemand bei sich trägt – ein Instrument, Sportzeug, Blumen – und frag danach.',
@@ -145,6 +155,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-11',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'If you learn someone’s name in a small conversation, use it once when you say goodbye.',
       de: 'Wenn du in einem kurzen Gespräch einen Namen erfährst: Verwende ihn einmal beim Verabschieden.',
@@ -159,6 +170,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-12',
     tier: 3,
+    category: 'attractive',
     text: {
       en: 'At the gym, ask the person you find attractive how many sets they have left — and add one light line, like whether the machine is worth the wait.',
       de: 'Frag im Gym die Person, die du attraktiv findest, wie viele Sätze sie noch hat – und häng einen leichten Satz dran, etwa ob sich das Warten aufs Gerät lohnt.',
@@ -173,6 +185,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-13',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Pick up on something the person just said or did, and ask one layer deeper — not just “oh, interesting”, but a real follow-up question.',
       de: 'Greif auf, was die Person gerade gesagt oder getan hat, und frag eine Ebene tiefer nach – nicht nur ‚ach, interessant‘, sondern eine echte Folgefrage.',
@@ -187,6 +200,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-14',
     tier: 3,
+    category: 'attractive',
     text: {
       en: 'In a class, course or club, ask the person you find attractive how long they’ve been doing this — and what got them started.',
       de: 'Frag im Kurs, im Training oder im Verein die Person, die du attraktiv findest, wie lange sie das schon macht – und wie sie dazu gekommen ist.',
@@ -201,6 +215,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-15',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Someone’s unloading interesting groceries at the checkout? Ask what they’re making tonight.',
       de: 'Jemand legt an der Kasse spannende Zutaten aufs Band? Frag, was heute Abend gekocht wird.',
@@ -215,6 +230,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-16',
     tier: 3,
+    category: 'attractive',
     text: {
       en: 'At a concert, record shop or merch stand, ask the person you find attractive if they’ve seen this artist before — or what you’re in for.',
       de: 'Frag beim Konzert, im Plattenladen oder am Merch-Stand die Person, die du attraktiv findest, ob sie die Band schon mal gesehen hat – oder was dich erwartet.',
@@ -229,6 +245,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-17',
     tier: 3,
+    category: 'colleague',
     text: {
       en: 'Ask a colleague or classmate about their weekend — and instead of saying “nice”, ask one real question about what they tell you.',
       de: 'Frag eine Kollegin oder einen Kommilitonen nach dem Wochenende – und statt ‚schön‘ zu sagen, stell eine echte Frage zu dem, was du hörst.',
@@ -243,6 +260,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-18',
     tier: 3,
+    category: 'attractive',
     text: {
       en: 'When someone you find attractive makes a passing comment — the weather, the delay, the music — answer with a sentence plus a question, and keep it alive for three exchanges.',
       de: 'Wenn jemand Attraktives nebenbei etwas sagt – übers Wetter, die Verspätung, die Musik: Antworte mit Satz plus Gegenfrage und halt es drei Wortwechsel lang am Leben.',
@@ -257,6 +275,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-19',
     tier: 3,
+    category: 'stranger',
     text: {
       en: 'Ask someone doing something visibly interesting — sketching, fixing a bike, writing postcards — what they’re working on.',
       de: 'Frag jemanden, der sichtbar an etwas arbeitet – zeichnet, ein Fahrrad repariert, Postkarten schreibt –, was da gerade entsteht.',
@@ -271,6 +290,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-20',
     tier: 3,
+    category: 'attractive',
     text: {
       en: 'The dog belongs to someone you find attractive? Ask about the dog — and stay one question longer than you normally would.',
       de: 'Der Hund gehört jemandem, den du attraktiv findest? Frag nach dem Hund – und bleib eine Frage länger, als du normalerweise würdest.',
@@ -285,6 +305,7 @@ export const tier03: Challenge[] = [
   {
     id: 't3-21',
     tier: 3,
+    category: 'service',
     text: {
       en: 'At the bakery, kiosk or café you visit all the time, ask the person behind the counter their name — and use it next time.',
       de: 'Frag in der Bäckerei, am Kiosk oder im Café, wo du ständig bist, die Person hinter dem Tresen nach ihrem Namen – und benutz ihn beim nächsten Mal.',

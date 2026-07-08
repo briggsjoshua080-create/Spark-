@@ -2,9 +2,18 @@ export type Lang = 'en' | 'de' | 'fr'
 
 export type Localized = Record<Lang, string>
 
+/** Who the challenge is aimed at — used by the deck's category filter */
+export type Category =
+  | 'attractive'
+  | 'stranger'
+  | 'friends'
+  | 'service'
+  | 'colleague'
+
 export interface Challenge {
   id: string
   tier: number
+  category: Category
   text: Localized
   tip: Localized
 }

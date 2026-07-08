@@ -26,6 +26,17 @@ export const en = {
     emptyBody:
       'You’ve been through every card you can reach right now. Come back tomorrow — or replay a favourite from your progress.',
     reshuffle: 'Shuffle the deck again',
+    emptyFilterTitle: 'No cards here',
+    emptyFilterBody:
+      'You’ve been through every card in this category for now. Try another one — or come back tomorrow.',
+    categories: {
+      all: 'All',
+      attractive: 'Attractive Person',
+      stranger: 'Stranger',
+      friends: 'Friends & Family',
+      service: 'Waiter / Service',
+      colleague: 'Colleague',
+    },
     tipLabel: 'Why this works',
     xpLabel: (xp: number) => `+${xp} XP`,
     nextTierAt: (xp: number) => `Next tier at ${xp} XP`,

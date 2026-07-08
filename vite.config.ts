@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/favicon.svg', 'icons/apple-touch-icon.png'],
+      includeAssets: ['icons/favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Spark — Social Confidence Trainer',
         short_name: 'Spark',
