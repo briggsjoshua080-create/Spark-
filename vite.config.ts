@@ -14,8 +14,8 @@ export default defineConfig({
         short_name: 'Spark',
         description:
           'Small acts of courage, every day. A private trainer for approaching people you find attractive.',
-        theme_color: '#15120e',
-        background_color: '#15120e',
+        theme_color: '#15100c',
+        background_color: '#15100c',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',

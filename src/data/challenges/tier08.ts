@@ -156,4 +156,144 @@ export const tier08: Challenge[] = [
       fr: 'Ce sont les fins qu’on retient. Une sortie calme et chaleureuse réécrit la façon dont toute la rencontre est mémorisée — pour vous deux.',
     },
   },
+  {
+    id: 't8-12',
+    tier: 8,
+    text: {
+      en: 'Mid-conversation with someone you like, say it when it’s true: “You’re easy to talk to.”',
+      de: 'Sag es mitten im Gespräch mit jemandem, den du magst, wenn es stimmt: ‚Mit dir redet es sich leicht.‘',
+      fr: 'En pleine conversation avec quelqu’un qui te plaît, dis-le quand c’est vrai : « C’est facile de parler avec toi. »',
+    },
+    tip: {
+      en: 'Named mid-stream, it changes the temperature of everything after. It’s intent without an ask — just an honest reading of the moment.',
+      de: 'Mitten im Fluss ausgesprochen verändert es die Temperatur von allem danach. Absicht ohne Bitte – nur eine ehrliche Beschreibung des Moments.',
+      fr: 'Dit en plein courant, ça change la température de toute la suite. C’est de l’intention sans demande — juste une lecture honnête du moment.',
+    },
+  },
+  {
+    id: 't8-13',
+    tier: 8,
+    text: {
+      en: 'The standing conversation is going well? Upgrade it: “Want to grab that table?”',
+      de: 'Das Stehgespräch läuft gut? Mach ein Upgrade: ‚Sollen wir uns den Tisch da schnappen?‘',
+      fr: 'La conversation debout se passe bien ? Passe au niveau supérieur : « On prend cette table ? »',
+    },
+    tip: {
+      en: 'Sitting down together is a soft commitment to more time. Suggesting it says “I’d like this to continue” without a single loaded word.',
+      de: 'Sich gemeinsam zu setzen ist ein sanftes Bekenntnis zu mehr Zeit. Der Vorschlag sagt ‚Ich will, dass das weitergeht‘ – ohne ein einziges großes Wort.',
+      fr: 'S’asseoir ensemble est un engagement doux à plus de temps. Le proposer dit « j’aimerais que ça continue » sans un seul mot lourd.',
+    },
+  },
+  {
+    id: 't8-14',
+    tier: 8,
+    text: {
+      en: 'When they ask a polite question, answer with the real version — what you’re actually excited or worried about — not the small-talk version.',
+      de: 'Wenn dir eine höfliche Frage gestellt wird: Antworte mit der echten Version – was dich wirklich umtreibt oder freut –, nicht mit der Small-Talk-Version.',
+      fr: 'Quand on te pose une question polie, réponds avec la vraie version — ce qui t’enthousiasme ou te préoccupe vraiment — pas la version small talk.',
+    },
+    tip: {
+      en: 'Depth is an invitation: one honest answer gives the other person permission to stop performing too.',
+      de: 'Tiefe ist eine Einladung: Eine ehrliche Antwort gibt der anderen Person die Erlaubnis, ebenfalls aufzuhören zu spielen.',
+      fr: 'La profondeur est une invitation : une réponse honnête donne à l’autre la permission d’arrêter de jouer, elle aussi.',
+    },
+  },
+  {
+    id: 't8-15',
+    tier: 8,
+    text: {
+      en: 'When someone you like teases you, don’t just laugh — tease back once, same register, kind.',
+      de: 'Wenn dich jemand, den du magst, aufzieht: Lach nicht nur – gib einmal zurück, im selben Ton, freundlich.',
+      fr: 'Quand quelqu’un qui te plaît te taquine, ne te contente pas de rire — taquine en retour, une fois, sur le même ton, gentiment.',
+    },
+    tip: {
+      en: 'Returning a tease says “I can play” — it turns banter from a test you’re passing into a game you’re both in.',
+      de: 'Zurückzunecken sagt ‚Ich kann mitspielen‘ – es macht aus Geplänkel keinen Test, den du bestehst, sondern ein Spiel, in dem ihr beide seid.',
+      fr: 'Rendre une taquinerie dit « je sais jouer » — le badinage cesse d’être un test que tu passes pour devenir un jeu à deux.',
+    },
+  },
+  {
+    id: 't8-16',
+    tier: 8,
+    text: {
+      en: 'Say it to the semi-regular you keep crossing paths with: “I was hoping you’d be here.”',
+      de: 'Sag es der Person, der du immer wieder über den Weg läufst: ‚Ich hatte gehofft, dass du da bist.‘',
+      fr: 'Dis-le à la personne que tu croises sans cesse : « J’espérais que tu serais là. »',
+    },
+    tip: {
+      en: 'Six words, no request attached — but they transform “we keep meeting by accident” into “I notice when you’re not here.”',
+      de: 'Wenige Worte, keine Bitte dabei – aber sie verwandeln ‚Wir treffen uns zufällig‘ in ‚Ich merke, wenn du fehlst.‘',
+      fr: 'Quelques mots, aucune demande — mais ils transforment « on se croise par hasard » en « je remarque quand tu n’es pas là ».',
+    },
+  },
+  {
+    id: 't8-17',
+    tier: 8,
+    text: {
+      en: 'In a group conversation, pull the quiet person in: “What do you think? You’ve been suspiciously silent.”',
+      de: 'Hol im Gruppengespräch die stille Person rein: ‚Was denkst du? Du bist verdächtig ruhig.‘',
+      fr: 'Dans une conversation de groupe, fais entrer la personne silencieuse : « Et toi, t’en penses quoi ? Tu es étrangement calme. »',
+    },
+    tip: {
+      en: 'Making space for others is social confidence at its most generous — and everyone in the group registers who did it.',
+      de: 'Anderen Raum zu machen ist soziales Selbstvertrauen in seiner großzügigsten Form – und jeder in der Runde registriert, wer es getan hat.',
+      fr: 'Faire de la place aux autres est la forme la plus généreuse de la confiance sociale — et tout le groupe enregistre qui l’a fait.',
+    },
+  },
+  {
+    id: 't8-18',
+    tier: 8,
+    text: {
+      en: 'When the conversation is genuinely good, say so while it’s happening: “Okay, this is the best conversation I’ve had all week.”',
+      de: 'Wenn das Gespräch wirklich gut ist, sag es mittendrin: ‚Okay, das ist das beste Gespräch meiner Woche.‘',
+      fr: 'Quand la conversation est vraiment bonne, dis-le pendant qu’elle a lieu : « Bon, c’est la meilleure conversation de ma semaine. »',
+    },
+    tip: {
+      en: 'Real-time appreciation can’t be mistaken for politeness — goodbyes get discounted, but mid-moment honesty is heard at full volume.',
+      de: 'Wertschätzung in Echtzeit kann nicht als Höflichkeit missverstanden werden – Abschiedsworte werden rabattiert, Ehrlichkeit mittendrin kommt in voller Lautstärke an.',
+      fr: 'L’appréciation en temps réel ne peut pas passer pour de la politesse — les mots d’adieu sont soldés, l’honnêteté en plein moment s’entend à plein volume.',
+    },
+  },
+  {
+    id: 't8-19',
+    tier: 8,
+    text: {
+      en: 'Rain starts, the terrace fills up, seats run out — offer to share with the person you find attractive: “There’s plenty of room.”',
+      de: 'Der Regen setzt ein, die Terrasse ist voll, Plätze werden knapp – biete der Person, die du attraktiv findest, an zu teilen: ‚Hier ist genug Platz.‘',
+      fr: 'La pluie commence, la terrasse se remplit, les places manquent — propose de partager à la personne qui t’attire : « Il y a largement la place. »',
+    },
+    tip: {
+      en: 'Offering beats asking: you’re giving shelter, space or a seat, and the conversation that follows is a natural thank-you, not a favor.',
+      de: 'Anbieten schlägt Bitten: Du gibst Schutz, Raum oder einen Platz – und das Gespräch danach ist ein natürliches Dankeschön, kein Gefallen.',
+      fr: 'Offrir bat demander : tu donnes un abri, de l’espace ou une chaise — et la conversation qui suit est un merci naturel, pas une faveur.',
+    },
+  },
+  {
+    id: 't8-20',
+    tier: 8,
+    text: {
+      en: 'At a gathering, tell a friend-of-a-friend: “I’ve heard good things about you” — and mention the specific thing.',
+      de: 'Sag auf einer Feier einem Freund von Freunden: ‚Ich habe schon Gutes über dich gehört‘ – und nenn das konkrete Ding.',
+      fr: 'À une soirée, dis à l’ami d’un ami : « On m’a dit du bien de toi » — et cite la chose précise.',
+    },
+    tip: {
+      en: 'You arrive with warmth already on the table. Few openings make someone lean in faster than learning they preceded themselves.',
+      de: 'Du kommst an, und die Wärme liegt schon auf dem Tisch. Kaum ein Einstieg lässt Menschen schneller aufhorchen als zu erfahren, dass ihr Ruf vorausging.',
+      fr: 'Tu arrives avec la chaleur déjà posée sur la table. Peu d’ouvertures font se pencher quelqu’un plus vite que d’apprendre qu’il s’est précédé lui-même.',
+    },
+  },
+  {
+    id: 't8-21',
+    tier: 8,
+    text: {
+      en: 'Circle back to the thing they mentioned in passing ten minutes ago: “You said earlier you almost moved to Seville — what happened?”',
+      de: 'Komm auf das zurück, was vor zehn Minuten nebenbei fiel: ‚Du hast vorhin gesagt, du wärst fast nach Sevilla gezogen – was ist passiert?‘',
+      fr: 'Reviens sur ce qui a été mentionné en passant il y a dix minutes : « Tu as dit tout à l’heure que tu avais failli déménager à Séville — que s’est-il passé ? »',
+    },
+    tip: {
+      en: 'A callback proves you were listening the whole time, not waiting to talk. It’s the thread technique at its most flattering.',
+      de: 'Ein Rückgriff beweist, dass du die ganze Zeit zugehört hast – nicht aufs Reden gewartet. Die Thread-Technik in ihrer schmeichelhaftesten Form.',
+      fr: 'Un rappel prouve que tu écoutais depuis le début, sans attendre ton tour de parole. La technique du fil sous sa forme la plus flatteuse.',
+    },
+  },
 ]

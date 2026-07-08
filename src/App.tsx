@@ -8,6 +8,7 @@ import { DeckScreen } from './screens/DeckScreen'
 import { ProgressScreen } from './screens/ProgressScreen'
 import { YouScreen } from './screens/YouScreen'
 import { Onboarding } from './components/onboarding/Onboarding'
+import { SplashScreen } from './components/splash/SplashScreen'
 import './App.css'
 
 export default function App() {
@@ -15,15 +16,29 @@ export default function App() {
   const onboarded = useSettings((s) => s.onboarded)
   const soundOn = useSettings((s) => s.soundOn)
   const [tab, setTab] = useState<Tab>('deck')
+  const [splashDone, setSplashDone] = useState(false)
 
   useEffect(() => {
     setSoundEnabled(soundOn)
   }, [soundOn])
 
-  if (!onboarded) return <Onboarding />
+  // The splash is an opaque overlay: the app mounts behind it, so by the
+  // time it fades there is real UI underneath — never a blank gap.
+  const splash = !splashDone && (
+    <SplashScreen onDone={() => setSplashDone(true)} />
+  )
+
+  if (!onboarded)
+    return (
+      <>
+        <Onboarding />
+        {splash}
+      </>
+    )
 
   return (
     <div className="app">
+      {splash}
       <main className="app__screen">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div

@@ -81,11 +81,18 @@
   transform: scale(0.92);
 }
 
+/* “Later” — neutral outlined circle, deliberately quiet */
 .stack__action--pass {
-  background: var(--surface-2);
+  background: transparent;
+  border: 1px solid var(--line);
   color: var(--ink-mute);
 }
 
+.stack__action--pass:active {
+  background: var(--surface-2);
+}
+
+/* “Accept” — the one accent moment, with a soft glow */
 .stack__action--accept {
   background: var(--ember);
   color: var(--on-ember);

@@ -6,7 +6,7 @@
   place-items: center;
   background:
     radial-gradient(90% 60% at 50% 45%, var(--ember-tint), transparent 70%),
-    oklch(0.1 0.008 55 / 0.94);
+    #140f0af0;
   padding: var(--sp-8);
 }
 

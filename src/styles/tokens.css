@@ -1,42 +1,46 @@
 /* ————————————————————————————————————————————————
    Spark design tokens
    Scene: dusk, out in the world, phone half-hidden,
-   about to do something brave. Dark, warm, discreet.
+   about to do something brave. Warm graphite surfaces,
+   one refined burnt-orange accent. Premium, discreet.
    ———————————————————————————————————————————————— */
 
 :root {
   color-scheme: dark;
 
-  /* Surfaces — warm charcoal, tinted toward the ember hue (~55) */
-  --bg: oklch(0.15 0.009 55);
-  --bg-deep: oklch(0.12 0.007 55);
-  --surface: oklch(0.19 0.011 55);
-  --surface-2: oklch(0.235 0.013 55);
-  --surface-3: oklch(0.28 0.015 55);
-  --line: oklch(0.32 0.015 55);
-  --line-soft: oklch(0.26 0.012 55);
+  /* Surfaces — warm graphite, softer than near-black */
+  --bg: #221c17;
+  --bg-deep: #15100c; /* splash / behind-app / tab bar — darkest layer */
+  --surface: #282019;
+  --surface-2: #2e2620; /* cards */
+  --surface-3: #3a3027;
+  --line: #ffffff1f;
+  --line-soft: #ffffff12; /* hairline dividers */
 
-  /* Ink — warm off-whites, contrast-checked against --surface */
-  --ink: oklch(0.955 0.008 75);
-  --ink-mute: oklch(0.76 0.014 65);
-  --ink-faint: oklch(0.58 0.016 60);
+  /* Ink — warm off-whites, never pure white */
+  --ink: #f5ede4;
+  --ink-mute: #b8afa5;
+  --ink-faint: #8a8075;
 
-  /* Ember accent — the spark itself */
-  --ember: oklch(0.74 0.16 55);
-  --ember-bright: oklch(0.8 0.15 62);
-  --ember-deep: oklch(0.6 0.15 48);
-  --ember-dim: oklch(0.42 0.09 52);
-  --on-ember: oklch(0.17 0.03 55);
-  --ember-glow: oklch(0.74 0.16 55 / 0.28);
-  --ember-tint: oklch(0.74 0.16 55 / 0.1);
+  /* Ember accent — one refined burnt orange, tints via alpha only */
+  --ember: #d9823f;
+  --ember-bright: #f0954b; /* glow moments only: XP counter, level-up */
+  --ember-deep: #b56a30;
+  --ember-dim: #6e4a26;
+  --on-ember: #2a1d10;
+  --ember-glow: #d9823f47;
+  --ember-tint: #d9823f1a;
 
   /* Semantic */
-  --danger: oklch(0.66 0.17 27);
-  --danger-tint: oklch(0.66 0.17 27 / 0.12);
+  --danger: #c75c4a;
+  --danger-tint: #c75c4a1f;
 
   /* Typography */
   --font-display: 'Fraunces Variable', Georgia, serif;
   --font-ui: 'Outfit Variable', system-ui, -apple-system, sans-serif;
+
+  /* Wide-tracked uppercase labels (section headers, pills) */
+  --label-tracking: 0.08em;
 
   /* Fixed rem scale, ratio ≈1.2 (product register) */
   --text-xs: 0.75rem;
@@ -61,11 +65,18 @@
   --sp-12: 3rem;
   --sp-16: 4rem;
 
-  /* Radius — cards cap at 16px */
+  /* Radius */
   --r-sm: 0.5rem;
   --r-md: 0.75rem;
   --r-lg: 1rem;
+  --r-xl: 1.25rem; /* cards */
   --r-pill: 999px;
+
+  /* Elevation — cards sit on the graphite like physical objects */
+  --shadow-card:
+    0 1px 2px #00000033,
+    0 8px 24px #00000040,
+    0 24px 48px #00000030;
 
   /* Semantic z-scale */
   --z-raised: 10;

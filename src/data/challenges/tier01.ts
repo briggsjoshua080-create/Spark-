@@ -156,4 +156,144 @@ export const tier01: Challenge[] = [
       fr: 'L’endroit où tu places ton corps apprend à ton esprit ce que tu mérites. Au centre de la pièce, au centre de ta vie.',
     },
   },
+  {
+    id: 't1-12',
+    tier: 1,
+    text: {
+      en: 'Take your earbuds out for fifteen minutes in a public place — walk or ride unplugged, available to the world.',
+      de: 'Nimm für fünfzehn Minuten an einem öffentlichen Ort die Kopfhörer raus – geh oder fahr ohne Beschallung, erreichbar für die Welt.',
+      fr: 'Retire tes écouteurs pendant quinze minutes dans un lieu public — marche ou voyage débranché, disponible pour le monde.',
+    },
+    tip: {
+      en: 'Headphones tell everyone “I’m closed.” Being reachable is the passive half of approachability — no words needed yet.',
+      de: 'Kopfhörer sagen allen: ‚Ich bin zu.‘ Erreichbar zu sein ist die passive Hälfte von Ansprechbarkeit – noch ganz ohne Worte.',
+      fr: 'Les écouteurs disent à tous : « je suis fermé ». Être joignable est la moitié passive de l’abordabilité — sans un mot pour l’instant.',
+    },
+  },
+  {
+    id: 't1-13',
+    tier: 1,
+    text: {
+      en: 'When someone you find attractive walks by, keep your head up and your pace steady — no floor-staring, no phone-grab.',
+      de: 'Wenn jemand vorbeigeht, den du attraktiv findest: Kopf oben, Tempo halten – kein Blick auf den Boden, kein Griff zum Handy.',
+      fr: 'Quand quelqu’un qui t’attire passe près de toi, garde la tête haute et ton rythme de marche — pas de regard au sol, pas de téléphone dégainé.',
+    },
+    tip: {
+      en: 'Your body caves before your words do. A posture that doesn’t collapse around attraction is the foundation everything later stands on.',
+      de: 'Dein Körper weicht aus, bevor deine Worte es tun. Eine Haltung, die bei Anziehung nicht einknickt, ist das Fundament für alles, was später kommt.',
+      fr: 'Ton corps cède avant tes mots. Une posture qui ne s’effondre pas face à l’attirance est la fondation de tout ce qui viendra.',
+    },
+  },
+  {
+    id: 't1-14',
+    tier: 1,
+    text: {
+      en: 'The moment you notice someone attractive, breathe out slowly and let your shoulders drop. Then stay in the room.',
+      de: 'In dem Moment, in dem dir jemand Attraktives auffällt: Atme langsam aus und lass die Schultern sinken. Und bleib im Raum.',
+      fr: 'À l’instant où tu remarques quelqu’un qui t’attire, expire lentement et laisse tomber tes épaules. Puis reste dans la pièce.',
+    },
+    tip: {
+      en: 'Attraction fires the same alarm as danger. Pairing it with a long exhale teaches your body it’s something you can stand in — not something to flee.',
+      de: 'Anziehung löst denselben Alarm aus wie Gefahr. Ein langer Atemzug dazu bringt deinem Körper bei: Das hier kannst du aushalten – du musst nicht weg.',
+      fr: 'L’attirance déclenche la même alarme que le danger. Y associer une longue expiration apprend à ton corps que c’est quelque chose qu’on peut habiter — pas fuir.',
+    },
+  },
+  {
+    id: 't1-15',
+    tier: 1,
+    text: {
+      en: 'In a café or waiting area, quietly watch a conversation across the room: who leans in, who laughs first, who checks their phone.',
+      de: 'Beobachte in einem Café oder Wartebereich unauffällig ein Gespräch am anderen Ende des Raums: Wer lehnt sich vor, wer lacht zuerst, wer schaut aufs Handy?',
+      fr: 'Dans un café ou une salle d’attente, observe discrètement une conversation à l’autre bout de la pièce : qui se penche en avant, qui rit en premier, qui regarde son téléphone.',
+    },
+    tip: {
+      en: 'Reading the room from a distance trains the exact perception you’ll use up close later — at zero stakes.',
+      de: 'Den Raum aus der Distanz zu lesen trainiert genau die Wahrnehmung, die du später aus der Nähe brauchst – bei null Risiko.',
+      fr: 'Lire la pièce à distance entraîne exactement la perception que tu utiliseras de près plus tard — sans le moindre enjeu.',
+    },
+  },
+  {
+    id: 't1-16',
+    tier: 1,
+    text: {
+      en: 'Silently notice three choices someone you find attractive has made — the bag, the book, the way they ordered. Say nothing yet.',
+      de: 'Bemerke still drei Entscheidungen von jemandem, den du attraktiv findest – die Tasche, das Buch, die Art zu bestellen. Sag noch nichts.',
+      fr: 'Remarque en silence trois choix faits par quelqu’un qui t’attire — le sac, le livre, la façon de commander. Ne dis rien pour l’instant.',
+    },
+    tip: {
+      en: 'Every good compliment you’ll ever give starts as an observation like this. You’re collecting material — the speaking comes later.',
+      de: 'Jedes gute Kompliment, das du je machen wirst, beginnt als so eine Beobachtung. Du sammelst Material – das Sprechen kommt später.',
+      fr: 'Chaque bon compliment que tu feras un jour commence par une observation comme celle-ci. Tu collectes du matériau — la parole viendra plus tard.',
+    },
+  },
+  {
+    id: 't1-17',
+    tier: 1,
+    text: {
+      en: 'Spend ten minutes in a social space with both hands free — no cup to hold, no phone to grip, nothing to hide behind.',
+      de: 'Verbring zehn Minuten in einem sozialen Raum mit freien Händen – kein Becher zum Festhalten, kein Handy zum Umklammern, nichts zum Dahinter-Verstecken.',
+      fr: 'Passe dix minutes dans un lieu social les mains libres — pas de gobelet à tenir, pas de téléphone à serrer, rien derrière quoi te cacher.',
+    },
+    tip: {
+      en: 'Props are armor. Open hands read as an open person — to everyone else, and to your own nervous system.',
+      de: 'Requisiten sind Rüstung. Offene Hände wirken wie ein offener Mensch – auf alle anderen und auf dein eigenes Nervensystem.',
+      fr: 'Les accessoires sont des armures. Des mains libres donnent l’image d’une personne ouverte — aux autres, et à ton propre système nerveux.',
+    },
+  },
+  {
+    id: 't1-18',
+    tier: 1,
+    text: {
+      en: 'If you catch yourself avoiding a spot because someone attractive is there, go stand or sit there anyway — for five minutes.',
+      de: 'Wenn du merkst, dass du einen Platz meidest, weil dort jemand Attraktives ist: Geh trotzdem hin – für fünf Minuten.',
+      fr: 'Si tu te surprends à éviter un endroit parce que quelqu’un qui t’attire s’y trouve, vas-y quand même — pendant cinq minutes.',
+    },
+    tip: {
+      en: 'Avoidance has a map, and you drew it. Walking into one avoided square metre erases a piece of it for good.',
+      de: 'Vermeidung hat eine Landkarte, und du hast sie gezeichnet. Jeder betretene gemiedene Quadratmeter radiert ein Stück davon aus.',
+      fr: 'L’évitement a une carte, et c’est toi qui l’as dessinée. Chaque mètre carré évité où tu retournes en efface un morceau pour de bon.',
+    },
+  },
+  {
+    id: 't1-19',
+    tier: 1,
+    text: {
+      en: 'Choose the staffed checkout over the self-checkout today, and be fully there for the thirty-second exchange.',
+      de: 'Wähl heute die Kasse mit Mensch statt der Selbstbedienungskasse – und sei in den dreißig Sekunden wirklich da.',
+      fr: 'Choisis aujourd’hui la caisse avec un humain plutôt que la caisse automatique — et sois vraiment présent pendant ces trente secondes.',
+    },
+    tip: {
+      en: 'Built into your day are tiny doses of contact you can’t fail at. Taking them instead of dodging them is training too.',
+      de: 'Dein Alltag enthält winzige Kontaktdosen, an denen du nicht scheitern kannst. Sie zu nehmen statt ihnen auszuweichen ist auch Training.',
+      fr: 'Ta journée contient de minuscules doses de contact impossibles à rater. Les prendre au lieu de les esquiver, c’est déjà de l’entraînement.',
+    },
+  },
+  {
+    id: 't1-20',
+    tier: 1,
+    text: {
+      en: 'Walk through a busy place and let yourself look at faces instead of past them — including the attractive ones. No agenda, just seeing.',
+      de: 'Geh durch einen belebten Ort und erlaub dir, in Gesichter zu schauen statt an ihnen vorbei – auch in die attraktiven. Kein Plan, nur Sehen.',
+      fr: 'Traverse un lieu animé et autorise-toi à regarder les visages au lieu de regarder à travers — y compris ceux qui t’attirent. Sans intention, juste voir.',
+    },
+    tip: {
+      en: 'Your gaze has a habit of skipping what matters most. Faces are where every later signal lives — teach your eyes to stay in the game.',
+      de: 'Dein Blick hat die Angewohnheit, das Wichtigste zu überspringen. In Gesichtern wohnen alle späteren Signale – bring deinen Augen bei, im Spiel zu bleiben.',
+      fr: 'Ton regard a l’habitude de sauter ce qui compte le plus. Les visages sont là où vivent tous les signaux à venir — apprends à tes yeux à rester dans la partie.',
+    },
+  },
+  {
+    id: 't1-21',
+    tier: 1,
+    text: {
+      en: 'Cross a busy square or hall straight through the middle instead of skirting the edge.',
+      de: 'Überquere einen belebten Platz oder eine Halle mittendurch statt außen herum.',
+      fr: 'Traverse une place animée ou un hall en plein milieu au lieu de longer les bords.',
+    },
+    tip: {
+      en: 'Where you let yourself walk tells your brain what space you’re allowed to take. The middle is allowed.',
+      de: 'Wo du dich gehen lässt, sagt deinem Kopf, wie viel Raum dir zusteht. Die Mitte steht dir zu.',
+      fr: 'Là où tu t’autorises à marcher dit à ton cerveau l’espace que tu as le droit de prendre. Le milieu t’est permis.',
+    },
+  },
 ]

@@ -156,4 +156,144 @@ export const tier09: Challenge[] = [
       fr: 'Un plan concret est plus facile à accepter qu’un vague « un de ces jours ». Vraie heure, vrai lieu — vrai courage.',
     },
   },
+  {
+    id: 't9-12',
+    tier: 9,
+    text: {
+      en: 'End a good conversation with a reason to reconnect: “I’ll send you that article / that song / that place — how do I reach you?”',
+      de: 'Beende ein gutes Gespräch mit einem Grund, in Kontakt zu bleiben: ‚Ich schick dir den Artikel / den Song / den Ort – wie erreiche ich dich?‘',
+      fr: 'Termine une bonne conversation avec une raison de se recontacter : « Je t’envoie cet article / ce morceau / cette adresse — je te joins comment ? »',
+    },
+    tip: {
+      en: 'A concrete reason makes the exchange feel like logistics, not a verdict on you. You’re completing a conversation, not passing a test.',
+      de: 'Ein konkreter Grund macht den Austausch zu Logistik statt zu einem Urteil über dich. Du vervollständigst ein Gespräch – du bestehst keinen Test.',
+      fr: 'Une raison concrète transforme l’échange en logistique, pas en verdict sur toi. Tu complètes une conversation, tu ne passes pas un examen.',
+    },
+  },
+  {
+    id: 't9-13',
+    tier: 9,
+    text: {
+      en: 'Tell someone what made you notice them — the specific thing: how they talked to the waiter, the laugh, the book choice.',
+      de: 'Sag jemandem, was dich auf ihn oder sie aufmerksam gemacht hat – das konkrete Ding: der Umgangston mit dem Kellner, das Lachen, die Buchwahl.',
+      fr: 'Dis à quelqu’un ce qui te l’a fait remarquer — la chose précise : sa façon de parler au serveur, son rire, son choix de livre.',
+    },
+    tip: {
+      en: '“I noticed you” is brave; “here’s what I noticed” is unforgettable. Specificity is proof it’s real.',
+      de: '‚Ich habe dich bemerkt‘ ist mutig – ‚Das hier habe ich bemerkt‘ ist unvergesslich. Konkretheit ist der Beweis, dass es echt ist.',
+      fr: '« Je t’ai remarqué » est courageux ; « voilà ce que j’ai remarqué » est inoubliable. La précision est la preuve que c’est vrai.',
+    },
+  },
+  {
+    id: 't9-14',
+    tier: 9,
+    text: {
+      en: 'They’re packing up to leave and you never said a word? Catch them before the door: “Before you go — I didn’t want to let the chance pass completely.”',
+      de: 'Die Person packt zusammen und du hast nie ein Wort gesagt? Fang sie vor der Tür ab: ‚Bevor du gehst – ich wollte die Chance nicht komplett verstreichen lassen.‘',
+      fr: 'La personne remballe ses affaires et tu n’as rien dit ? Rattrape-la avant la porte : « Avant que tu partes — je ne voulais pas laisser passer complètement l’occasion. »',
+    },
+    tip: {
+      en: 'Last-minute courage still counts, and the closing window does the deciding for you. Regret weighs more than any awkward pause ever will.',
+      de: 'Mut in letzter Minute zählt trotzdem – und das schließende Zeitfenster nimmt dir die Entscheidung ab. Bereuen wiegt schwerer als jede verlegene Pause.',
+      fr: 'Le courage de dernière minute compte quand même, et la fenêtre qui se ferme décide à ta place. Le regret pèse plus lourd que n’importe quelle pause gênée.',
+    },
+  },
+  {
+    id: 't9-15',
+    tier: 9,
+    text: {
+      en: 'Ask your question out loud in front of everyone — at the Q&A, in class, in the big meeting.',
+      de: 'Stell deine Frage laut vor allen – beim Q&A, im Kurs, im großen Meeting.',
+      fr: 'Pose ta question à voix haute devant tout le monde — au Q&A, en cours, dans la grande réunion.',
+    },
+    tip: {
+      en: 'Public speaking fear and approach fear are the same animal. Feeding courage in one cage shrinks it in the other.',
+      de: 'Angst vorm Reden vor Leuten und Angst vorm Ansprechen sind dasselbe Tier. Fütterst du den Mut im einen Käfig, schrumpft die Angst im anderen.',
+      fr: 'La peur de parler en public et la peur d’aborder sont le même animal. Nourrir le courage dans une cage la rétrécit dans l’autre.',
+    },
+  },
+  {
+    id: 't9-16',
+    tier: 9,
+    text: {
+      en: 'Approach the person who is not conveniently next to you — the one across the room. Let the walk be part of the rep.',
+      de: 'Sprich die Person an, die eben nicht bequem neben dir steht – sondern am anderen Ende des Raums. Der Weg dorthin gehört zur Übung.',
+      fr: 'Aborde la personne qui n’est pas commodément à côté de toi — celle à l’autre bout de la salle. La traversée fait partie de l’exercice.',
+    },
+    tip: {
+      en: 'Convenience approaches let you pretend it was an accident. Crossing the room is a declaration to yourself: I chose this.',
+      de: 'Bequeme Annäherungen lassen dich so tun, als wär’s Zufall gewesen. Den Raum zu durchqueren ist eine Erklärung an dich selbst: Ich hab das gewählt.',
+      fr: 'Les approches de proximité te laissent prétendre au hasard. Traverser la salle est une déclaration à toi-même : c’est un choix.',
+    },
+  },
+  {
+    id: 't9-17',
+    tier: 9,
+    text: {
+      en: 'Tell someone that watching them talk about their passion is genuinely attractive — in exactly those words or your own.',
+      de: 'Sag jemandem, dass es richtig anziehend ist, ihm oder ihr beim Reden über die eigene Leidenschaft zuzusehen – genau in diesen Worten oder deinen eigenen.',
+      fr: 'Dis à quelqu’un que le voir parler de sa passion est franchement attirant — avec ces mots exacts ou les tiens.',
+    },
+    tip: {
+      en: 'You’re linking attraction to substance, not surface. It’s the rare compliment that’s both explicit and impossible to cheapen.',
+      de: 'Du verknüpfst Anziehung mit Substanz statt Oberfläche. Das seltene Kompliment, das explizit ist und sich trotzdem nicht billig anfühlen kann.',
+      fr: 'Tu relies l’attirance à la substance, pas à la surface. Le rare compliment à la fois explicite et impossible à rendre vulgaire.',
+    },
+  },
+  {
+    id: 't9-18',
+    tier: 9,
+    text: {
+      en: 'Make a request today that could get a no: something off-menu, a discount on the display model, a table that says “reserved”.',
+      de: 'Stell heute eine Bitte, die ein Nein kassieren kann: etwas abseits der Karte, Rabatt aufs Ausstellungsstück, der Tisch mit dem ‚Reserviert‘-Schild.',
+      fr: 'Fais aujourd’hui une demande qui peut recevoir un non : un plat hors menu, une remise sur le modèle d’expo, la table marquée « réservée ».',
+    },
+    tip: {
+      en: 'Deliberately courting small nos in shops trains the muscle that romantic courage runs on — at prices you can afford.',
+      de: 'Kleine Neins im Alltag bewusst zu riskieren trainiert genau den Muskel, auf dem romantischer Mut läuft – zu Preisen, die du dir leisten kannst.',
+      fr: 'Courtiser délibérément de petits nons dans les commerces entraîne exactement le muscle du courage romantique — à des prix abordables.',
+    },
+  },
+  {
+    id: 't9-19',
+    tier: 9,
+    text: {
+      en: 'The person you find attractive is with friends? Approach anyway: address the group first, then them.',
+      de: 'Die Person, die du attraktiv findest, ist mit Freunden unterwegs? Sprich trotzdem an: erst die Gruppe begrüßen, dann sie.',
+      fr: 'La personne qui t’attire est avec des amis ? Aborde quand même : salue d’abord le groupe, puis elle.',
+    },
+    tip: {
+      en: 'Greeting the group turns the audience into allies — nobody has to defend anyone. Then your attention can land where it wanted to.',
+      de: 'Wer die Gruppe grüßt, macht aus Publikum Verbündete – niemand muss jemanden verteidigen. Danach darf deine Aufmerksamkeit landen, wo sie hinwollte.',
+      fr: 'Saluer le groupe transforme le public en alliés — personne n’a à défendre personne. Ensuite, ton attention peut se poser là où elle voulait aller.',
+    },
+  },
+  {
+    id: 't9-20',
+    tier: 9,
+    text: {
+      en: 'Ask someone attractive to show you the thing they’re doing right now — the knot, the move, the technique. Be a beginner in front of them.',
+      de: 'Bitte jemanden Attraktiven, dir das zu zeigen, was er oder sie gerade macht – den Knoten, den Move, die Technik. Sei Anfänger vor dieser Person.',
+      fr: 'Demande à quelqu’un qui t’attire de te montrer ce qu’il fait en ce moment — le nœud, le geste, la technique. Sois débutant devant lui.',
+    },
+    tip: {
+      en: 'Letting yourself be taught flips the usual script: you’re confident enough to be bad at something in front of someone you want to impress.',
+      de: 'Dich unterrichten zu lassen dreht das übliche Drehbuch um: Du bist selbstsicher genug, vor jemandem schlecht in etwas zu sein, den du beeindrucken willst.',
+      fr: 'Te laisser enseigner inverse le script habituel : tu es assez confiant pour être mauvais à quelque chose devant quelqu’un que tu veux impressionner.',
+    },
+  },
+  {
+    id: 't9-21',
+    tier: 9,
+    text: {
+      en: 'The conversation is great and neither of you wants it to end? Propose right now: “I’ve got twenty minutes — walk with me?”',
+      de: 'Das Gespräch ist großartig und keiner will aufhören? Schlag das Jetzt vor: ‚Ich hab zwanzig Minuten – gehst du ein Stück mit?‘',
+      fr: 'La conversation est géniale et personne ne veut qu’elle s’arrête ? Propose le maintenant : « J’ai vingt minutes — tu marches un peu avec moi ? »',
+    },
+    tip: {
+      en: '“Now” can’t be forgotten, postponed or ghosted. A twenty-minute walk is the smallest possible date — and it’s already happening.',
+      de: 'Das Jetzt kann nicht vergessen, verschoben oder geghostet werden. Ein Zwanzig-Minuten-Spaziergang ist das kleinstmögliche Date – und es passiert schon.',
+      fr: 'Le maintenant ne peut être ni oublié, ni reporté, ni ghosté. Une marche de vingt minutes est le plus petit rendez-vous possible — et il a déjà commencé.',
+    },
+  },
 ]

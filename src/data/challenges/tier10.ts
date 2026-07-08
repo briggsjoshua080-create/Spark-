@@ -156,4 +156,144 @@ export const tier10: Challenge[] = [
       fr: 'Le cœur qui s’emballe n’est pas un panneau stop — c’est une boussole. Il pointe vers ce qui compte. Suis-le, avec gentillesse, et lâche prise sur le résultat.',
     },
   },
+  {
+    id: 't10-12',
+    tier: 10,
+    text: {
+      en: 'Don’t bank on a next time: if the conversation was good, make your ask in this first conversation — today, before you part.',
+      de: 'Wette nicht auf ein nächstes Mal: Wenn das Gespräch gut war, frag noch in diesem ersten Gespräch – heute, bevor ihr auseinandergeht.',
+      fr: 'Ne parie pas sur une prochaine fois : si la conversation était bonne, fais ta demande dans cette première conversation — aujourd’hui, avant de vous quitter.',
+    },
+    tip: {
+      en: '“I’ll ask when I run into them again” is how askings die. The version of you in this conversation is the bravest one available.',
+      de: '‚Ich frag, wenn ich sie wieder treffe‘ ist die Art, wie Fragen sterben. Die Version von dir in diesem Gespräch ist die mutigste, die es gibt.',
+      fr: '« Je demanderai quand je la recroiserai » est la façon dont les demandes meurent. La version de toi dans cette conversation est la plus courageuse disponible.',
+    },
+  },
+  {
+    id: 't10-13',
+    tier: 10,
+    text: {
+      en: 'Got the number? Use it within 24 hours: propose the actual plan — day, place, thing.',
+      de: 'Nummer bekommen? Nutz sie innerhalb von 24 Stunden: Schlag den konkreten Plan vor – Tag, Ort, Unternehmung.',
+      fr: 'Tu as le numéro ? Utilise-le dans les 24 heures : propose le vrai plan — jour, lieu, activité.',
+    },
+    tip: {
+      en: 'The ask isn’t finished until the plan exists. Fast, concrete follow-up reads as exactly what it is: someone who meant it.',
+      de: 'Die Frage ist erst fertig, wenn der Plan existiert. Schnelles, konkretes Nachfassen wirkt wie genau das, was es ist: jemand, der es ernst gemeint hat.',
+      fr: 'La demande n’est terminée que lorsque le plan existe. Un suivi rapide et concret ressemble à exactement ce qu’il est : quelqu’un de sincère.',
+    },
+  },
+  {
+    id: 't10-14',
+    tier: 10,
+    text: {
+      en: 'Someone once gave you a warm “maybe, sometime”? Be the one who makes it real: “You said maybe — how about Thursday?”',
+      de: 'Jemand hat dir mal ein warmes ‚Vielleicht, irgendwann‘ gegeben? Sei die Person, die es konkret macht: ‚Du hast vielleicht gesagt – wie wär’s mit Donnerstag?‘',
+      fr: 'Quelqu’un t’a un jour donné un « peut-être, un de ces jours » chaleureux ? Sois celui qui le rend réel : « Tu as dit peut-être — jeudi, ça te va ? »',
+    },
+    tip: {
+      en: 'A warm maybe often means “ask me properly.” One concrete follow-up honours it; anything after a clear no is not this exercise.',
+      de: 'Ein warmes Vielleicht heißt oft ‚Frag mich richtig.‘ Ein konkretes Nachfassen ehrt es – alles nach einem klaren Nein ist nicht diese Übung.',
+      fr: 'Un peut-être chaleureux veut souvent dire « demande-moi pour de vrai ». Une relance concrète l’honore ; tout ce qui suivrait un non clair n’est pas cet exercice.',
+    },
+  },
+  {
+    id: 't10-15',
+    tier: 10,
+    text: {
+      en: 'Make the ask with the real words — “date”, “dinner”, “I’d like to take you out” — no “hang out sometime”, no “grab a coffee as friends”.',
+      de: 'Frag mit den echten Worten – ‚Date‘, ‚Abendessen‘, ‚Ich würde gern mit dir ausgehen‘ – kein ‚mal abhängen‘, kein ‚als Freunde einen Kaffee‘.',
+      fr: 'Fais ta demande avec les vrais mots — « rendez-vous », « dîner », « j’aimerais t’inviter » — pas de « traîner un de ces jours », pas de « café entre amis ».',
+    },
+    tip: {
+      en: 'Vague words are armor against rejection, but they also hide the question. Naming it is respect: they get to answer what you’re actually asking.',
+      de: 'Vage Worte sind Rüstung gegen Ablehnung – aber sie verstecken auch die Frage. Sie zu benennen ist Respekt: Die Person darf auf das antworten, was du wirklich fragst.',
+      fr: 'Les mots vagues sont une armure contre le rejet, mais ils cachent aussi la question. La nommer est une marque de respect : l’autre répond à ce que tu demandes vraiment.',
+    },
+  },
+  {
+    id: 't10-16',
+    tier: 10,
+    text: {
+      en: 'This month, ask out the person you’ve mentally filed as “out of my league”.',
+      de: 'Frag diesen Monat die Person nach einem Date, die du innerlich als ‚eine Liga zu hoch‘ abgelegt hast.',
+      fr: 'Ce mois-ci, invite la personne que tu as mentalement classée « hors de ma ligue ».',
+    },
+    tip: {
+      en: 'Leagues are a story fear tells to save itself the walk. People say yes to presence, warmth and courage — the exact things you’ve been training.',
+      de: 'Ligen sind eine Geschichte, die die Angst erzählt, um sich den Weg zu sparen. Menschen sagen Ja zu Präsenz, Wärme und Mut – genau dem, was du trainiert hast.',
+      fr: 'Les ligues sont une histoire que la peur raconte pour s’épargner le déplacement. Les gens disent oui à la présence, la chaleur et le courage — exactement ce que tu entraînes.',
+    },
+  },
+  {
+    id: 't10-17',
+    tier: 10,
+    text: {
+      en: 'Organize something yourself and invite at least three people — including someone you’d like to know better.',
+      de: 'Organisier selbst etwas und lade mindestens drei Leute ein – darunter jemanden, den du gern besser kennen würdest.',
+      fr: 'Organise quelque chose toi-même et invite au moins trois personnes — dont quelqu’un que tu aimerais mieux connaître.',
+    },
+    tip: {
+      en: 'The host role is the ask, multiplied: you’re offering your company as the event. Every future invitation gets easier from here.',
+      de: 'Die Gastgeberrolle ist die Frage im Multiplikator: Du bietest deine Gesellschaft als das Event an. Jede künftige Einladung wird von hier aus leichter.',
+      fr: 'Le rôle d’hôte est la demande, multipliée : tu offres ta compagnie comme événement. Toutes les invitations futures deviennent plus faciles à partir d’ici.',
+    },
+  },
+  {
+    id: 't10-18',
+    tier: 10,
+    text: {
+      en: 'Make one ask without an exit strategy: no “no worries if not”, no pre-apology, no joke to hide behind. The clean question — then silence.',
+      de: 'Stell eine Frage ohne Fluchtweg: kein ‚Kein Stress, falls nicht‘, keine Vorab-Entschuldigung, kein Witz zum Dahinter-Verstecken. Die klare Frage – dann Stille.',
+      fr: 'Fais une demande sans stratégie de sortie : pas de « t’inquiète si c’est non », pas d’excuse préventive, pas de blague pour te cacher. La question nue — puis le silence.',
+    },
+    tip: {
+      en: 'Softeners ask the other person to manage your fear. The unpadded question plus calm silence is the most confident sentence you own.',
+      de: 'Abfederungen bitten die andere Person, deine Angst zu verwalten. Die ungepolsterte Frage plus ruhige Stille ist der selbstbewussteste Satz, den du besitzt.',
+      fr: 'Les amortisseurs demandent à l’autre de gérer ta peur. La question sans rembourrage plus un silence calme est la phrase la plus confiante que tu possèdes.',
+    },
+  },
+  {
+    id: 't10-19',
+    tier: 10,
+    text: {
+      en: 'The first date or first meeting went well? Say it before you’ve even left: “I’d love to do this again.”',
+      de: 'Das erste Date oder Treffen war schön? Sag es, bevor ihr auseinander seid: ‚Das würde ich gern wiederholen.‘',
+      fr: 'Le premier rendez-vous ou la première rencontre s’est bien passé ? Dis-le avant même d’être parti : « J’adorerais refaire ça. »',
+    },
+    tip: {
+      en: 'Asking for round two while round one is still warm skips days of message-drafting anxiety — and they get to see your face mean it.',
+      de: 'Nach Runde zwei zu fragen, solange Runde eins noch warm ist, überspringt tagelanges Nachrichten-Formulieren – und dein Gesicht darf zeigen, dass du es ernst meinst.',
+      fr: 'Demander le deuxième round pendant que le premier est encore chaud épargne des jours d’angoisse de rédaction — et ton visage peut montrer que tu le penses.',
+    },
+  },
+  {
+    id: 't10-20',
+    tier: 10,
+    text: {
+      en: 'Make the big non-romantic ask you’ve been postponing: the raise, the mentor coffee, the collaboration pitch.',
+      de: 'Stell die große nicht-romantische Frage, die du aufschiebst: die Gehaltserhöhung, der Mentoren-Kaffee, der Kooperations-Pitch.',
+      fr: 'Fais la grande demande non romantique que tu repousses : l’augmentation, le café avec le mentor, la proposition de collaboration.',
+    },
+    tip: {
+      en: 'The summit skill is asking for what you want, full stop. Proving it works in one arena convinces your brain it works in all of them.',
+      de: 'Die Gipfel-Fähigkeit ist, um das zu bitten, was du willst – Punkt. Der Beweis in einer Arena überzeugt dein Gehirn, dass es in allen funktioniert.',
+      fr: 'La compétence du sommet, c’est demander ce que tu veux, point. Le prouver dans une arène convainc ton cerveau que ça marche dans toutes.',
+    },
+  },
+  {
+    id: 't10-21',
+    tier: 10,
+    text: {
+      en: 'The summit week: make three real asks in seven days — numbers, dates, “join me” invitations, any mix. Count them.',
+      de: 'Die Gipfelwoche: Stell drei echte Fragen in sieben Tagen – Nummern, Dates, ‚Komm doch mit‘-Einladungen, beliebig gemischt. Zähl mit.',
+      fr: 'La semaine du sommet : fais trois vraies demandes en sept jours — numéros, rendez-vous, invitations à te rejoindre, peu importe le mélange. Compte-les.',
+    },
+    tip: {
+      en: 'One ask is an event your fear can inflate; three make it a practice. Volume is how the extraordinary becomes Tuesday.',
+      de: 'Eine Frage ist ein Ereignis, das deine Angst aufblasen kann – drei sind eine Praxis. Über die Menge wird das Außergewöhnliche zum ganz normalen Dienstag.',
+      fr: 'Une demande est un événement que ta peur peut gonfler ; trois en font une pratique. Le volume est la façon dont l’extraordinaire devient un mardi ordinaire.',
+    },
+  },
 ]

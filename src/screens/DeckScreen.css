@@ -27,7 +27,8 @@
 .deck__xp-total {
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--ember);
+  color: var(--ember-bright);
+  text-shadow: 0 0 16px var(--ember-glow);
   font-variant-numeric: tabular-nums;
 }
 

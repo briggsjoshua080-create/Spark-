@@ -156,4 +156,144 @@ export const tier02: Challenge[] = [
       fr: 'Les sorties aussi sont un entraînement. Partir chaleureusement t’apprend à clore un échange avec grâce, pas en fuyant.',
     },
   },
+  {
+    id: 't2-12',
+    tier: 2,
+    text: {
+      en: 'Ask the person next to you in a queue whether this café or shop is any good — even if you already know.',
+      de: 'Frag die Person neben dir in der Schlange, ob das Café oder der Laden hier gut ist – auch wenn du’s schon weißt.',
+      fr: 'Demande à la personne à côté de toi dans la file si ce café ou ce magasin vaut le coup — même si tu le sais déjà.',
+    },
+    tip: {
+      en: 'A question with a real reason is easier than speaking out of nowhere — and you get a real answer instead of small talk for its own sake.',
+      de: 'Eine Frage mit echtem Grund zu stellen ist leichter als aus dem Nichts zu sprechen – und du bekommst eine echte Antwort statt Small Talk um des Small Talks willen.',
+      fr: 'Poser une question avec une vraie raison est plus facile que parler à partir de rien — et tu obtiens une vraie réponse au lieu d’un bavardage pour la forme.',
+    },
+  },
+  {
+    id: 't2-13',
+    tier: 2,
+    text: {
+      en: 'Order from the barista or server you find attractive with steady eye contact and an unhurried voice.',
+      de: 'Bestell bei der Barista oder dem Kellner, die du attraktiv findest, mit ruhigem Blickkontakt und ohne Hektik in der Stimme.',
+      fr: 'Commande auprès du barista ou du serveur qui t’attire avec un regard posé et une voix sans précipitation.',
+    },
+    tip: {
+      en: 'Service moments are scripted, so the stakes are tiny. That makes them the perfect place to practice keeping your voice yours around attraction.',
+      de: 'Bedienungsmomente haben ein Skript – der Einsatz ist winzig. Genau deshalb sind sie der perfekte Ort, um deine Stimme auch bei Anziehung bei dir zu behalten.',
+      fr: 'Les moments de service suivent un script, donc l’enjeu est minuscule. C’est l’endroit parfait pour garder une voix qui t’appartient face à l’attirance.',
+    },
+  },
+  {
+    id: 't2-14',
+    tier: 2,
+    text: {
+      en: 'When someone you find attractive holds a door or passes you something, thank them with a full sentence and your eyes up — not a mumble.',
+      de: 'Wenn dir jemand Attraktives die Tür aufhält oder etwas reicht: Bedank dich mit einem ganzen Satz und erhobenem Blick – nicht mit einem Murmeln.',
+      fr: 'Quand quelqu’un qui t’attire te tient la porte ou te tend quelque chose, remercie-le avec une phrase complète et les yeux levés — pas un marmonnement.',
+    },
+    tip: {
+      en: 'Gratitude is a free, natural reason to speak. A full sentence with eye contact turns reflex politeness into a real moment of contact.',
+      de: 'Dankbarkeit ist ein kostenloser, natürlicher Grund zu sprechen. Ein ganzer Satz mit Blickkontakt macht aus Reflex-Höflichkeit einen echten Kontaktmoment.',
+      fr: 'La gratitude est une raison gratuite et naturelle de parler. Une phrase complète avec un regard transforme la politesse réflexe en vrai moment de contact.',
+    },
+  },
+  {
+    id: 't2-15',
+    tier: 2,
+    text: {
+      en: 'Say “after you” out loud with a smile today, instead of just gesturing someone ahead.',
+      de: 'Sag heute laut ‚Nach dir‘ oder ‚Nach Ihnen‘ – mit einem Lächeln, statt nur stumm vorbeizuwinken.',
+      fr: 'Dis « après toi » ou « après vous » à voix haute avec un sourire, au lieu de simplement faire signe de passer.',
+    },
+    tip: {
+      en: 'You already do the movement — adding two spoken words is the smallest verbal rep that exists. Perfect for days when everything else feels big.',
+      de: 'Die Bewegung machst du längst – zwei gesprochene Worte dazu sind die kleinste verbale Übung, die es gibt. Perfekt für Tage, an denen alles andere zu groß wirkt.',
+      fr: 'Tu fais déjà le geste — ajouter deux mots parlés est la plus petite répétition verbale qui existe. Parfait les jours où tout le reste paraît trop grand.',
+    },
+  },
+  {
+    id: 't2-16',
+    tier: 2,
+    text: {
+      en: 'When someone you find attractive is within earshot, keep talking at your normal volume — to your friends, to the staff. Don’t let your voice shrink.',
+      de: 'Wenn jemand Attraktives in Hörweite ist: Sprich in normaler Lautstärke weiter – mit deinen Freunden, mit dem Personal. Lass deine Stimme nicht schrumpfen.',
+      fr: 'Quand quelqu’un qui t’attire est à portée de voix, continue de parler à ton volume normal — à tes amis, au personnel. Ne laisse pas ta voix rétrécir.',
+    },
+    tip: {
+      en: 'Shrinking your voice is avoidance nobody can see — except your own body, which learns from it. Volume is confidence you can actually measure.',
+      de: 'Eine geschrumpfte Stimme ist Vermeidung, die niemand sieht – außer dein eigener Körper, und der lernt daraus. Lautstärke ist Selbstvertrauen, das man messen kann.',
+      fr: 'Une voix qui rétrécit est un évitement que personne ne voit — sauf ton propre corps, qui en tire des leçons. Le volume est une confiance qui se mesure.',
+    },
+  },
+  {
+    id: 't2-17',
+    tier: 2,
+    text: {
+      en: 'Once today, answer “how are you?” with one real detail instead of “good” — and ask back.',
+      de: 'Antworte heute einmal auf ‚Wie geht’s?‘ mit einem echten Detail statt nur mit ‚Gut‘ – und frag zurück.',
+      fr: 'Une fois aujourd’hui, réponds à « ça va ? » avec un vrai détail au lieu de « bien » — et retourne la question.',
+    },
+    tip: {
+      en: 'Scripts end conversations before they start. One real detail gives the other person an actual thread to pick up.',
+      de: 'Skripte beenden Gespräche, bevor sie anfangen. Ein echtes Detail gibt deinem Gegenüber einen Faden, den es aufnehmen kann.',
+      fr: 'Les scripts terminent les conversations avant qu’elles commencent. Un vrai détail donne à l’autre un fil à saisir.',
+    },
+  },
+  {
+    id: 't2-18',
+    tier: 2,
+    text: {
+      en: 'When someone attractive asks you a routine question — is this seat free, is this the queue — answer with a sentence and a smile instead of one word.',
+      de: 'Wenn dir jemand Attraktives eine Routinefrage stellt – ob der Platz frei ist, ob das die Schlange ist: Antworte mit einem Satz und einem Lächeln statt mit einem Wort.',
+      fr: 'Quand quelqu’un qui t’attire te pose une question banale — cette place est libre ? c’est la file ? — réponds avec une phrase et un sourire au lieu d’un seul mot.',
+    },
+    tip: {
+      en: 'You don’t have to start the exchange; just stop ending it early. Upgrading your answers is approach practice without the approach.',
+      de: 'Du musst das Gespräch nicht beginnen – hör nur auf, es vorzeitig zu beenden. Bessere Antworten sind Ansprech-Training ganz ohne Ansprechen.',
+      fr: 'Tu n’as pas à lancer l’échange ; arrête juste d’y mettre fin trop tôt. Améliorer tes réponses, c’est s’entraîner à aborder sans aborder.',
+    },
+  },
+  {
+    id: 't2-19',
+    tier: 2,
+    text: {
+      en: 'Ask a dog owner if you can say hello to their dog.',
+      de: 'Frag eine Hundebesitzerin, ob du ihren Hund begrüßen darfst.',
+      fr: 'Demande à un maître si tu peux dire bonjour à son chien.',
+    },
+    tip: {
+      en: 'It’s a clear question with an almost guaranteed yes — and the dog carries the conversation from there.',
+      de: 'Eine klare Frage mit einem fast sicheren Ja – und ab da übernimmt der Hund das Gespräch.',
+      fr: 'C’est une question claire avec un oui presque garanti — et ensuite, c’est le chien qui porte la conversation.',
+    },
+  },
+  {
+    id: 't2-20',
+    tier: 2,
+    text: {
+      en: 'Greet the attractive regular you keep seeing — at the gym, on the commute, in the café — with a nod and a simple “hi”.',
+      de: 'Grüße die attraktive Person, die du immer wieder siehst – im Gym, auf dem Arbeitsweg, im Café – mit einem Nicken und einem einfachen ‚Hi‘.',
+      fr: 'Salue la personne attirante que tu croises régulièrement — à la salle, dans les transports, au café — d’un signe de tête et d’un simple « salut ».',
+    },
+    tip: {
+      en: 'Familiar faces compound like interest: every tiny greeting lowers the bar for the real conversation that’s coming later.',
+      de: 'Vertraute Gesichter verzinsen sich: Jeder kleine Gruß senkt die Hürde für das echte Gespräch, das später kommt.',
+      fr: 'Les visages familiers portent intérêt : chaque petit salut abaisse la barre pour la vraie conversation qui viendra plus tard.',
+    },
+  },
+  {
+    id: 't2-21',
+    tier: 2,
+    text: {
+      en: 'See someone in team colours on match day? Ask them how the game went — win or lose.',
+      de: 'Jemand trägt am Spieltag Vereinsfarben? Frag, wie das Spiel ausgegangen ist – Sieg oder Niederlage.',
+      fr: 'Quelqu’un porte les couleurs de son équipe un jour de match ? Demande-lui comment ça s’est fini — victoire ou défaite.',
+    },
+    tip: {
+      en: 'Visible fandom is an open invitation. You’re asking about something they chose to wear in public — they want to talk about it.',
+      de: 'Sichtbares Fantum ist eine offene Einladung. Du fragst nach etwas, das die Person bewusst öffentlich trägt – sie will darüber reden.',
+      fr: 'Le supporterisme visible est une invitation ouverte. Tu demandes quelque chose que la personne a choisi de porter en public — elle a envie d’en parler.',
+    },
+  },
 ]
