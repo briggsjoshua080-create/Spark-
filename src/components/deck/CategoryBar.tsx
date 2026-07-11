@@ -12,6 +12,11 @@ const CATEGORY_FILTERS: CategoryFilter[] = [
   'friends',
   'service',
   'colleague',
+  'coldRomantic',
+  'coldStranger',
+  'coldService',
+  'coldFriends',
+  'coldFamily',
 ]
 
 interface Props {

@@ -13,6 +13,7 @@ export const en = {
   },
   tabs: {
     deck: 'Deck',
+    library: 'Library',
     progress: 'Progress',
     you: 'You',
   },
@@ -36,6 +37,11 @@ export const en = {
       friends: 'Friends & Family',
       service: 'Waiter / Service',
       colleague: 'Colleague',
+      coldRomantic: 'Opener · Romantic',
+      coldStranger: 'Opener · Strangers',
+      coldService: 'Opener · Staff',
+      coldFriends: 'Opener · Friends',
+      coldFamily: 'Opener · Family',
     },
     tipLabel: 'Why this works',
     xpLabel: (xp: number) => `+${xp} XP`,
@@ -73,6 +79,10 @@ export const en = {
       'Notice what actually happened versus what your fear predicted. That gap is where your confidence grows.',
       'Courage isn’t the absence of nerves — it’s acting alongside them. You just proved you can.',
     ],
+  },
+  library: {
+    title: 'Library',
+    subtitle: 'Field guides for real conversations. Tap one to read.',
   },
   progress: {
     title: 'Your progress',

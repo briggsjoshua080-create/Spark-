@@ -15,6 +15,7 @@ export const de: Dict = {
   },
   tabs: {
     deck: 'Deck',
+    library: 'Bibliothek',
     progress: 'Fortschritt',
     you: 'Du',
   },
@@ -38,6 +39,11 @@ export const de: Dict = {
       friends: 'Freunde & Familie',
       service: 'Kellner / Service',
       colleague: 'Kollegen',
+      coldRomantic: 'Opener · Flirt',
+      coldStranger: 'Opener · Fremde',
+      coldService: 'Opener · Personal',
+      coldFriends: 'Opener · Freunde',
+      coldFamily: 'Opener · Familie',
     },
     tipLabel: 'Warum das wirkt',
     xpLabel: (xp: number) => `+${xp} XP`,
@@ -76,6 +82,10 @@ export const de: Dict = {
       'Vergleiche, was wirklich passiert ist, mit dem, was deine Angst vorhergesagt hat. In dieser Lücke wächst dein Selbstvertrauen.',
       'Mut ist nicht die Abwesenheit von Nervosität – es ist Handeln trotz ihr. Du hast gerade bewiesen, dass du das kannst.',
     ],
+  },
+  library: {
+    title: 'Bibliothek',
+    subtitle: 'Kurze Guides für echte Gespräche. Tippe zum Lesen.',
   },
   progress: {
     title: 'Dein Fortschritt',
