@@ -2,7 +2,7 @@ import { motion } from 'motion/react'
 import { useStrings } from '../../i18n'
 import './TabBar.css'
 
-export type Tab = 'deck' | 'progress' | 'you'
+export type Tab = 'deck' | 'library' | 'progress' | 'you'
 
 interface Props {
   active: Tab
@@ -34,6 +34,24 @@ const ICONS: Record<Tab, React.ReactNode> = {
         stroke="currentColor"
         strokeWidth="1.8"
         transform="rotate(-4 10 12.5)"
+      />
+    </svg>
+  ),
+  library: (
+    // open book
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path
+        d="M12 6.6C10.1 5 7.6 4.5 4.5 4.7v13.1c3.1-.2 5.6.3 7.5 1.9 1.9-1.6 4.4-2.1 7.5-1.9V4.7c-3.1-.2-5.6.3-7.5 1.9Z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M12 6.6v13.1"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
       />
     </svg>
   ),
@@ -74,6 +92,7 @@ export function TabBar({ active, onChange }: Props) {
   const s = useStrings()
   const tabs: { id: Tab; label: string }[] = [
     { id: 'deck', label: s.tabs.deck },
+    { id: 'library', label: s.tabs.library },
     { id: 'progress', label: s.tabs.progress },
     { id: 'you', label: s.tabs.you },
   ]

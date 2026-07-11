@@ -15,6 +15,7 @@ export const fr: Dict = {
   },
   tabs: {
     deck: 'Cartes',
+    library: 'Bibliothèque',
     progress: 'Progrès',
     you: 'Toi',
   },
@@ -38,6 +39,11 @@ export const fr: Dict = {
       friends: 'Amis & famille',
       service: 'Serveur / Service',
       colleague: 'Collègues',
+      coldRomantic: 'Ouverture · Flirt',
+      coldStranger: 'Ouverture · Inconnus',
+      coldService: 'Ouverture · Personnel',
+      coldFriends: 'Ouverture · Amis',
+      coldFamily: 'Ouverture · Famille',
     },
     tipLabel: 'Pourquoi ça marche',
     xpLabel: (xp: number) => `+${xp} XP`,
@@ -76,6 +82,10 @@ export const fr: Dict = {
       'Compare ce qui s’est réellement passé à ce que ta peur avait prédit. C’est dans cet écart que grandit ta confiance.',
       'Le courage n’est pas l’absence de trac — c’est agir avec lui. Tu viens de prouver que tu en es capable.',
     ],
+  },
+  library: {
+    title: 'Bibliothèque',
+    subtitle: 'Petits guides pour de vraies conversations. Touche pour lire.',
   },
   progress: {
     title: 'Tes progrès',

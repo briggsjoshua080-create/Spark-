@@ -9,6 +9,11 @@ import { tier07 } from './tier07'
 import { tier08 } from './tier08'
 import { tier09 } from './tier09'
 import { tier10 } from './tier10'
+import { coldRomantic } from './coldRomantic'
+import { coldStrangers } from './coldStrangers'
+import { coldService } from './coldService'
+import { coldFriends } from './coldFriends'
+import { coldFamily } from './coldFamily'
 
 export const CHALLENGES: Challenge[] = [
   ...tier01,
@@ -21,6 +26,11 @@ export const CHALLENGES: Challenge[] = [
   ...tier08,
   ...tier09,
   ...tier10,
+  ...coldRomantic,
+  ...coldStrangers,
+  ...coldService,
+  ...coldFriends,
+  ...coldFamily,
 ]
 
 const byId = new Map(CHALLENGES.map((c) => [c.id, c]))

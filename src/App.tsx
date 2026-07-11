@@ -5,6 +5,7 @@ import { setSoundEnabled } from './lib/sound'
 import { useHtmlLang } from './i18n'
 import { TabBar, type Tab } from './components/ui/TabBar'
 import { DeckScreen } from './screens/DeckScreen'
+import { LibraryScreen } from './screens/LibraryScreen'
 import { ProgressScreen } from './screens/ProgressScreen'
 import { YouScreen } from './screens/YouScreen'
 import { Onboarding } from './components/onboarding/Onboarding'
@@ -50,6 +51,7 @@ export default function App() {
             transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
           >
             {tab === 'deck' && <DeckScreen />}
+            {tab === 'library' && <LibraryScreen />}
             {tab === 'progress' && <ProgressScreen />}
             {tab === 'you' && <YouScreen />}
           </motion.div>

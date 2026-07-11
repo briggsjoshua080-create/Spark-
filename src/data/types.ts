@@ -9,11 +9,29 @@ export type Category =
   | 'friends'
   | 'service'
   | 'colleague'
+  | 'coldRomantic'
+  | 'coldStranger'
+  | 'coldService'
+  | 'coldFriends'
+  | 'coldFamily'
+
+/** Where an opener naturally fits — reserved for a future place filter */
+export type Setting =
+  | 'street'
+  | 'cafe'
+  | 'gym'
+  | 'beach'
+  | 'mall'
+  | 'bar'
+  | 'bookstore'
+  | 'transit'
+  | 'event'
 
 export interface Challenge {
   id: string
   tier: number
   category: Category
+  setting?: Setting
   text: Localized
   tip: Localized
 }
@@ -23,6 +41,13 @@ export interface TierDef {
   name: Localized
   /** cumulative XP required to unlock this tier */
   threshold: number
+}
+
+/** A long-form reading guide shown in the Library tab */
+export interface GuideDef {
+  id: string
+  title: Localized
+  body: Localized
 }
 
 export interface BadgeDef {
