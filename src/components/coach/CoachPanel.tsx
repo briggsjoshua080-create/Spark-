@@ -72,7 +72,7 @@ export function CoachPanel({ challengeText, action, note }: Props) {
             className="coach__reply"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
           >
             <span className="coach__label">
               <CoachGlyph />

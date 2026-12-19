@@ -4,7 +4,11 @@ const reducedMotion = () =>
   window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /* Ember palette — warm sparks, not rainbow party confetti */
-const EMBERS = ['#f0954b', '#d9823f', '#e8a86e', '#f5ede4', '#b56a30']
+/* Canvas can't read CSS variables, so resolve the tokens at burst time */
+const token = (name: string) =>
+  getComputedStyle(document.documentElement).getPropertyValue(name).trim()
+const embers = () =>
+  ['--ember-bright', '--ember', '--ink', '--ember-deep'].map(token)
 
 /** Rising ember burst from the bottom center — the completion moment. */
 export function burstEmbers() {
@@ -17,7 +21,7 @@ export function burstEmbers() {
     gravity: 0.65,
     scalar: 0.9,
     ticks: 180,
-    colors: EMBERS,
+    colors: embers(),
     disableForReducedMotion: true,
   })
   confetti({
@@ -28,7 +32,7 @@ export function burstEmbers() {
     gravity: 0.5,
     scalar: 0.6,
     ticks: 220,
-    colors: EMBERS,
+    colors: embers(),
     disableForReducedMotion: true,
   })
 }
@@ -40,7 +44,7 @@ export function burstLevelUp() {
     startVelocity: 45,
     gravity: 0.7,
     ticks: 240,
-    colors: EMBERS,
+    colors: embers(),
     disableForReducedMotion: true,
   }
   confetti({ ...opts, particleCount: 60, spread: 60, angle: 60, origin: { x: 0, y: 0.75 } })

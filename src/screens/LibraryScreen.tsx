@@ -54,7 +54,7 @@ export function LibraryScreen() {
                     initial={{ height: 0, opacity: 0 }}
                     animate={{ height: 'auto', opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
                   >
                     <p className="library__body">{l(guide.body)}</p>
                   </motion.div>

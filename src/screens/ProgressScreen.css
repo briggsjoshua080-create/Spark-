@@ -6,13 +6,14 @@
 }
 
 .prog__head {
-  padding: calc(var(--sp-4) + var(--safe-top)) var(--sp-6) var(--sp-3);
+  padding: calc(var(--sp-4) + var(--safe-top)) var(--edge) var(--sp-3);
 }
 
 .prog__title {
   font-family: var(--font-display);
   font-size: var(--text-xl);
-  font-weight: 550;
+  line-height: var(--lh-xl);
+  font-weight: var(--fw-bold);
   letter-spacing: -0.015em;
 }
 
@@ -21,7 +22,7 @@
   min-height: 0;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 0 var(--sp-6) var(--sp-8);
+  padding: 0 var(--edge) var(--sp-8);
 }
 
 .prog__stats {
@@ -45,24 +46,27 @@
   gap: 0.2rem;
   font-family: var(--font-display);
   font-size: var(--text-xl);
-  font-weight: 600;
+  line-height: var(--lh-xl);
+  font-weight: var(--fw-bold);
   font-variant-numeric: tabular-nums;
 }
 
 .prog__stat-value--ember {
-  color: var(--ember);
+  color: var(--ember-text);
 }
 
 .prog__stat-label {
   font-size: var(--text-xs);
+  line-height: var(--lh-xs);
   color: var(--ink-faint);
-  font-weight: 600;
+  font-weight: var(--fw-bold);
 }
 
 .prog__empty {
   text-align: center;
   color: var(--ink-mute);
   font-size: var(--text-sm);
+  line-height: var(--lh-sm);
   padding: var(--sp-6) var(--sp-4) var(--sp-8);
   max-width: 30ch;
   margin-inline: auto;
@@ -73,11 +77,6 @@
 }
 
 .prog__section-title {
-  font-size: var(--text-xs);
-  font-weight: 700;
-  color: var(--ink-mute);
-  text-transform: uppercase;
-  letter-spacing: var(--label-tracking);
   margin-bottom: var(--sp-3);
 }
 
@@ -94,7 +93,7 @@
   align-items: center;
   gap: var(--sp-4);
   padding: var(--sp-3) var(--sp-2);
-  border-bottom: 1px solid var(--line-soft);
+  border-bottom: var(--hairline) solid var(--line-soft);
 }
 
 .prog__tier:last-child {
@@ -104,7 +103,8 @@
 .prog__tier-num {
   font-family: var(--font-display);
   font-size: var(--text-md);
-  font-weight: 600;
+  line-height: var(--lh-md);
+  font-weight: var(--fw-bold);
   width: 1.75rem;
   text-align: center;
   color: var(--ink-faint);
@@ -114,12 +114,14 @@
 .prog__tier-name {
   flex: 1;
   font-size: var(--text-base);
-  font-weight: 500;
+  line-height: var(--lh-base);
+  font-weight: var(--fw-medium);
   color: var(--ink-mute);
 }
 
 .prog__tier-meta {
   font-size: var(--text-xs);
+  line-height: var(--lh-xs);
   color: var(--ink-faint);
   display: inline-flex;
   align-items: center;
@@ -131,11 +133,11 @@
 }
 
 .prog__tier.is-current .prog__tier-num {
-  color: var(--ember);
+  color: var(--ember-text);
 }
 
 .prog__tier.is-current .prog__tier-name {
-  font-weight: 650;
+  font-weight: var(--fw-bold);
 }
 
 .prog__tier.is-locked {
@@ -152,11 +154,11 @@
 }
 
 .prog__badge {
-  border: 1px solid var(--line-soft);
-  border-radius: var(--r-md);
+  border: var(--hairline) solid var(--line-soft);
+  border-radius: var(--r-control);
   padding: var(--sp-3) var(--sp-4);
   opacity: 0.45;
-  transition: opacity var(--dur-med) var(--ease-out);
+  transition: opacity var(--dur-fast) var(--ease-out);
 }
 
 .prog__badge.is-earned {
@@ -169,7 +171,8 @@
   display: block;
   font-family: var(--font-display);
   font-size: var(--text-base);
-  font-weight: 550;
+  line-height: var(--lh-base);
+  font-weight: var(--fw-bold);
   margin-bottom: 0.125rem;
 }
 
@@ -180,5 +183,5 @@
 .prog__badge-desc {
   font-size: var(--text-xs);
   color: var(--ink-mute);
-  line-height: 1.4;
+  line-height: var(--lh-xs);
 }

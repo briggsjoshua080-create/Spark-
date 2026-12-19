@@ -45,7 +45,7 @@ export function SplashScreen({ onDone }: Props) {
       >
         <g
           fill="none"
-          stroke="#d9823f"
+          stroke="var(--ember)"
           strokeWidth="3.5"
           strokeLinecap="round"
           strokeLinejoin="round"

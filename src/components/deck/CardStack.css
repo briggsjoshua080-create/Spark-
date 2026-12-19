@@ -3,7 +3,7 @@
   flex-direction: column;
   flex: 1;
   min-height: 0;
-  padding: var(--sp-2) var(--sp-5) var(--sp-4);
+  padding: var(--sp-2) var(--edge) var(--sp-4);
 }
 
 .stack__cards {
@@ -22,19 +22,20 @@
 
 .stack__verdict {
   position: absolute;
-  top: var(--sp-5);
+  top: var(--sp-4);
   font-family: var(--font-ui);
   font-size: var(--text-sm);
-  font-weight: 700;
+  line-height: var(--lh-sm);
+  font-weight: var(--fw-bold);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: var(--sp-2) var(--sp-4);
-  border-radius: var(--r-sm);
+  border-radius: var(--r-control);
   pointer-events: none;
 }
 
 .stack__verdict--accept {
-  right: var(--sp-5);
+  right: var(--sp-4);
   background: var(--ember);
   color: var(--on-ember);
   transform: rotate(3deg);
@@ -42,7 +43,7 @@
 }
 
 .stack__verdict--pass {
-  left: var(--sp-5);
+  left: var(--sp-4);
   background: var(--surface-3);
   color: var(--ink-mute);
   transform: rotate(-3deg);
@@ -51,9 +52,10 @@
 .stack__hint {
   text-align: center;
   font-size: var(--text-xs);
+  line-height: var(--lh-xs);
   color: var(--ink-faint);
   margin: var(--sp-4) auto var(--sp-3);
-  transition: opacity var(--dur-med) var(--ease-out);
+  transition: opacity var(--dur-fast) var(--ease-out);
 }
 
 .stack__hint.is-hidden {
@@ -84,7 +86,7 @@
 /* “Later” — neutral outlined circle, deliberately quiet */
 .stack__action--pass {
   background: transparent;
-  border: 1px solid var(--line);
+  border: var(--hairline) solid var(--line);
   color: var(--ink-mute);
 }
 
@@ -96,5 +98,5 @@
 .stack__action--accept {
   background: var(--ember);
   color: var(--on-ember);
-  box-shadow: 0 4px 24px var(--ember-glow);
+  box-shadow: 0 0 24px var(--ember-glow);
 }

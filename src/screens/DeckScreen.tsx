@@ -106,7 +106,7 @@ export function DeckScreen() {
         >
           <div
             className="deck__bar-fill"
-            style={{ width: `${progress * 100}%` }}
+            style={{ transform: `scaleX(${progress})` }}
           />
         </div>
       </header>

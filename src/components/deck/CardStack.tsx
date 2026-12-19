@@ -32,7 +32,7 @@ const cardVariants: Variants = {
     x: dir * 480,
     opacity: 0,
     rotate: dir > 0 ? 14 : -14,
-    transition: { duration: 0.28, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.18, ease: [0.16, 1, 0.3, 1] },
   }),
 }
 
