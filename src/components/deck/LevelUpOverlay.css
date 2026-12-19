@@ -6,7 +6,7 @@
   place-items: center;
   background:
     radial-gradient(90% 60% at 50% 45%, var(--ember-tint), transparent 70%),
-    #140f0af0;
+    var(--scrim-strong);
   padding: var(--sp-8);
 }
 
@@ -20,16 +20,15 @@
 
 .levelup__kicker {
   font-size: var(--text-sm);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ember);
+  line-height: var(--lh-sm);
+  font-weight: var(--fw-bold);
+  color: var(--ember-text);
 }
 
 .levelup__number {
   font-family: var(--font-display);
   font-size: var(--text-giant);
-  font-weight: 600;
+  font-weight: var(--fw-bold);
   line-height: 1;
   color: var(--ember-bright);
   text-shadow: 0 0 48px var(--ember-glow);
@@ -38,12 +37,14 @@
 .levelup__name {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
-  font-weight: 550;
+  line-height: var(--lh-2xl);
+  font-weight: var(--fw-bold);
   letter-spacing: -0.015em;
 }
 
 .levelup__body {
   font-size: var(--text-sm);
+  line-height: var(--lh-sm);
   color: var(--ink-mute);
   max-width: 30ch;
   margin-bottom: var(--sp-4);

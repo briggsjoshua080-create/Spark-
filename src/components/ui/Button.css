@@ -4,7 +4,7 @@
   justify-content: center;
   gap: var(--sp-2);
   font-family: var(--font-ui);
-  font-weight: 600;
+  font-weight: var(--fw-bold);
   border-radius: var(--r-pill);
   transition:
     background var(--dur-fast) var(--ease-out),
@@ -26,14 +26,16 @@
 
 .btn--md {
   font-size: var(--text-sm);
-  padding: var(--sp-3) var(--sp-5);
-  min-height: 2.75rem;
+  line-height: var(--lh-sm);
+  padding: var(--sp-3) var(--sp-4);
+  min-height: var(--tap);
 }
 
 .btn--lg {
   font-size: var(--text-base);
+  line-height: var(--lh-base);
   padding: var(--sp-4) var(--sp-8);
-  min-height: 3.25rem;
+  min-height: var(--tap-lg);
 }
 
 .btn--primary {
@@ -41,8 +43,10 @@
   color: var(--on-ember);
 }
 
-.btn--primary:hover {
-  background: var(--ember-bright);
+@media (hover: hover) {
+  .btn--primary:hover {
+    background: var(--ember-bright);
+  }
 }
 
 .btn--ghost {
@@ -50,8 +54,10 @@
   color: var(--ink);
 }
 
-.btn--ghost:hover {
-  background: var(--surface-3);
+@media (hover: hover) {
+  .btn--ghost:hover {
+    background: var(--surface-3);
+  }
 }
 
 .btn--quiet {
@@ -59,11 +65,13 @@
   color: var(--ink-mute);
 }
 
-.btn--quiet:hover {
-  color: var(--ink);
+@media (hover: hover) {
+  .btn--quiet:hover {
+    color: var(--ink);
+  }
 }
 
 .btn--danger {
   background: var(--danger-tint);
-  color: var(--danger);
+  color: var(--danger-text);
 }

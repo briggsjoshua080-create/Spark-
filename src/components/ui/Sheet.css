@@ -1,7 +1,7 @@
 .sheet-backdrop {
   position: absolute;
   inset: 0;
-  background: #0f0b08a8;
+  background: var(--scrim);
   z-index: var(--z-sheet-backdrop);
 }
 
@@ -12,7 +12,7 @@
   bottom: 0;
   z-index: var(--z-sheet);
   background: var(--surface-2);
-  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  border-radius: var(--r-card) var(--r-card) 0 0;
   padding: var(--sp-3) var(--sp-6) calc(var(--sp-6) + var(--safe-bottom));
   max-height: 85%;
   overflow-y: auto;

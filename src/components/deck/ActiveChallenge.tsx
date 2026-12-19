@@ -38,7 +38,7 @@ export function ActiveChallenge({ challenge, acceptedAt, onDone, onSkip }: Props
       className="active"
       initial={{ opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
     >
       <header className="active__head">
         <h1 className="active__title">{s.timer.title}</h1>

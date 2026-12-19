@@ -57,7 +57,7 @@ export function Onboarding() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
           >
             {step === 0 && <SparkMark />}
             <h1 className="onb__title">{slides[step].title}</h1>

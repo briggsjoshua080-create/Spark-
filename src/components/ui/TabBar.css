@@ -4,8 +4,8 @@
   align-items: stretch;
   padding: var(--sp-2) var(--sp-4) calc(var(--sp-2) + var(--safe-bottom));
   background: var(--bg-deep);
-  border-top: 1px solid var(--line-soft);
-  z-index: var(--z-sticky);
+  border-top: var(--hairline) solid var(--line-soft);
+  z-index: var(--z-nav);
 }
 
 .tabbar__tab {
@@ -13,26 +13,27 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.2rem;
-  padding: var(--sp-2) var(--sp-5);
+  gap: var(--sp-1);
+  min-height: var(--tap);
+  padding: var(--sp-2) var(--sp-4);
   color: var(--ink-faint);
-  border-radius: var(--r-md);
-  transition: color var(--dur-med) var(--ease-out);
+  border-radius: var(--r-control);
+  transition: color var(--dur-fast) var(--ease-out);
 }
 
 .tabbar__tab.is-active {
-  color: var(--ember);
+  color: var(--ember-text);
 }
 
 .tabbar__label {
   font-size: var(--text-xs);
-  font-weight: 600;
-  letter-spacing: 0.01em;
-}
+  line-height: var(--lh-xs);
+  font-weight: var(--fw-bold);
+  }
 
 .tabbar__glow {
   position: absolute;
   inset: 0;
-  border-radius: var(--r-md);
+  border-radius: var(--r-control);
   background: var(--ember-tint);
 }

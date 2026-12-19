@@ -1,7 +1,7 @@
 .catbar {
   display: flex;
   gap: var(--sp-2);
-  padding: 0 var(--sp-6) var(--sp-3);
+  padding: 0 var(--edge) var(--sp-3);
   overflow-x: auto;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
@@ -13,24 +13,28 @@
 
 .catbar__chip {
   flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
   padding: var(--sp-2) var(--sp-4);
   border-radius: var(--r-pill);
-  border: 1px solid var(--line-soft);
+  border: var(--hairline) solid var(--line-soft);
   background: var(--surface);
   color: var(--ink-mute);
   font-family: var(--font-ui);
   font-size: var(--text-xs);
-  font-weight: 600;
+  line-height: var(--lh-xs);
+  font-weight: var(--fw-bold);
   letter-spacing: 0.01em;
   white-space: nowrap;
   transition:
-    color var(--dur-med) var(--ease-out),
-    background var(--dur-med) var(--ease-out),
-    border-color var(--dur-med) var(--ease-out);
+    color var(--dur-fast) var(--ease-out),
+    background var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out);
 }
 
 .catbar__chip.is-active {
   background: var(--ember-tint);
   border-color: var(--ember-dim);
-  color: var(--ember);
+  color: var(--ember-text);
 }

@@ -6,7 +6,7 @@
 }
 
 .deck__head {
-  padding: calc(var(--sp-4) + var(--safe-top)) var(--sp-6) var(--sp-4);
+  padding: calc(var(--sp-4) + var(--safe-top)) var(--edge) var(--sp-4);
 }
 
 .deck__head-row {
@@ -19,16 +19,17 @@
 .deck__wordmark {
   font-family: var(--font-display);
   font-size: var(--text-md);
-  font-weight: 600;
+  line-height: var(--lh-md);
+  font-weight: var(--fw-bold);
   letter-spacing: -0.01em;
   color: var(--ink);
 }
 
 .deck__xp-total {
   font-size: var(--text-sm);
-  font-weight: 600;
+  line-height: var(--lh-sm);
+  font-weight: var(--fw-bold);
   color: var(--ember-bright);
-  text-shadow: 0 0 16px var(--ember-glow);
   font-variant-numeric: tabular-nums;
 }
 
@@ -42,12 +43,14 @@
 
 .deck__tier-name {
   font-size: var(--text-sm);
-  font-weight: 600;
+  line-height: var(--lh-sm);
+  font-weight: var(--fw-bold);
   color: var(--ink);
 }
 
 .deck__tier-next {
   font-size: var(--text-xs);
+  line-height: var(--lh-xs);
   color: var(--ink-faint);
   white-space: nowrap;
 }
@@ -63,7 +66,8 @@
   height: 100%;
   border-radius: var(--r-pill);
   background: var(--ember);
-  transition: width var(--dur-slow) var(--ease-out);
+  transform-origin: left center;
+  transition: transform var(--dur-slow) var(--ease-out);
 }
 
 .deck__empty {
@@ -80,11 +84,13 @@
 .deck__empty-title {
   font-family: var(--font-display);
   font-size: var(--text-xl);
-  font-weight: 550;
+  line-height: var(--lh-xl);
+  font-weight: var(--fw-bold);
 }
 
 .deck__empty-body {
   font-size: var(--text-sm);
+  line-height: var(--lh-sm);
   color: var(--ink-mute);
   max-width: 32ch;
   margin-bottom: var(--sp-3);
